@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-11-28T20:08:38.315084+00:00",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-30T08:11:19.458652+00:00",
+  "date": "2026-11-29",
   "degraded": true,
   "top_general": {
     "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
     "headlines": [
       {
-        "id": "7b5c137284",
-        "title": "טראמפ: הניצחון באיראן בהישג יד, זה יהיה מתי שאני ארצה",
-        "url": "https://www.haaretz.co.il/news/world/middle-east/2026-11-27/ty-article/.premium/000001a2-1bb0-d809-adef-7bfc4f7d0000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-11-27T07:31:19+00:00",
-        "image_url": null
-      },
-      {
-        "id": "6acb1da503",
-        "title": "ברקע המגעים הקואליציוניים, עבאס צפוי להכריז כי חמאס הוא ארגון טרור",
-        "url": "https://www.haaretz.co.il/news/elections/2026-11-27/ty-article/000001a2-1be7-d0a2-afb7-5bffdc2e0000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-11-27T07:32:22+00:00",
-        "image_url": null
-      },
-      {
-        "id": "793dec21ce",
-        "title": "צה\"ל: בתקיפה ברצועה נהרגו פעילי חמאס שעבדו במקביל במרפאת רופאים ללא גבולות",
-        "url": "https://www.haaretz.co.il/news/politics/2026-11-27/ty-article/000001a2-1c80-d0a2-afb7-5e9b62f90000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-11-27T10:31:44+00:00",
-        "image_url": null
-      },
-      {
-        "id": "de1d96dca9",
-        "title": "עימות סוער לפני הבחירות שיכריעו את גורל רה\"מ האנטי-ישראלי: \"מה את חייבת לחמאס?\"",
-        "url": "https://www.ynet.co.il/news/article/hjvcm1pyqg",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-11-27T15:00:17+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/Bkw3Ilw1Ql/Bkw3Ilw1Ql_0_36_3000_1689_0_medium.jpg"
-      },
-      {
-        "id": "c845193a4d",
-        "title": "חשש באירופה: מתקפות החבלה של רוסיה עלולות להוביל ל\"אירוע רב-נפגעים\"",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-10ceeae35ad12a1026.htm",
+        "id": "4c576ec9db",
+        "title": "באיראן מאותתים: \"נערכים לפריצת המצור הימי\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-f2d45b1e6b022a1026.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-11-27T16:05:00+00:00",
-        "image_url": "https://img.mako.co.il/2025/09/19/AP25259611377967_re_autoOrient_i.jpg"
+        "published_at": "2026-11-28T14:44:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/20/irannew_201101_re_autoOrient_i.jpg"
       },
       {
-        "id": "f4a165c6e1",
-        "title": "תקיפה אמריקנית חריגה: \"השבתנו ספינה שיצאה מאיראן - וניסתה להפר את המצור\"",
-        "url": "https://www.ynet.co.il/news/article/skvdvnvkqg",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-11-27T17:08:45+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/BJ00VuVPkXl/BJ00VuVPkXl_0_0_1280_720_0_medium.jpg"
-      },
-      {
-        "id": "8ad0e37369",
-        "title": "צוות חקירה קבע שהתרסקות המטוס בה נהרג נשיא פולין ב־2010 הייתה תאונה ולא פיגוע",
-        "url": "https://www.haaretz.co.il/news/world/europe/2026-11-27/ty-article/.premium/000001a2-1ddf-d402-a5b3-9fffb0df0000",
+        "id": "e5a943d841",
+        "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק ליד שכם; פלסטיני נורה למוות בתקרית",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-22b1-d62f-a5ff-eff933510000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-11-27T17:36:15+00:00",
+        "published_at": "2026-11-28T16:03:24+00:00",
         "image_url": null
       },
       {
-        "id": "97de2f5121",
-        "title": "צה\"ל חיסל שני מחבלים שעבדו בארגון רופאים ללא גבולות",
-        "url": "https://www.walla.co.il/news/military/383963433",
-        "source": "walla",
-        "source_label": "וואלה",
-        "source_label_he": "וואלה",
-        "published_at": "2026-11-28T00:00:00+00:00",
-        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/11/4/images/1795702540639_walla-media-picture_1293x712.webp?width=500"
+        "id": "d31b4480a9",
+        "title": "מנסור עבאס הגדיר את חמאס ארגון טרור: \"תמיד ימצאו סיבות לדחוק אותנו לשוליים\"",
+        "url": "https://www.haaretz.co.il/news/law/2026-11-28/ty-article/.premium/000001a2-1bca-d809-adef-7bee23aa0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-28T18:40:22+00:00",
+        "image_url": null
+      },
+      {
+        "id": "2525b16b38",
+        "title": "הקבינט ידון היום בהכנסת כוח בינלאומי לרצועת עזה ובהקמת שכונה ברפיח",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-23c7-d62f-a5ff-efcfefa90000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-28T20:26:07+00:00",
+        "image_url": null
+      },
+      {
+        "id": "de50f7c3dd",
+        "title": "וושינגטון פוסט: איראן השתמשה בסטארלינק של מאסק כדי לתקוף כוחות אמריקאיים במלחמה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-24fa-d62f-a5ff-effb93fc0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-29T03:37:47+00:00",
+        "image_url": null
+      },
+      {
+        "id": "b64a211865",
+        "title": "קוטג' בקריית שמונה נמכר במחיר של ערב המלחמה",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001564691",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-11-29T03:41:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1795607267/DSC_4038_ep4lfu.jpg"
+      },
+      {
+        "id": "d6fc48fe8b",
+        "title": "אונס של צעירה בידי עבריין מין מפוקח חשף את הכשלים שיאפשרו את התקיפה הבאה",
+        "url": "https://www.haaretz.co.il/news/magazine/2026-11-29/ty-article-magazine/.premium/000001a2-0c46-d7ca-abf6-6e5e82e60000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-29T04:01:12+00:00",
+        "image_url": null
+      },
+      {
+        "id": "80d7b71107",
+        "title": "גורמים בצה\"ל: \"ידענו מה חיזבאללה בונה בשטח ישראל - ולא קיבלנו אור ירוק\"",
+        "url": "https://www.ynet.co.il/news/article/yokra14972692",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-11-29T04:12:40+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/HkryZyF1mx/HkryZyF1mx_0_0_850_479_0_medium.jpg"
       }
     ]
   },
@@ -111,22 +111,12 @@
   ],
   "world": {
     "israel_jewish": {
-      "summary_en": "Israeli Prime Minister Netanyahu has offered to rotate the premiership with rival Eisenkot in a potential national unity government amid ongoing political negotiations. International diplomatic pressure on Israeli-Palestinian issues is intensifying as eight countries, including Belgium, call for Palestinian elections in early 2027 to advance a two-state solution. Meanwhile, Doctors Without Borders condemned an Israeli military attack on hospital staff, protests erupted at a Jewish establishment in Brooklyn, and Costa Rica barred a UN rapporteur on Palestinian territories from entering the country.",
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
       "headlines": [
         {
-          "id": "2162f02bfc",
-          "title": "Netanyahu offers to rotate Israeli premiership with main rival Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-11-28T19:16:32+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/92fb2499439ae67fe5cdbbb54d4ac0153bd599e0/1072_115_3332_2665/master/3332.jpg?width=700&quality=85&auto=format&fit=max&s=6e0d5d763375b830423715c9a6ea04ff"
-        },
-        {
-          "id": "d976fbf0e2",
-          "title": "Doctors Without Borders Condemns Israeli Attack on Hospital Staff",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/artsen-zonder-grenzen-veroordeelt-israelische-aanval-op-medewerk~1787143375321/",
+          "id": "423ba3c19f",
+          "title": "Spanje Kiest LIVEBLOG Spanje kiest voor verandering, uittredend premier Sanchez geeft nederlaag toe: \"Trieste nacht voor het land\" 17 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/spanje-kiest-voor-verandering-uittredend-premier-sanchez-geeft-~1795856295403/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -134,44 +124,9 @@
           "image_url": null
         },
         {
-          "id": "61429894dd",
-          "title": "Protesters clashed outside a Jewish Brooklyn Deli",
-          "url": "https://www.jta.org/2026/11/27/ny/protesters-clashed-outside-a-jewish-brooklyn-deli",
-          "source": "jta",
-          "source_label": "JTA",
-          "source_label_en": "JTA",
-          "published_at": "2026-11-27T21:30:00+00:00",
-          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/deliprotest.jpg"
-        },
-        {
-          "id": "306cc2f0eb",
-          "title": "Eight countries including Belgium call for Palestinian elections in 2027: Democratic renewal inseparable from two-state solution",
-          "url": "https://www.hln.be/buitenland/acht-landen-waaronder-belgie-roepen-op-tot-palestijnse-verkiezingen-in-2027-democratische-vernieuwing-is-onlosmakelijk-verbonden-met-tweestatenoplossing~a99e0324/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-11-28T18:23:00+00:00",
-          "image_url": "https://images.hln.be/YmRiMThiZWZlYzhkYTc4MDkzYzYvZGlvLzI3OTg5ODE2MS9maXQtd2lkdGgvNDAw/epaselect-epa13348108-palestinian-president-mahmoud-abbas-waves-as-he-attends-the-official-inauguration-of-the-first-domestic-palestinian-cement-factory-in-jericho-west-bank-02-november-2026-operated-by-the-jericho-cement-industry-company-jcic-a-joint-venture-between-palestinian-company-sanad-construction-resources-and-jordanian-partner-unifive-the-facility-located-north-of-jericho-marks-the-first-cement-production-and-milling-plant-in-the-palestinian-territories-epa-alaa-badarneh"
-        },
-        {
-          "id": "e789aa2de0",
-          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-11-28T18:44:41+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=700&quality=85&auto=format&fit=max&s=557b0d387a7d62fee2ec8b3a56540c7f"
-        }
-      ]
-    },
-    "belgium": {
-      "summary_en": "Belgium is facing a government coalition crisis, as PM Mahdi has called rival Conner Rousseau to talks on Monday aimed at resolving political differences. Over 120 Belgian municipalities have been targeted in a significant cyberattack on recycling park infrastructure, with the number of affected sites continuing to grow. Meanwhile, UPS Belgium faces multiple investigations into alleged VAT fraud, Pairi Daiza welcomes a new giant panda named Ran Ran, and a Belgian billionaire continues advancing plans for a tax-free mini-state in the Caribbean.",
-      "headlines": [
-        {
-          "id": "c08d8e1156",
-          "title": "Mahdi calls on Rousseau to attend talks Monday to bridge political differences",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/mahdi-roept-rousseau-op-om-maandag-naar-overleg-te-komen-probe~1793247532380/",
+          "id": "74f07d5c61",
+          "title": "02:42 Journaal Ann De Bie in Madrid: \"Spanjaarden willen duidelijk verandering na 8 jaar socialistisch beleid\" 47 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/29/video-ann-de-bie-madrid-pp-verandering-beleid/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -179,9 +134,9 @@
           "image_url": null
         },
         {
-          "id": "46d91967ce",
-          "title": "Over 120 Belgian municipalities targeted in cyberattack on recycling parks infrastructure",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/hacking-recyclageparken-meer-gemeenten-burgemeester-boos/",
+          "id": "5c55753c71",
+          "title": "Verkiezingen Israël LIVEBLOG Israël keurt \"proefimplementatie\" goed van internationale troepenmacht in Gaza 1 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/israel-keurt-proefimplementatie-goed-van-internationale-troepe~1793076564841/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -189,9 +144,9 @@
           "image_url": null
         },
         {
-          "id": "59ac5e7c26",
-          "title": "Multiple investigations into alleged VAT fraud at UPS Belgium",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/ups-belgium-onderzoeken-mogelijke-fraude/",
+          "id": "99290b3749",
+          "title": "Jupiler Pro League Club Brugge beleeft noodlottige avond in Luik en gaat met 3-1 onderuit tegen Standard 49 minuten geleden",
+          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/13/standard-club-brugge-club-brugge-beleeft-noodlottige-avond-in-luik-en-gaat-met-3-1-onderuit-tegen-standard~1781871966447/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -199,19 +154,19 @@
           "image_url": null
         },
         {
-          "id": "1603e221c1",
-          "title": "New giant panda Ran Ran arrives at Pairi Daiza",
-          "url": "https://www.demorgen.be/snelnieuws/nieuwe-reuzenpanda-ran-ran-is-aangekomen-in-pairi-daiza~be42dbf6/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2026-11-28T15:45:43+00:00",
-          "image_url": "https://image.demorgen.be/279563476/feature-crop/320/320/afbeelding"
+          "id": "fde5f4e936",
+          "title": "Technologie & Wetenschap James Russell (95) overleden: uitvinder die aan de wieg van de cd stond, maar voor zijn patent kreeg hij geen cent 5 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/james-russell-95-overleden-uitvinder-die-aan-de-wieg-van-de-c/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
         },
         {
-          "id": "13bb0e6c67",
-          "title": "Belgian billionaire moves closer to creating tax-free mini-state in Caribbean",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/belgische-cryptomiljardair-olivier-janssens-bereikt-deal-over-mi/",
+          "id": "c2d7aad95e",
+          "title": "02:55 Cyberaanvallen Kan ik een klacht indienen? Tim Verheyden beantwoordt jullie lezersvragen 8 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/29/video-duiding-tim-verheyden-tips-hackers-phishing/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -219,77 +174,19 @@
           "image_url": null
         }
       ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
     },
     "europe": {
-      "summary_en": "Spain is heading toward a consequential election that could bring the far right to power for the first time since the Franco era, with Santiago Abascal positioned as a key political kingmaker. Campaign tensions continue as PM candidate Feijóo visits the contested territory of Ceuta during the official election blackout period. These developments reflect the rising influence of the far right in European politics amid broader political polarization.",
-      "headlines": [
-        {
-          "id": "1cd49b99b2",
-          "title": "Spain to vote in election that could put far right in power for first time since Franco",
-          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-11-28T11:00:39+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=e682b4419eae4cfca74c4ed6f4b25237"
-        },
-        {
-          "id": "e751c6f7f4",
-          "title": "Santiago Abascal: Spain's far-right kingmaker",
-          "url": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
-          "source": "politico_eu",
-          "source_label": "Politico Europe",
-          "source_label_en": "Politico Europe",
-          "published_at": "2026-11-28T10:45:17+00:00",
-          "image_url": null
-        },
-        {
-          "id": "f405517c90",
-          "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-          "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/",
-          "source": "politico_eu",
-          "source_label": "Politico Europe",
-          "source_label_en": "Politico Europe",
-          "published_at": "2026-11-28T15:49:49+00:00",
-          "image_url": null
-        }
-      ]
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
     },
     "world_top": {
-      "summary_en": "The Taliban has implemented new restrictions in Afghanistan prohibiting women from using their own names in hospitals, requiring them to use \"Bibi\" instead, marking another significant curtailment of women's rights. Ukraine continues defensive operations against Russia, reportedly using Israeli satellite technology in an attack on the Crimea Bridge in occupied territory. Meanwhile, China's centuries-old \"panda diplomacy\" remains a potent tool in its international relations strategy, as demonstrated by its ongoing exchanges with other nations.",
-      "headlines": [
-        {
-          "id": "e2d3ebd3e7",
-          "title": "Taliban bans women from using their own names in Afghan hospitals",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/28/vrouwen-in-afghanistan-zien-identiteit-verder-uitgewist-dokter/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "0c990c6960",
-          "title": "Ukraine used Israeli satellite technology in attack on Crimea Bridge",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/oekraine-gebruikte-israelische-satelliettechnologie-bij-aanval-~1793644191149/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "d0f21a54de",
-          "title": "What is 'panda diplomacy'? Understanding China's long-standing strategy",
-          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/28/video-wat-is-pandadiplomatie/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        }
-      ]
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
     },
-    "degraded": false
+    "degraded": true
   }
 }

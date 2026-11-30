@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-11-30T08:11:19.458652+00:00",
+  "date": "2026-11-29",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "4c576ec9db",
+        "title": "באיראן מאותתים: \"נערכים לפריצת המצור הימי\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-f2d45b1e6b022a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-11-28T14:44:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/20/irannew_201101_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "e5a943d841",
+        "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק ליד שכם; פלסטיני נורה למוות בתקרית",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-22b1-d62f-a5ff-eff933510000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-28T16:03:24+00:00",
+        "image_url": null
+      },
+      {
+        "id": "d31b4480a9",
+        "title": "מנסור עבאס הגדיר את חמאס ארגון טרור: \"תמיד ימצאו סיבות לדחוק אותנו לשוליים\"",
+        "url": "https://www.haaretz.co.il/news/law/2026-11-28/ty-article/.premium/000001a2-1bca-d809-adef-7bee23aa0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-28T18:40:22+00:00",
+        "image_url": null
+      },
+      {
+        "id": "2525b16b38",
+        "title": "הקבינט ידון היום בהכנסת כוח בינלאומי לרצועת עזה ובהקמת שכונה ברפיח",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-23c7-d62f-a5ff-efcfefa90000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-28T20:26:07+00:00",
+        "image_url": null
+      },
+      {
+        "id": "de50f7c3dd",
+        "title": "וושינגטון פוסט: איראן השתמשה בסטארלינק של מאסק כדי לתקוף כוחות אמריקאיים במלחמה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-24fa-d62f-a5ff-effb93fc0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-29T03:37:47+00:00",
+        "image_url": null
+      },
+      {
+        "id": "b64a211865",
+        "title": "קוטג' בקריית שמונה נמכר במחיר של ערב המלחמה",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001564691",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-11-29T03:41:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1795607267/DSC_4038_ep4lfu.jpg"
+      },
+      {
+        "id": "d6fc48fe8b",
+        "title": "אונס של צעירה בידי עבריין מין מפוקח חשף את הכשלים שיאפשרו את התקיפה הבאה",
+        "url": "https://www.haaretz.co.il/news/magazine/2026-11-29/ty-article-magazine/.premium/000001a2-0c46-d7ca-abf6-6e5e82e60000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-29T04:01:12+00:00",
+        "image_url": null
+      },
+      {
+        "id": "80d7b71107",
+        "title": "גורמים בצה\"ל: \"ידענו מה חיזבאללה בונה בשטח ישראל - ולא קיבלנו אור ירוק\"",
+        "url": "https://www.ynet.co.il/news/article/yokra14972692",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-11-29T04:12:40+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/HkryZyF1mx/HkryZyF1mx_0_0_850_479_0_medium.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13"
+  ],
+  "sources_failed": [
+    "i24"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "423ba3c19f",
+          "title": "Spanje Kiest LIVEBLOG Spanje kiest voor verandering, uittredend premier Sanchez geeft nederlaag toe: \"Trieste nacht voor het land\" 17 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/spanje-kiest-voor-verandering-uittredend-premier-sanchez-geeft-~1795856295403/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "74f07d5c61",
+          "title": "02:42 Journaal Ann De Bie in Madrid: \"Spanjaarden willen duidelijk verandering na 8 jaar socialistisch beleid\" 47 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/29/video-ann-de-bie-madrid-pp-verandering-beleid/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "5c55753c71",
+          "title": "Verkiezingen Israël LIVEBLOG Israël keurt \"proefimplementatie\" goed van internationale troepenmacht in Gaza 1 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/israel-keurt-proefimplementatie-goed-van-internationale-troepe~1793076564841/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "99290b3749",
+          "title": "Jupiler Pro League Club Brugge beleeft noodlottige avond in Luik en gaat met 3-1 onderuit tegen Standard 49 minuten geleden",
+          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/13/standard-club-brugge-club-brugge-beleeft-noodlottige-avond-in-luik-en-gaat-met-3-1-onderuit-tegen-standard~1781871966447/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "fde5f4e936",
+          "title": "Technologie & Wetenschap James Russell (95) overleden: uitvinder die aan de wieg van de cd stond, maar voor zijn patent kreeg hij geen cent 5 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/james-russell-95-overleden-uitvinder-die-aan-de-wieg-van-de-c/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "c2d7aad95e",
+          "title": "02:55 Cyberaanvallen Kan ik een klacht indienen? Tim Verheyden beantwoordt jullie lezersvragen 8 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/29/video-duiding-tim-verheyden-tips-hackers-phishing/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
