@@ -1,0 +1,582 @@
+{
+  "generated_at": "2026-12-01T08:10:09.021529+00:00",
+  "date": "2026-12-01",
+  "degraded": false,
+  "top_general": {
+    "summary_he": "גדי איזנקוט שוחח לראשונה עם דונלד טראמפ ביוזמת הבית הלבן, ונפגש עם נפתלי בנט למו\"מ קואליציוני שלפי המדווחים מתקדם משמעותית. נתניהו, שנראה נדחק לקרן זווית, קרא לתומכיו להפגין מול הכנסת, בעוד שבכנסת אושרה בקריאה ראשונה ביטול שני חוקי המהפכה המשפטית. במקביל נמשכת הדרמה סביב האפשרות שאיזנקוט יהפוך לראש הממשלה הבא.",
+    "headlines": [
+      {
+        "id": "891fa5de38",
+        "title": "Eisenkot speaks with Trump for 1st time, tells US president he looks forward to working closely",
+        "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-12-01T02:24:00+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/montage-2up-20261201-2fc33a-1024x640.jpg"
+      },
+      {
+        "id": "f027cec789",
+        "title": "איזנקוט ובנט נפגשו הלילה; מקורות במו\"מ: חלה התקדמות משמעותית",
+        "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2e59-d445-a3ab-eefb74630000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-11-30T21:25:44+00:00",
+        "image_url": null
+      },
+      {
+        "id": "a75a25f269",
+        "title": "‘The insanity has to stop’: Netanyahu calls on supporters to stage mass protest outside Knesset",
+        "url": "https://www.timesofisrael.com/the-insanity-has-to-stop-netanyahu-calls-on-supporters-to-stage-mass-protest-outside-knesset/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-12-01T01:46:44+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/11/F261130YS407-1024x640.jpg"
+      },
+      {
+        "id": "2e3ee2b3db",
+        "title": "אחרי פיליבסטר: בוטלו בקריאה ראשונה שני חוקי המהפכה המשפטית",
+        "url": "https://www.ynet.co.il/news/article/r1gndxs1me",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-01T01:12:31+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/ryouBGoy7g/ryouBGoy7g_0_0_2560_1442_0_medium.jpg"
+      },
+      {
+        "id": "849786103e",
+        "title": "אוחנה: \"לפי כמעט כל תרחיש, איזנקוט הוא ראש הממשלה הבא\"",
+        "url": "https://www.walla.co.il/news/politics/383963923",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-01T06:50:01+00:00",
+        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/11/5/images/1795932015199_walla-media-picture_2200x1467.webp?width=500"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "גורם אמריקני בכיר הזהיר כי תקיפה ישראלית עצמאית באיראן ללא אישור ארה\"ב עלולה לסיים את היחסים בין נתניהו לטראמפ, בעוד איזנקוט וטראמפ דנו בין היתר באיום האיראני. בעזה ממשיכה ההיערכות הצבאית, עם השלמת מכשול בקו הצהוב וירי לעבר כוחות צה\"ל, וגורם בכיר באו\"ם קרא לישראל להפסיק את התקיפות ולחמאס להפסיק להשתמש בבתי חולים. בנוסף, כנסיות ומנזר הוצתו בכפרים ליד רמאללה על ידי פורעים יהודים, מה שעורר גינוי מצה\"ל.",
+    "headlines": [
+      {
+        "id": "b42f17e3ba",
+        "title": "בלעדי | בכיר אמריקני לחדשות 12: \"אם נתניהו ייצא כעת לתקיפה באיראן ללא אישור אמריקני - זה יהיה סוף היחסים שלו עם טראמפ\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-30c926b559d22a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-11-30T18:10:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/06/12/_bbtrump12626C_I_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "8bc80bb52d",
+        "title": "ישראל מעצימה את חמאס",
+        "url": "https://www.ynet.co.il/news/article/yokra14975235",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-11-30T22:02:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/19/SJeaLpD3CMx/SJeaLpD3CMx_0_0_2000_1333_0_medium.jpg"
+      },
+      {
+        "id": "d79383154d",
+        "title": "לפני 34 דקות צה\"ל השלים את הקמת המכשול לאורך הקו הצהוב בדרום רצועת עזה",
+        "url": "https://www.maariv.co.il/breaking-news/article-1394076",
+        "source": "maariv",
+        "source_label": "מעריב",
+        "source_label_he": "מעריב",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "2327fffb29",
+        "title": "Top Board of Peace envoy: Israel must stop Gaza airstrikes, Hamas must stop using hospitals",
+        "url": "https://www.timesofisrael.com/top-board-of-peace-envoy-israel-must-stop-gaza-airstrikes-hamas-must-stop-using-hospitals/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-11-30T23:29:20+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26329633428611-1024x640.jpg"
+      },
+      {
+        "id": "98f25d1586",
+        "title": "כנסיות הוצתו בכפרים ליד רמאללה: \"מתנחלים הגיעו עם רימונים ומטענים\"",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-2fdc-df92-a1ff-7fffc5200000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-01T04:39:31+00:00",
+        "image_url": null
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "המו\"מ הקואליציוני בין איזנקוט לבנט מתקדם, כשהשניים מדווחים על הסכמה ברוב הסוגיות. בתוך כך מתגלעים קשיים בין יהדות התורה לאיזנקוט סביב נוסח משפטי, ונתניהו נערך להמשך המאבק הפוליטי תוך הערכות כי איזנקוט עשוי להפוך לראש הממשלה הבא.",
+      "headlines": [
+        {
+          "id": "e45f6522a3",
+          "title": "Bennett meets Eisenkot for coalition talks after saying they agree on 90% of issues",
+          "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-11-30T18:48:34+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/11/F261130CG409-1024x640.jpg"
+        },
+        {
+          "id": "31a0869d9b",
+          "title": "לפני 57 דקות אמיר אוחנה הודה ב-103fm: \"לפי כמעט כל תרחיש, גדי אינזקוט הוא רה\"מ הבא של ישראל\"",
+          "url": "https://www.maariv.co.il/breaking-news/article-1394062",
+          "source": "maariv",
+          "source_label": "מעריב",
+          "source_label_he": "מעריב",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "2ca196f593",
+          "title": "מקור ביהדות התורה: המגעים עם איזנקוט תקועים בהיעדר נוסח קביל משפטית",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2dfb-d4e3-a3a6-fffb49f10000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-11-30T20:51:43+00:00",
+          "image_url": null
+        },
+        {
+          "id": "cc3ada3966",
+          "title": "08:34 רגע לפני השיחה של טראמפ ואיזנקוט: נתניהו קיבל החלטה חד משמעית לגבי גוש השינוי",
+          "url": "https://www.maariv.co.il/breaking-news/article-1394059",
+          "source": "maariv",
+          "source_label": "מעריב",
+          "source_label_he": "מעריב",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "4b293e5309",
+          "title": "חבר הכנסת לשעבר ימונה לשר: ההחלטה המפתיעה של ליברמן",
+          "url": "https://www.ynet.co.il/news/article/yokra14975263",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-01T04:55:23+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/05/23/SkvN00IKPq/SkvN00IKPq_0_0_3000_2000_0_medium.jpg"
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "וול סטריט סיימה את נובמבר הגרוע ביותר מאז 2008, כשבישראל הנגיד מזהיר מפני סנקציות שעלולות לפגוע במערכת הבנקאית. במקביל נבחנות השלכות כלכליות נוספות, בהן משיכת דיווידנד מחברת החשמל ועלייה בשוק ההון באסיה.",
+      "headlines": [
+        {
+          "id": "a63ccfa308",
+          "title": "וול סטריט סוגרת את חודש נובמבר הגרוע מאז 2008: כמה איבדו המדדים?",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565365",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-11-30T21:00:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1765899591/direct/AP22040486850744_oftjdv.jpg"
+        },
+        {
+          "id": "9e992af81a",
+          "title": "הנגיד על הסנקציות: \"אם הן יזלגו למערכת הפיננסית ולמערכת הבנקאית, יהיה חמור\"",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565668",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-11-30T19:38:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796062803/WhatsApp_Image_2026-11-30_at_19.50.52_ezmdzh.jpg"
+        },
+        {
+          "id": "bb73f11ac2",
+          "title": "נובמבר הגרוע מאז 2008: מה ההיסטוריה מלמדת על הסיכוי ל\"סנטה ראלי\"",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565606",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-01T03:59:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1793365850/shutterstock_2832563063_mwvon1.jpg"
+        },
+        {
+          "id": "4799df3787",
+          "title": "לראשונה מאז 2020 — הממשלה מבקשת למשוך דיווידנד מחברת החשמל",
+          "url": "https://www.themarker.com/news/energy/2026-12-01/ty-article/.premium/000001a2-2c1e-d839-a9bf-2e3e36d70000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-01T04:02:26+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-2c5b-d445-a3ab-eefb39c30000/c6/1a/3ca3c2f64cdb98b47126942bea52/815560.jpg?width=108&height=81"
+        },
+        {
+          "id": "1b75c89826",
+          "title": "בורסות אסיה פותחות את דצמבר בעליות; סיאול עולה ב-2.4%",
+          "url": "https://www.themarker.com/wallstreet/2026-12-01/ty-article-live/000001a2-2625-d0a2-afb7-763f3e7e0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-01T05:10:00+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-3005-df92-a1ff-71effe890000/15/1d/8b3480b1486ba17c63aa7534ddec/916315.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "אנבידיה חושפת רצף עסקאות ענק בישראל, עם פריסת כ-200 אלף מעבדים בשווי כ-30 מיליארד דולר עד 2030. בתעשיית ההייטק נבחנות גם השפעות הבינה המלאכותית על תחום הסייבר ועל שוק העבודה.",
+      "headlines": [
+        {
+          "id": "5f7ad2289a",
+          "title": "אנבידיה חושפת רצף עסקאות נדיר בישראל: 200 אלף מעבדים ב־30 מיליארד דולר",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565615",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-11-30T17:00:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1677513953/direct/shutterstock_1053218069_pgub2g.jpg"
+        },
+        {
+          "id": "02394f7238",
+          "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+          "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-11-30T19:03:50+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2025/12/AFP__20251028__82AU2TB__v1__HighRes__NvidiaCeoJensenHuangDeliversKeynoteAtNvidiaGtcC-1024x640.jpg"
+        },
+        {
+          "id": "0b79f468a1",
+          "title": "ענקיות ה–AI רוצות לשלוט בסייבר. גלי ההדף יגיעו להייטק הישראלי",
+          "url": "https://www.themarker.com/technation/2026-12-01/ty-article/.highlight/000001a2-2bc4-d4e3-a3a6-fbef68cf0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-01T04:10:21+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-2c64-d445-a3ab-eeff11420001/a0/f2/43d6ae664d55963f043d579c2dbf/altamod.jpeg?width=108&height=81"
+        },
+        {
+          "id": "d3b8f0be36",
+          "title": "עידן הבינה המלאכותית של ישראל מתחיל עכשיו",
+          "url": "https://www.ynet.co.il/news/article/hkcjfpqkmx",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-01T03:41:00+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/23/r1DEGm1Hfe/r1DEGm1Hfe_0_53_1000_563_0_medium.jpg"
+        },
+        {
+          "id": "8b6050b0b1",
+          "title": "\"הגענו למבוי סתום\": הישראלי הבכיר באמזון על הקושי להתחרות באנבידיה והרכישה הישראלית",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565677",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-01T05:24:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1659635645/COT_Pic/e0e5c172-5b34-480f-a893-6afb44eaa26b_rswmhx.jpg"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "כנסיות ומנזר הוצתו בכפרים ליד רמאללה בפעולה שהוגדרה כפשיעה לאומנית, וצה\"ל גינה את האירוע. בד בבד מתנהל דיון ציבורי סביב מעמד החרדים בצבא ובמשפט, לרבות יוזמה להסרת מעמד פלילי מעריקי גיוס.",
+      "headlines": [
+        {
+          "id": "ee879c779b",
+          "title": "פורעים יהודים הציתו כנסיות ומנזר ליד רמאללה, צה\"ל: \"הם פוגעים במדינה\"",
+          "url": "https://www.ynet.co.il/news/article/syotucij7l",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-01T05:25:28+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/S1bmeFRj1me/S1bmeFRj1me_0_392_464_262_0_medium.jpg"
+        },
+        {
+          "id": "a9a8895545",
+          "title": "כנסיות הוצתו בכפרים ליד רמאללה: \"נקמה\"",
+          "url": "https://www.walla.co.il/news/law/383963913",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-01T04:56:11+00:00",
+          "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796106853768_walla-media-picture_1200x1600.webp?width=500"
+        },
+        {
+          "id": "14822f3e30",
+          "title": "07:32 פשיעה לאומנית בכפרים פלסטיניים: ניסיון הצתת כנסייה ורכבים, ריסוס גרפיטי \"מלחמת דת\"",
+          "url": "https://www.maariv.co.il/breaking-news/article-1394036",
+          "source": "maariv",
+          "source_label": "מעריב",
+          "source_label_he": "מעריב",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "c3a136d067",
+          "title": "UTJ said to seek nixing of 100,000 Haredi draft dodgers’ criminal status in coalition talks",
+          "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-01T04:04:46+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261122-89f2d9-1024x640.jpg"
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "label_he": "סביבה ואקלים",
+      "summary_he": "תחזית חדשה מצביעה על מערכת גשם חריגה הצפויה להביא להצפות ושיטפונות, ובמקביל מדווח על חורף קשה גם באיראן. בנוסף, במרומי החרמון צפוי שלג לקראת חנוכה.",
+      "headlines": [
+        {
+          "id": "5bb846ce7b",
+          "title": "לקראת מערכת גשם חריגה: חשש מהצפות ושיטפונות | התחזית המלאה - והמכ\"ם",
+          "url": "https://www.ynet.co.il/news/article/bkdaems1xl",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-01T03:57:47+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/BJEcfXjJ7x/BJEcfXjJ7x_0_0_850_479_0_medium.jpg"
+        },
+        {
+          "id": "abed67bc4e",
+          "title": "החורף מגיע לקראת חנוכה: גשמים עד שבת - ושלג במרומי החרמון",
+          "url": "https://www.makorrishon.co.il/news/weather/article/399133",
+          "source": "makor_rishon",
+          "source_label": "מקור ראשון",
+          "source_label_he": "מקור ראשון",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "27ef73439c",
+          "title": "משבר גז חמור בעקבות המלחמה: באיראן מתכוננים לחורף קשה במיוחד",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565575",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-01T04:03:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796046053/MT1ZUMA000TY3FPK_RTRMADP_3_ZUMA_mxhdqp.jpg"
+        }
+      ]
+    }
+  ],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "israel_hayom",
+    "kan"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Israeli political and security matters continue to evolve amid international engagement, with formateur Gadi Eisenkot discussing regional stability and Hamas disarmament with U.S. officials. Retired Israeli generals are actively involved in protecting Palestinians from settler violence in the West Bank. Jewish communities and educational institutions worldwide are addressing complex questions about Holocaust remembrance and the history of Jewish migration from Arab countries, while antisemitic incidents on university campuses remain a persistent concern.",
+      "headlines": [
+        {
+          "id": "82056c2312",
+          "title": "Israeli formateur Gadi Eisenkot discusses Iran and Hamas disarmament in phone call with Donald Trump",
+          "url": "https://www.hln.be/buitenland/israelische-formateur-gadi-eisenkot-bespreekt-iran-en-ontwapening-hamas-in-telefoongesprek-met-donald-trump~a618f0cc/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-01T07:19:00+00:00",
+          "image_url": "https://images.hln.be/ZThhYzI1Y2MxYmM3YjFkMTliZTkvZGlvLzI4MDg5NzExOC9maXQtd2lkdGgvNDAw/gadi-eisenkot-who-is-tasked-with-forming-the-next-israeli-government-attends-a-conference-at-the-knesset-parliament-in-jerusalem-on-november-25-2026-israeli-lawmakers-gave-initial-approval-for-a-bill-to-create-a-state-commission-of-inquiry-into-the-security-failures-that-led-to-hamas-s-unprecedented-october-7-2023-attack-in-a-preliminary-reading-65-members-of-parliament-voted-in-favour-and-50-against-the-bill-put-forward-by-a-lawmaker-from-the-party-of-prime-ministerial-hopeful-gadi-eisenkot-photo-by-ilia-yefimovich-afp-11-29-2026-washington-district-of-columbia-united-states-of-america-united-states-president-donald-j-trump-speaks-to-the-press-pool-after-he-and-first-lady-melania-trump-disembark-from-marine-one-as-they-arrive-on-the-south-lawn-of-the-white-house-in-washington-dc-usa-following-their-spending-the-thanksgiving-weekend-at-palm-beach-florida-on-sunday-november-29-2026-ron-sachs-pool-via-cnp-polaris-only-belgium-local-caption-08352523"
+        },
+        {
+          "id": "25c13d0262",
+          "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-01T06:12:20+00:00",
+          "image_url": null
+        },
+        {
+          "id": "26e86e8ade",
+          "title": "Jewish studies scholars defend Penn State lecture on 'decolonizing' Holocaust museums",
+          "url": "https://www.jta.org/2026/11/30/united-states/jewish-studies-scholars-defend-penn-state-lecture-on-decolonizing-holocaust-museums",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-01T00:08:18+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/GettyImages-480793042-scaled.jpg"
+        },
+        {
+          "id": "ea4ed40d90",
+          "title": "Israeli students to learn about the mass exodus of Jews from Arab countries",
+          "url": "https://www.jta.org/2026/11/30/israel/israeli-students-to-learn-about-the-mass-exodus-of-jews-from-arab-countries",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-11-30T23:06:55+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/Untitled-Design-43.jpg"
+        },
+        {
+          "id": "0b90939e86",
+          "title": "Rudy Giuliani: antisemitism is more common than hostility toward Muslims",
+          "url": "https://www.jta.org/2026/11/30/ny/rudy-giuliani-antisemitism-is-more-common-than-hostility-toward-muslims",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-11-30T22:00:00+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/Giuliani.jpg"
+        },
+        {
+          "id": "ca02c0e3b7",
+          "title": "Rutgers investigating possible antisemitic motivations after reported robbery, assault",
+          "url": "https://www.jta.org/2026/11/30/united-states/rutgers-investigating-possible-antisemitic-motivations-after-reported-robbery-assault",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-11-30T21:27:20+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/Rutgers_University_55143272535.jpg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium faces significant political challenges as party leaders remain unable to resolve a budget deadlock that continues to destabilize government operations. The country is also experiencing infrastructure vulnerabilities related to soil movement affecting essential services in multiple regions. Emergency response systems have been upgraded to serve citizens in their preferred languages, and Belgium has seen a record number of people acquire Belgian citizenship in recent years, reaching an unprecedented 69,017 naturalizations.",
+      "headlines": [
+        {
+          "id": "1a7eeb02af",
+          "title": "The government of stumbling affairs: 'They refuse to fall, yet they already lie on the ground'",
+          "url": "https://www.demorgen.be/nieuws/de-regering-van-strompelende-zaken-ze-weigeren-te-vallen-en-toch-liggen-ze-al-op-de-grond~b409c15e/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-01T05:30:00+00:00",
+          "image_url": "https://image.demorgen.be/258002857/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "b958c746ad",
+          "title": "Political liveblog: Party leaders find no way out of budget deadlock",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/ze-blijven-in-cirkeltjes-draaien-partijvoorzitters-vinden-nog~1796023339820/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "9b257bbf03",
+          "title": "69,017 new Belgians: number of Belgian naturalizations reaches unprecedented level",
+          "url": "https://www.hln.be/binnenland/69-017-nieuwe-belgen-aantal-verwervingen-belgische-nationaliteit-bereikt-ongekend-niveau~a92e097e/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-01T06:35:00+00:00",
+          "image_url": "https://images.hln.be/N2M3MmU3Yjc5MGRlYTVhYzFmMmMvZGlvLzE0ODA1NTg2Ny9maXQtd2lkdGgvNDAw/carte-d-identite-identiteitskaart-10-4-2013-pict-by-didier-lebrun-photo-news"
+        },
+        {
+          "id": "4b0282ee87",
+          "title": "Soil moves beneath 10 percent of essential infrastructure in Belgium: here's how it is in your region",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/bodembewegingen-belgie-risico-seveso-ziekenhuizen-scholen/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Spanish politics experienced a major shift as Prime Minister Pedro Sánchez stepped down as leader of the socialist party amid ongoing political tensions. Estonia took the controversial decision to close its border with Russia, drawing criticism from local residents concerned about the move's implications. The UK economy continues to show cooling trends, with annual house price growth stalling at its weakest level in nearly three years due to higher living costs and mortgage rates.",
+      "headlines": [
+        {
+          "id": "18aea66fe2",
+          "title": "Spain: Premier Sánchez steps down as leader of socialist party",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-sanchez-stapt-op-als-leider-socialistische-partij~1795856295403/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "94907cc26c",
+          "title": "Estonia closes border with Russia, border residents are angry: 'The stupidest thing they could have done'",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/11/30/video-grens-estland-rusland-gaat-dicht/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "244c8b3aac",
+          "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+          "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-01T07:47:40+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/ce09845c4f4af61540fc6541989af6d462365428/218_0_4217_3373/master/4217.jpg?width=700&quality=85&auto=format&fit=max&s=c82bf74081bef92834cd3a188f795aa0"
+        },
+        {
+          "id": "7c131cb9a3",
+          "title": "Donald Trump steps back and the EU darkens the sun: eight wild predictions for 2027",
+          "url": "https://www.demorgen.be/nieuws/donald-trump-stapt-op-en-de-eu-verduistert-de-zon-acht-wilde-voorspellingen-voor-2027~bb289e6a/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-01T07:30:14+00:00",
+          "image_url": "https://image.demorgen.be/280874948/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "In the United States, a judge blocked the execution of a man convicted of a mass shooting that killed 13 people in Texas, marking a significant development in a capital punishment case. Australia saw a significant political shift as the Greens secured enough seats to become Victoria's opposition party, surpassing Labor in parliamentary representation. Meanwhile, Russia has proposed a local ceasefire to allow repairs to Ukraine's Zaporizhzhia nuclear plant, while reports indicate a Russian cargo ship may have sunk off Egypt's coast, with implications for regional shipping routes.",
+      "headlines": [
+        {
+          "id": "8dbac34a5b",
+          "title": "American judge halts execution of man who shot 13 people in Texas",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/amerikaanse-rechter/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "51c0ae2ecd",
+          "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-01T05:41:13+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=700&quality=85&auto=format&fit=max&s=c06a765960faca0c8d80f560c47a37d2"
+        },
+        {
+          "id": "b21e92304f",
+          "title": "Russia wants local ceasefire for repairs to Zaporizhzhia nuclear plant; Russian cargo ship possibly sunk off coast of Egypt",
+          "url": "https://www.demorgen.be/oorlog-in-oekraine/live-rusland-wil-lokaal-bestand-voor-reparatie-kerncentrale-zaporizja-reuters-russisch-vrachtschip-vermoedelijk-gezonken-voor-de-kust-van-egypte~b38bed0a/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T05:45:00+00:00",
+          "image_url": "https://image.demorgen.be/280403154/roi/320/320/2416.74/1439.76/afbeelding"
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
