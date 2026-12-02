@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-02T08:33:09.422409+00:00",
+  "date": "2026-12-02",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "b0ab5e459f",
+        "title": "צ'אק שומר גבר על ואן הולן ונבחר למנהיג הרוב הדמוקרטי בסנאט",
+        "url": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/.premium/000001a2-3208-d82c-a7ab-feec67240000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-01T16:10:27+00:00",
+        "image_url": null
+      },
+      {
+        "id": "22fb151f11",
+        "title": "21:21 פיתח אמצעי לחימה: סגן ראש המערך האווירי של חמאס חוסל בחאן יונס",
+        "url": "https://www.maariv.co.il/breaking-news/article-1394385",
+        "source": "maariv",
+        "source_label": "מעריב",
+        "source_label_he": "מעריב",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "ca63f8125d",
+        "title": "לקראת ממשלה חדשה — דרישות הביטחון, החרדים והערבים לא ישאירו הרבה כסף לרפורמות",
+        "url": "https://www.themarker.com/news/macroeconomics/2026-12-02/ty-article/.premium/000001a2-320e-d4e3-a3a6-f32fb0b30000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-02T04:06:10+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-3260-d763-a5aa-7afc97d80000/d5/c9/f3bb3e034e188e6ac46773a72ace/293235.jpg?width=108&height=81"
+      },
+      {
+        "id": "71d5e18007",
+        "title": "דיווח: נתניהו ווידא במהלך סוף השבוע שצה\"ל והמוסד ערוכים לתקיפה באיראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-da7f548393232a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-01T16:40:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/29/F261125CG240_autoOrient_i.jpg"
+      },
+      {
+        "id": "8a7097a998",
+        "title": "הנמל הרוס והעיר תחת אש, אך תושבי אודסה מסרבים להתכופף בפני פוטין",
+        "url": "https://www.haaretz.co.il/news/world/europe/2026-12-01/ty-article/.premium/000001a2-31ec-de44-abbe-f1fe61d90000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-01T15:36:10+00:00",
+        "image_url": null
+      },
+      {
+        "id": "bc2c292bd0",
+        "title": "US 7th graders sang Nazi marching song to Jewish classmates, complaint says",
+        "url": "https://www.timesofisrael.com/us-7th-graders-sang-nazi-marching-song-to-jewish-classmates-complaint-says/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-12-01T18:21:52+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/Untitled-1-1024x640.jpg"
+      },
+      {
+        "id": "550a7c5562",
+        "title": "מהומה ועימותים בירושלים: חרדים חסמו את כיכר ספרא, המשטרה פינתה עם מכת\"זית",
+        "url": "https://www.ynet.co.il/news/article/b10oy53j7l",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-01T19:21:46+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/HyvmR53Jmg/HyvmR53Jmg_112_59_721_406_0_medium.jpg"
+      },
+      {
+        "id": "be61361d7a",
+        "title": "המכות הקטלניות שהביאו למותו של לוחם ה-MMA",
+        "url": "https://sports.walla.co.il/item/3878246",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-01T21:31:10+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/4/1/2/3/4123309-46.png"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": []
+}
