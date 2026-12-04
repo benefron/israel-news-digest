@@ -1,0 +1,513 @@
+{
+  "generated_at": "2026-12-04T07:52:10.431130+00:00",
+  "date": "2026-12-04",
+  "degraded": false,
+  "top_general": {
+    "summary_he": "ממשלת ישראל נתונה במשבר פוליטי כאשר בנט עזב את הקואליציה, מה שהותיר את ממשלת אייזנקוט ללא רוב קולות בכנסת. צה\"ל מתכונן להכנסת כוח ייצוב של עד 500 חיילים לעזה בתוך 60 יום. בגיאופוליטיקה, הסכסוך בין ארה\"ב לאיראן הסלים עם דיווחים על נזקים כבדים לצד האמריקני.",
+    "headlines": [
+      {
+        "id": "98f7aedc66",
+        "title": "בנט נותר לבד, ואיזנקוט בדרך לממשלת מיעוט: האם היא תוכל לתפקד בלי רוב?",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566206",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-03T17:00:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/c_auto,h_392,w_800/l_COT_Pic:hamashrokit-sagol_b5hjlt/c_scale,fl_relative,w_0.25/fl_layer_apply,fl_no_overflow,g_center,x_274,y_-108/v1796289602/D_ST1322_1_gimdny.jpg"
+      },
+      {
+        "id": "c0fb243a19",
+        "title": "מפקד כוח הייצוב לעזה: עד 500 חיילים ייכנסו לרצועה בתוך 60 יום",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-03/ty-article/.premium/000001a2-3b83-df92-a1ff-7bef2a4c0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-03T15:30:19+00:00",
+        "image_url": null
+      },
+      {
+        "id": "8ea00a91cc",
+        "title": "דיווח: הלחימה בין ארה\"ב לאיראן הסלימה בשבועות האחרונים - האמריקנים ספגו נזק כבד יותר ממה שפורסם",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-f78e7857f1932a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-03T08:00:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/20/irannew_201101_re_autoOrient_i.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "ישראל נמצאת תחת לחץ ביטחוני תמידי בעזה. בסוריה, מפקד חיל הים הסורי נהרג בתקיפת חות'ים, וסעודיה יירטה טיל שנשלח לעבר ריאד. בעולם, אוסטרליה הזהירה מפני פיגועים אנטישמיים בחנוכה, והתחזקה המתיחות הדיפלומטית בין ישראל למקסיקו בשל אנטישמיות.",
+    "headlines": [
+      {
+        "id": "8c0664b48d",
+        "title": "לידיעת הממשלה החדשה: עזה לא מחכה",
+        "url": "https://www.ynet.co.il/news/article/yokra14978426",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-03T22:00:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/H1gewkCCJQx/H1gewkCCJQx_0_0_1920_1080_0_medium.jpg"
+      },
+      {
+        "id": "0f73fea0a2",
+        "title": "מפקד חיל הים הסורי וקצינים נוספים נהרגו בתקיפה של החות'ים בסעודיה",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-03e061c6a6c32a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-03T16:15:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/10/07/07T181027Z_177303484_RC2BXNA1NJSY_RTRMADP_3_IRAN_autoOrient_i.jpg"
+      },
+      {
+        "id": "0271984293",
+        "title": "סעודיה: יירטנו טיל שיוט ששיגרו החות'ים לעבר ריאד",
+        "url": "https://www.walla.co.il/news/breaking-news/383964495",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-04T00:25:51+00:00",
+        "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+      },
+      {
+        "id": "9b2f9a541b",
+        "title": "אוסטרליה מזהירה מפני פיגועים נגד יהודים בחנוכה: חשש למתקפות חיקוי של הטבח בבונדי",
+        "url": "https://www.walla.co.il/news/breaking-news/383964478",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-03T17:18:01+00:00",
+        "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+      },
+      {
+        "id": "a386f88704",
+        "title": "הקרע מעמיק: בקבוקי תבערה וקריאות \"יהודים החוצה\" - עימות דיפלומטי חריף בין ישראל למקסיקו",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-877b63a8c1b32a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-03T08:13:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/03/mexico555555556_re_autoOrient_i.jpg"
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "דוח מצביע על כך שבנט פעל בניגוד להבטחותיו. בארה\"ב, הדמוקרטים זכו במושב ה־260 בבית הנבחרים. רוביו הציע דעה שונה מזו של טראמפ בנוגע להסכם שלום עם רוסיה באוקראינה.",
+      "headlines": [
+        {
+          "id": "1154505ad7",
+          "title": "במעשיו, בנט הפנה גב להבטחה בעלת המשקל הרגשי והערכי הכבד מכולן",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/.highlight/000001a2-3d64-dd1f-a9a3-bd67f1c50000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-04T04:00:21+00:00",
+          "image_url": null
+        },
+        {
+          "id": "7ba7d6ccac",
+          "title": "ניצחון נוסף לדמוקרטים בארה\"ב: זכו במושב ה-260 בבית הנבחרים",
+          "url": "https://www.walla.co.il/news/breaking-news/383964497",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-04T01:50:30+00:00",
+          "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+        },
+        {
+          "id": "e704ef2525",
+          "title": "רוביו סותר את טראמפ: רוסיה אינה רצינית לגבי הסכם שלום באוקראינה | דיווח",
+          "url": "https://www.mako.co.il/news-world/2026_q4/Article-0ae5d1697fd32a1026.htm",
+          "source": "mako",
+          "source_label": "N12",
+          "source_label_he": "N12",
+          "published_at": "2026-12-04T04:45:00+00:00",
+          "image_url": "https://img.mako.co.il/2026/12/04/R3_re_autoOrient_i.jpg"
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "שוק הנדל\"ן בבריטניה משקף ירידה בביקוש וצניחה בבנייה. בעולם, הפרעות כלכליות גלובליות השפיעו על השווקים. בישראל, מתעורר דיון על ההשלכות הכלכליות של הצרכים הביטחוניים-צבאיים.",
+      "headlines": [
+        {
+          "id": "1bba27c2e3",
+          "title": "ביקוש נמוך, צניחה בבנייה וירידת מחירים: שוק הנדל\"ן בבריטניה כבר לא מחכה לאף אחד",
+          "url": "https://www.themarker.com/weekend/2026-12-04/ty-article-magazine/.highlight/000001a2-360c-d445-a3ab-f6bf14860000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-04T04:23:24+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-360b-d445-a3ab-f6bbf7130000/a0/87/e83c4293453f8d4ec76b86ddd68e/67553171.JPG?width=108&height=81"
+        },
+        {
+          "id": "cf407a80c8",
+          "title": "המקררים התחממו, הקריפטו נגנב והבנקים נלחצו: באפריל קרה משהו ששינה את כללי המשחק בעולם",
+          "url": "https://www.themarker.com/weekend/2026-12-04/ty-article-magazine/.highlight/000001a2-309e-d763-a5aa-78be0ed70000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-04T04:14:13+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-366b-d839-a9bf-366be8630001/ec/73/dabd51a548799699f9840d31bdb8/opening.jpg?width=108&height=81"
+        },
+        {
+          "id": "1eb363ac09",
+          "title": "4,000 שקל בחודש הם רק ההתחלה: המהפכה שצה\"ל באמת צריך",
+          "url": "https://www.maariv.co.il/news/opinions/article-1395234",
+          "source": "maariv",
+          "source_label": "מעריב",
+          "source_label_he": "מעריב",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "label_he": "בריאות ורפואה",
+      "summary_he": "תאונות דרכים במהלך היום הביאו לפציעות: חמישה נפגעים בתאונה בכביש 557 סמוך למעבר תאנים, וצעירה בת 22 נפצעה קשה בתאונה בין משאית לרכב בכביש 505.",
+      "headlines": [
+        {
+          "id": "b55cce5663",
+          "title": "22:31 חמישה פצועים בתאונת דרכים בכביש 557 סמוך למעבר תאנים, בהם בן 47 במצב בינוני",
+          "url": "https://www.maariv.co.il/breaking-news/article-1395235",
+          "source": "maariv",
+          "source_label": "מעריב",
+          "source_label_he": "מעריב",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "8aa937ded7",
+          "title": "צעירה בת 22 נפצעה קשה בתאונה בין משאית לרכב בכביש 505",
+          "url": "https://www.walla.co.il/news/breaking-news/383964461",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-03T15:17:08+00:00",
+          "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "מנכ\"ל אנבידיה ג'נסן הואנג הופיע בשימוע פומבי בקונגרס האמריקני. בתחום הבינה המלאכותית, מערכות AI מתמודדות עם קשיים בעיבוד ספרים מסוימים.",
+      "headlines": [
+        {
+          "id": "3cd4ec1749",
+          "title": "מנכ\"ל אנבידיה ג'נסן הואנג בשימוע פומבי בקונגרס האמריקני",
+          "url": "https://www.walla.co.il/news/breaking-news/383964460",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-03T15:06:12+00:00",
+          "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+        },
+        {
+          "id": "a073a9aa32",
+          "title": "גם AI מסתבך: הספרים שאיש לא יכול לקרוא",
+          "url": "https://www.israelhayom.co.il/magazine/shishabat/article/21973436",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "culture_entertainment",
+      "label_he": "תרבות ובידור",
+      "summary_he": "דיון בכדורסל הישראלי סביב ביצועי ההגנה של מכבי תל אביב.",
+      "headlines": [
+        {
+          "id": "9021ace958",
+          "title": "\"לא יכול להיות שמכבי תל אביב מרשה לעצמה לא לרדת להגנה\"",
+          "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995295",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "label_he": "סביבה ואקלים",
+      "summary_he": "ישראל מתמודדת עם קשיים בהגנה מפני הצפות בשל בירוקרטיה וחסך בתקציבים.",
+      "headlines": [
+        {
+          "id": "268b334c31",
+          "title": "Israel struggling to weather floods due to red tape, low budgets — study",
+          "url": "https://www.timesofisrael.com/israel-struggling-to-weather-floods-due-to-red-tape-low-budgets-study/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-04T01:24:20+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261202YS32-1024x640.jpg"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "צעירים בישראל, כולל מרצה שהוריד את כיפתו ויהודי מטהרן, נלחמים נגד אנטישמיות. באינדונזיה, מהומות בפפואה הסתיימו במותם של 62 הרוגים לפחות.",
+      "headlines": [
+        {
+          "id": "36caa8c92f",
+          "title": "המרצה שהוריד את הכיפה, היהודי מטהרן: הצעירים שנאבקים באנטישמיות",
+          "url": "https://www.ynet.co.il/news/article/rj7kmfylxl",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-03T23:29:47+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/rkx4sGfkxXg/rkx4sGfkxXg_0_0_1280_855_0_medium.jpg"
+        },
+        {
+          "id": "c983876373",
+          "title": "לפחות 62 הרוגים במהומות בחבל פפואה שבאינדונזיה",
+          "url": "https://www.walla.co.il/news/breaking-news/383964525",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-04T06:18:13+00:00",
+          "image_url": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg"
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "קו רכבל חדש בירושלים מחבר את שכונת גילה למרכז העיר. בשוק הדיור, משפחה רכשה דירת ארבעה חדרים בתל אביב תמורת 5.3 מיליון שקל.",
+      "headlines": [
+        {
+          "id": "da977e4a45",
+          "title": "Jerusalem opening new light rail line connecting Gilo neighborhood to city center",
+          "url": "https://www.timesofisrael.com/jerusalem-set-to-open-new-light-rail-line-connecting-gilo-neighborhood-to-city-center/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-03T17:55:19+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/l4-1024x640.png"
+        },
+        {
+          "id": "f3fcecf8a8",
+          "title": "במטרה להתקרב לילדים: עזבו בית גדול ורכשו דירת 4 חדרים ב-5.3 מיליון שקל",
+          "url": "https://www.themarker.com/realestate/2026-12-04/ty-article/.highlight/000001a2-3bd3-dd1f-a9a3-bff725b40000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-04T04:02:57+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-3bd5-d919-afbb-fbff06d40001/45/96/9449bda8463c95d528fd46662f15/gush.png?width=108&height=81"
+        }
+      ]
+    }
+  ],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13"
+  ],
+  "sources_failed": [
+    "i24"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Two sources report that an international stabilization force is preparing to deploy its first 500 troops to Gaza in the coming weeks, marking a significant development in the Israeli-Palestinian conflict. Additionally, hundreds of students at Rutgers University gathered to condemn an assault on a Jewish student, highlighting ongoing concerns about antisemitic incidents in the United States.",
+      "headlines": [
+        {
+          "id": "73f7916b42",
+          "title": "Israeli-Palestinian conflict LIVEBLOG: Pilot project with 500 international troops in Gaza to start in coming weeks: 'Biggest step in recent months'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-troepen-in-gaza-gaat-komend~1787143375321/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "e40b49f7b1",
+          "title": "Live - Stabilization force in Gaza to deploy first 500 personnel in coming months",
+          "url": "https://www.demorgen.be/snelnieuws/live-eisenkot-stuurt-aan-op-inauguratie-van-nieuwe-israelische-regering-op-maandag-nog-deal-in-de-maak-met-ultraorthodoxe-partij~ba7f8873/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-04T07:08:00+00:00",
+          "image_url": "https://image.demorgen.be/280980130/roi/320/320/691.1999999999999/529.2/afbeelding"
+        },
+        {
+          "id": "47abc4051e",
+          "title": "Rutgers students turn out by the hundred to condemn assault of Jewish student",
+          "url": "https://www.jta.org/2026/12/03/united-states/rutgers-jewish-student-attack-condemned",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-04T04:31:32+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/RutgersChabad.png"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "One in five Flemish families lack the financial reserves to cover an unexpected expense of 1,000 euros, reflecting broader economic hardship in the region. The Flemish government is investing 7 million euros in Overkop affordable housing while addressing road safety by activating 38 previously dormant speed cameras starting in early 2027. The region is also experiencing growing demand for cybersecurity specialists as organizations seek to bolster their defenses against cyber threats.",
+      "headlines": [
+        {
+          "id": "26f1c6eba7",
+          "title": "1 in 5 Flemish families cannot afford unexpected expense of 1,000 euros",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/1-op-de-5-vlaamse-gezinnen-kan-onverwachte-uitgave-van-1-000-eur/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "20bfeb680c",
+          "title": "Flanders invests 7 million euros in Overkop houses, but spending oversight falls short",
+          "url": "https://www.hln.be/binnenland/vlaanderen-investeert-7-miljoen-euro-in-overkop-huizen-maar-controle-op-besteding-schiet-tekort~a6ee034f/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-04T07:19:00+00:00",
+          "image_url": "https://images.hln.be/Y2EwZGEzNGE4MzI3MTBmYWVlMWIvZGlvLzE3OTgxMzU1NS9maXQtd2lkdGgvNDAw/overkop-huis-overkophuis-over-kop-inkijk"
+        },
+        {
+          "id": "96284a2de5",
+          "title": "Flanders to activate 38 'dormant' speed cameras starting early 2027",
+          "url": "https://www.demorgen.be/nieuws/vlaanderen-zet-begin-2027-38-slapende-trajectcontroles-aan~b761949a/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-04T06:37:47+00:00",
+          "image_url": "https://image.demorgen.be/272235622/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "342716fcc2",
+          "title": "Demand for cybersecurity specialists in Flanders rises sharply",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/stijging-vraag-cybersecurity-specialisten-vacatures-hacking/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Germany is increasing military aid to Ukraine in response to escalating Russian attacks, with recent bombardments on Kyiv and surrounding areas resulting in at least six deaths and 53 wounded. NATO faces critical questions about its role and response as missiles and drones continue to strike across Europe. Russia has summoned ambassadors following a controversial leaked transcript of a conversation between French President Macron and British Prime Minister Burnham, escalating diplomatic tensions. Meanwhile, Italian Prime Minister Meloni is hosting leaders of Europe's far-right parties, including Le Pen and Abascal, reflecting growing coordination among right-wing political movements on the continent.",
+      "headlines": [
+        {
+          "id": "564a4aa9ae",
+          "title": "Germany supplies more air defense to Ukraine due to increased Russian attacks",
+          "url": "https://www.demorgen.be/oorlog-in-oekraine/live-rusland-ontbiedt-franse-en-britse-ambassadeurs-om-vermeend-gesprek-dat-parijs-en-londen-nepnieuws-noemen~b38bed0a/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-04T06:47:00+00:00",
+          "image_url": "https://image.demorgen.be/280970489/roi/320/320/2416.74/1439.76/afbeelding"
+        },
+        {
+          "id": "88eb292851",
+          "title": "Death toll from bombardments on Kyiv and surrounding areas rises to 6 dead and 53 wounded",
+          "url": "https://www.hln.be/buitenland/aantal-slachtoffers-na-bombardementen-op-kiev-en-omgeving-loopt-op-tot-6-doden-en-53-gewonden~a93df6b5/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-04T06:22:00+00:00",
+          "image_url": "https://images.hln.be/ODM2MjAzZDJkMjI2MzYxMTg4MzAvZGlvLzI4MDk3NTIwNi9maXQtd2lkdGgvNDAw/editors-note-graphic-content-medical-workers-carry-a-wounded-person-out-of-a-shopping-centre-to-an-emergency-vehicle-following-a-drone-attack-that-killed-at-least-four-people-and-injured-others-in-kyiv-on-december-3-2026-amid-the-russian-invasion-of-ukraine-photo-by-vladyslav-musiienko-afp"
+        },
+        {
+          "id": "3c5cd3d4d2",
+          "title": "As missiles and drones hit Europe, what's next for NATO?",
+          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-04T03:00:00+00:00",
+          "image_url": null
+        },
+        {
+          "id": "82c734bcf7",
+          "title": "Russia summons ambassadors after controversial 'leaked' transcript of conversation between French President Macron and British PM Burnham",
+          "url": "https://www.demorgen.be/nieuws/rusland-ontbiedt-ambassadeurs-na-omstreden-gelekte-transcriptie-van-gesprek-tussen-franse-president-macron-en-britse-premier-burnham~bcbc19be/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-04T05:43:00+00:00",
+          "image_url": "https://image.demorgen.be/280912102/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "fc5120e996",
+          "title": "'Setting the agenda': Meloni to welcome Le Pen and Abascal at meeting of Europe's aspiring far right",
+          "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-04T05:00:37+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/b500dde64d04449e69615e41f28f1d373bb9f820/114_0_3605_2884/master/3605.jpg?width=700&quality=85&auto=format&fit=max&s=7aa65dffe3a48adf5fbd2f39ea5ce5d2"
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "Former US President Trump claims that controversy surrounding the Nobel Committee's leadership change is evidence of political interference aimed at preventing him from receiving the prize. A UK study reveals significant healthcare disparities, finding that general practitioners in wealthy areas receive 15 times more funding for child vaccination programs than those in disadvantaged areas. Australia is experiencing an extreme heatwave, with record temperatures disrupting transportation and prompting authorities to offer free swimming pool access and issue warnings for pet safety. Tech entrepreneur Elon Musk projects that self-driving Tesla vehicles will operate worldwide within the next year, potentially transforming global transportation.",
+      "headlines": [
+        {
+          "id": "b96235ad70",
+          "title": "Trump sees evidence of political interference in Nobel Committee chaos: 'That's why I didn't get the prize'",
+          "url": "https://www.demorgen.be/snelnieuws/live-trump-ziet-in-onrust-rond-nobelcomite-bewijs-van-politieke-inmenging-daarom-heb-ik-prijs-niet-gekregen-democraten-halen-na-hertelling-260e-zetel-binnen~b13cc951/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-04T06:10:00+00:00",
+          "image_url": "https://image.demorgen.be/280987244/roi/320/320/3180/1640.4099999999999/afbeelding"
+        },
+        {
+          "id": "279b45da00",
+          "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds",
+          "url": "https://www.theguardian.com/society/2026/dec/04/gps-in-rich-parts-of-england-get-15-times-more-money-to-boost-child-vaccination-than-poorest-areas-study-finds",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-04T07:00:38+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/e7b65f21db9d3e23baede93ffb1e0fec003810be/364_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=d9d8a038b140393f7adca840931d4dc0"
+        },
+        {
+          "id": "b25614bbe8",
+          "title": "Australia swelters through 'scorcher' heatwave with train delays, pet warnings and free pool entry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-04T07:00:38+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/5debff3ec859d94c1e0af16f228fdd28ef32cba6/468_0_4664_3733/master/4664.jpg?width=700&quality=85&auto=format&fit=max&s=eeddfbbc8c6a19c071412a136fc0b6f8"
+        },
+        {
+          "id": "7a21ceda41",
+          "title": "Musk expects self-driving Teslas to work worldwide within a year",
+          "url": "https://www.hln.be/buitenland/musk-verwacht-dat-zelfrijdende-tesla-s-over-een-jaar-wereldwijd-werken~a962ab5b/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-04T07:36:14+00:00",
+          "image_url": "https://images.hln.be/NGI0MmFhOGY1YzNiNDc3OWYxOWQvZGlvLzI4MDk4NjEzNS9maXQtd2lkdGgvNDAw/krakow-poland-january-22-spacex-x-formerly-known-as-twitter-and-tesla-ceo-elon-musk-speaks-during-live-interview-with-ben-shapiro-at-the-symposium-on-fighting-antisemitism-on-january-22-2024-in-krakow-poland-the-symposium-on-anti-semitism-organized-by-the-european-jewish-association-was-held-ahead-of-international-holocaust-remembrance-day-on-january-27-photo-by-omar-marques-getty-images"
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
