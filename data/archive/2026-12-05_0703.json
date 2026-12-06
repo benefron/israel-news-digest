@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-06T12:41:39.005078+00:00",
+  "date": "2026-12-05",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "39fe961e62",
+        "title": "יהודי תושב הצפון מואשם בחמישה ניסיונות רצח בפיגוע דריסה בכפר קאסם: \"פעל מתוך נקמה על 7.10\"",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-3fda-d919-afbb-fffbc1c90000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-04T07:08:19+00:00",
+        "image_url": null
+      },
+      {
+        "id": "b84d7a84ac",
+        "title": "נשיא ארגנטינה מטיל סנקציות על גופים ישראליים המעורבים בפרויקט הנפט של נאוויטס",
+        "url": "https://www.themarker.com/news/energy/2026-12-04/ty-article/.premium/000001a2-40ac-dd1f-a9a3-cdafaafc0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-04T11:03:59+00:00",
+        "image_url": "https://img.haarets.co.il/bs/00000193-e3f4-d17a-a193-f3f53dc40000/a8/45/096383fe4bfb8a83f6cb16a82f4f/938438.jpg?width=108&height=81"
+      },
+      {
+        "id": "4a9cc9dfba",
+        "title": "שישה חמושים נהרגו מאש הצבא בדרום סוריה; צה\"ל: תכננו לחצות את הגבול ולבצע פיגוע",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-410c-dd1f-a9a3-cd2f74480000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-04T12:45:08+00:00",
+        "image_url": null
+      },
+      {
+        "id": "e6edf7b6f2",
+        "title": "חברת טילי השיוט קובננט גייסה עוד 500 מיליון דולר – והגיעה לשווי של 4 מיליארד דולר",
+        "url": "https://www.themarker.com/technation/2026-12-04/ty-article/.highlight/000001a2-4175-d919-afbb-d1ff96aa0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-04T14:34:05+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-4177-deb1-adee-ff7f54f20000/55/0a/c4a77a464747ac2cf17bfe0857f3/070779.jpg?width=108&height=81"
+      },
+      {
+        "id": "233fe0593c",
+        "title": "צה\"ל: מאות מתנחלים תקפו כוחות שפינו מאחזים. לא נעצרו חשודים",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/.premium/000001a2-41a5-dd1f-a9a3-cda736be0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-04T17:03:44+00:00",
+        "image_url": null
+      },
+      {
+        "id": "820b7dca32",
+        "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
+        "url": "https://www.ynet.co.il/news/article/sj11uhwle7e",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-04T17:26:29+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/20/rJ045oMVxl/rJ045oMVxl_0_133_1280_721_0_medium.jpg"
+      },
+      {
+        "id": "5535348a35",
+        "title": "מתווה הגיוס: ועדה תגדיר \"לומד תורה\", צוות בראשות היועמ\"שית יקבע מי ייעצר",
+        "url": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/.premium/000001a2-4213-deb1-adee-fe5fd5b00000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-04T17:46:14+00:00",
+        "image_url": null
+      },
+      {
+        "id": "5f7c0c5bcb",
+        "title": "ואנס נפגש עם בכירים מקטאר והאמירויות לתאם ערוצי קשר עם איראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-6e59365375242a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-04T18:55:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/07/GettyImages-2301178745_re_autoOrient_i.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "makor_rishon"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "a069901a5f",
+          "title": "Verenigde Staten Amerikaanse oud-legerpsychiater geëxecuteerd door vuurpeloton, Trump: \"Daad van gerechtigheid\" 21 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/executie-nidal-hasan/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "458c15da8d",
+          "title": "02:10 Verenigde Staten De enige twee journalisten bij executie Hasan getuigen: \"Het was surrealistisch, als in een film\" 25 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/05/journalisten-fox-en-reuters-getuigen-over-executie-nidal-hasan/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "8ad278a961",
+          "title": "Weer KMI waarschuwt voor gladde wegen in oosten van het land 3 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/kmi-waarschuwt-voor-gladde-wegen-in-oosten-van-het-land/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "bbdb5caa3e",
+          "title": "02:44 Journaal Koning Filip bezoekt \"Belgisch ziekenhuis\" en eert 4 gesneuvelde Belgische militairen in Libanon 4 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/05/koning-filip-bezoekt-zuid-libanon/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "4c742a8d89",
+          "title": "Analyse Vincent Merckx Hoe Amerikaanse techbedrijven de grenzen van de wet opzoeken in de ruimte, de diepzee... en in onze eigen achtertuin 6 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/datacenters-satellieten-technologierace-ai-zeldzame-metalen-impa/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "3111bcdcf2",
+          "title": "Regio Antwerpen (Stad) \"Misplaatste arrogantie\": Antwerpen stapt uit Vereniging van Vlaamse Steden en Gemeenten 10 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/antwerpen-stapt-uit-vereniging-van-vlaamse-steden-en-gemeenten/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
