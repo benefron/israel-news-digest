@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-07T11:11:25.209227+00:00",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08T08:32:59.233621+00:00",
+  "date": "2026-12-08",
   "degraded": true,
   "top_general": {
     "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
     "headlines": [
       {
-        "id": "041cc45da5",
-        "title": "ראש ה-CIA במסר לישראל: טראמפ לא ממהר לתקוף באיראן, משמרות המהפכה שולטים בפועל במדינה",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-60e76f8885a42a1026.htm",
+        "id": "5030533068",
+        "title": "\"נתניהו על סף נפילה\": כך מסקרים באיראן את ההכרזה של איזנקוט",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-e43fd94018f42a1026.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-06T08:01:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/11/20/irannew_201101_re_autoOrient_i.jpg"
+        "published_at": "2026-12-07T08:05:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/HAMSHARI_autoOrient_i.jpg"
       },
       {
-        "id": "60c4ce229f",
-        "title": "אחרי חיסול של סביח: מי נותר בצמרת הזרוע הצבאית של חמאס?",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-883e2b7ff6a42a1026.htm",
+        "id": "2e1dc3cf3e",
+        "title": "לראשונה: איראן מאשרת לנשים לרכוב על אופנוע - אך עם תנאי מרכזי",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-284f2c1537f42a1026.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-06T09:17:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/12/06/mehabelnext0612111_re_autoOrient_i.jpg"
+        "published_at": "2026-12-07T08:12:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/HIJAB_autoOrient_i.jpg"
       },
       {
-        "id": "d263eae84e",
-        "title": "חיזבאללה מבעיר את ביירות, אך עתידו ייקבע בטהראן",
-        "url": "https://www.haaretz.co.il/news/2026-12-06/ty-article/000001a2-4c54-dbb4-a5bf-fc5e19c50000",
+        "id": "d43f62309d",
+        "title": "מבנים הושמדו מהיסוד: עשרות פצועים ונזק כבד בסופת טורנדו עוצמתית בארה\"ב",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-19f0465456052a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-07T12:12:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/AP26340797260923_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "ef82792dd9",
+        "title": "איראן תתיר לנשים להוציא רישיון לאופנוע – בתנאי שיעטו חיג'אב",
+        "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-07/ty-article/.premium/000001a2-5060-d276-abae-dbf354470000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-06T17:29:45+00:00",
+        "published_at": "2026-12-07T12:52:04+00:00",
         "image_url": null
       },
       {
-        "id": "e8a4f95461",
-        "title": "חדשות רעות לישראל? ממשלת לבנון וחיזבאללה בדרך למסלול התנגשות",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001566430",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-07T03:59:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796573441/AP26338531951669_goorep.jpg"
-      },
-      {
-        "id": "09eed21d45",
-        "title": "האם מתווה איזנקוט לפטור מגיוס יעבור את בג\"ץ? זה תלוי בפרטיו וביישומו",
-        "url": "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4b77-dbb4-a5bf-fb7f8dc30000",
+        "id": "d70301ec4c",
+        "title": "למרות הכרזת איזנקוט, נתניהו לא ויתר. תקיפה באיראן לפני השבעת ממשלה היא עדיין אפשרות",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.highlight/000001a2-5030-dee8-a5be-f4bc67210000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-07T04:00:28+00:00",
+        "published_at": "2026-12-07T16:27:15+00:00",
         "image_url": null
       },
       {
-        "id": "b533a8a8d9",
-        "title": "\"נבנה את המורשת מחדש\": הקצין שנפצע קשה בלבנון חוזר - ומקים גדוד בגולני",
-        "url": "https://www.ynet.co.il/news/article/sjs4zumgqe",
+        "id": "7aa61aad1e",
+        "title": "צפון קוריאה פתחה במבצע מימון המונים כדי לבנות ספינות מלחמה",
+        "url": "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article/.premium/000001a2-51b5-d276-abae-dbf7389b0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T18:54:56+00:00",
+        "image_url": null
+      },
+      {
+        "id": "390492e5fd",
+        "title": "חבר קונגרס יהודי טען כי ישראל ביצעה רצח עם בעזה – וחזר בו",
+        "url": "https://www.haaretz.co.il/news/world/america/2026-12-07/ty-article/.premium/000001a2-523c-de25-a1eb-577c2ef80000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T20:54:20+00:00",
+        "image_url": null
+      },
+      {
+        "id": "99153d6426",
+        "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
+        "url": "https://www.ynet.co.il/news/article/yokra14983127",
         "source": "ynet",
         "source_label": "Ynet",
         "source_label_he": "Ynet",
-        "published_at": "2026-12-07T04:27:52+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/H1NjZWMQemg/H1NjZWMQemg_1_99_1601_901_0_medium.jpg"
-      },
-      {
-        "id": "d45a53eefc",
-        "title": "דיווחים בעזה על סיכול ממוקד בצפון הרצועה, היעד: סמג\"ד ג'באליה בחמאס",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001566518",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-07T05:49:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1757961403/direct/AP25258655115522_qo3wsr.jpg"
-      },
-      {
-        "id": "12a115298c",
-        "title": "בכיר חמאס שחוסל - היה מעורב בחטיפת אורון שאול ז\"ל",
-        "url": "https://www.israelhayom.co.il/news/defense/article/22003470",
-        "source": "israel_hayom",
-        "source_label": "ישראל היום",
-        "source_label_he": "ישראל היום",
-        "published_at": null,
-        "image_url": null
+        "published_at": "2026-12-07T22:00:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/HkLuJgsJ7e/HkLuJgsJ7e_0_0_850_479_0_medium.jpg"
       }
     ]
   },
@@ -104,174 +104,153 @@
     "times_of_israel",
     "maariv",
     "makor_rishon",
-    "reshet13"
-  ],
-  "sources_failed": [
+    "reshet13",
     "i24"
   ],
+  "sources_failed": [],
   "world": {
     "israel_jewish": {
-      "summary_en": "Gadi Eisenkot announced the formation of a new Israeli government to replace Prime Minister Benjamin Netanyahu after 18 years in office, marking a potential political end to Netanyahu's dominance, though the government lacks a majority in parliament and faces procedural hurdles. Humanitarian conditions in Gaza have deteriorated significantly as heavy rains and winds destroyed over 100,000 tents, affecting more than 220,000 Palestinians. An investigation found that Israeli airlines allegedly transported military material through Belgium to Israel in violation of international arms embargoes, prompting Belgian authorities to consider criminal charges.",
+      "summary_en": "Israel's political landscape is shifting as Gadi Eisenkot's government formation moves toward a parliamentary vote within days. At the same time, Jewish diaspora communities are navigating complex debates over Israel and Gaza policy, with incidents ranging from antisemitic disruptions at religious events to community groups challenging municipal divestment measures. A U.S. congressman has also characterized Israeli conduct in Gaza as meeting the definition of genocide.",
       "headlines": [
         {
-          "id": "8e9fd76e90",
-          "title": "Israel elections live blog: Eisenkot announces new government without Netanyahu, Israeli parliament must still grant confidence",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/eisenkot-kondigt-nieuwe-regering-zonder-netanyahu-aan-israelisc~1793076564841/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
+          "id": "b63555d1d1",
+          "title": "Canceled Chabad candle lighting in upstate NY bar rescheduled with anti-Zionist group",
+          "url": "https://www.jta.org/2026/12/07/united-states/canceled-chabad-candle-lighting-in-upstate-ny-bar-rescheduled-with-anti-zionist-group",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T22:26:16+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/12-7-Chabad-Beacon.jpeg"
+        },
+        {
+          "id": "c9990c6e89",
+          "title": "Rep. Nadler says Israeli conduct in Gaza meets the definition of genocide",
+          "url": "https://www.jta.org/2026/12/07/ny/rep-nadler-says-israeli-conduct-in-gaza-meets-the-definition-of-genocide",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T22:00:00+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Jerry-Nadler.jpg"
+        },
+        {
+          "id": "f5ff05e02b",
+          "title": "Jewish groups challenge Massachusetts city's Israel divestment measure",
+          "url": "https://www.jta.org/2026/12/07/united-states/jewish-groups-challenge-massachusetts-towns-israel-divestment-measure",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T20:18:43+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/Somerville-protest-2.jpeg"
+        },
+        {
+          "id": "337a431dbc",
+          "title": "Israel is on the verge of a new government. What next?",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-07T19:41:02+00:00",
           "image_url": null
         },
         {
-          "id": "d5d5c7dfc3",
-          "title": "Middle East: Is this the political end of 'King Bibi', Israel's longest-serving prime minister?",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/06/benjamin-netanyahu-portret/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "f0ba0eb9eb",
+          "title": "Seven-day countdown for Israel's parliament to vote on Eisenkot government officially under way – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-07T17:50:13+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=700&quality=85&auto=format&fit=max&s=7517a230e2fa79d5c47c21adbe7c3702"
         },
         {
-          "id": "37858c96c6",
-          "title": "In pictures: Rain and wind destroy over 100,000 tents in Gaza, affecting 220,000 Palestinians",
-          "url": "https://www.hln.be/buitenland/in-beeld-regen-en-wind-vernielen-meer-dan-100-000-tenten-in-gaza-220-000-palestijnen-getroffen~a200126f6/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-07T10:39:00+00:00",
-          "image_url": "https://images.hln.be/MTA0NjlhYjFmYzFiZTU2ZDc2MjcvZGlvLzI4MTA5OTg4OS9maXQtd2lkdGgvNDAw/two-palestinian-boys-from-the-ashour-family-sit-with-their-feet-in-floodwater-outside-a-tent-after-heavy-rain-in-khan-younis-southern-gaza-strip-monday-dec-7-2026-ap-photo-abdel-kareem-hana"
-        },
-        {
-          "id": "e946097fc5",
-          "title": "Israeli airlines allegedly brought military material to Israel via Belgium despite embargo",
-          "url": "https://www.hln.be/binnenland/israelische-luchtvaartmaatschappijen-zouden-militair-materiaal-via-belgie-naar-israel-hebben-gebracht-ondanks-embargo~a87902e5/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-07T10:28:00+00:00",
-          "image_url": "https://images.hln.be/NDNhN2UyNTg0NDlhYzI1MTI4MTIvZGlvLzIyMDEzMzk2L2ZpdC13aWR0aC80MDA/a-picture-taken-on-march-11-2010-shows-a-passenger-plane-shortly-after-takeoff-at-the-geneva-international-airport-europe-s-top-court-threw-out-december-21-2011-a-us-led-challenge-to-new-charges-for-carbon-emissions-across-eu-airspace-opening-up-fears-of-a-possible-trade-war-which-could-also-draw-in-china-north-american-airlines-had-challenged-a-european-union-decision-to-include-as-of-january-1-all-carriers-in-a-carbon-trading-system-targeting-heavy-polluting-industries-as-part-of-the-eu-s-efforts-against-climate-change-afp-photo-fabrice-coffrini"
-        },
-        {
-          "id": "bdac1f96f2",
-          "title": "Report accuses airlines of violations of arms embargo against Israel; federal minister considers criminal complaint",
-          "url": "https://www.demorgen.be/nieuws/rapport-beschuldigt-vliegmaatschappijen-van-inbreuken-op-het-wapenembargo-tegen-israel-federaal-minister-overweegt-strafklacht~b63a7e52/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2026-12-07T02:00:20+00:00",
-          "image_url": "https://image.demorgen.be/153071424/feature-crop/320/320/afbeelding"
+          "id": "60a7c223d1",
+          "title": "Eisenkot says he has a government, but is it a done deal? What happens now",
+          "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T17:40:28+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/GettyImages-2304040820-scaled.jpg"
         }
       ]
     },
     "belgium": {
-      "summary_en": "Belgian education policy reached a milestone with an agreement on teacher employment terms, offering schools more flexibility while preserving permanent contracts. The government budget process continued as MR chairman Bouchez called an unexpected press conference just hours before negotiations resumed. Brussels approved environmental improvements to Schumanplein, adding 70 new trees to transform the previously criticized concrete plaza.",
+      "summary_en": "A Belgian prison made headlines after a woman convicted of spousal murder escaped by swapping clothing with her daughter. Belgian authorities are also implementing new traffic safety measures that will empower police to immediately revoke drivers' licenses for cell phone use while driving.",
       "headlines": [
         {
-          "id": "4803963555",
-          "title": "Demir reaches long-awaited agreement on teacher profession: more flexibility for school boards, permanent appointment remains",
-          "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
+          "id": "fce34e2ea3",
+          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-07T18:30:23+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/35c9e0f4b901440ecbaaabaa099f9085eef52525/637_0_561_449/master/561.jpg?width=700&quality=85&auto=format&fit=max&s=f12b2e90c6d412367f139e289c20c35d"
+        },
+        {
+          "id": "7a5ab03845",
+          "title": "Police will soon be able to revoke driver's licenses for mobile phone use while driving",
+          "url": "https://www.hln.be/binnenland/politie-mag-binnenkort-zelf-rijbewijs-intrekken-bij-gsm-gebruik-achter-het-stuur~a1d24ff0/",
           "source": "hln",
           "source_label": "HLN",
           "source_label_en": "HLN",
-          "published_at": "2026-12-07T10:03:00+00:00",
-          "image_url": "https://images.hln.be/MGYyMDRmNGYwNTRlNWRiZWVmNGUvZGlvLzI1ODM5MDQ2Ny9maXQtd2lkdGgvNDAw/sint-truiden-belgium-june-02-zuhal-demir-n-va-minister-of-education-justice-and-employment-is-present-at-the-launch-of-the-klim-in-taal-language-campaign-of-the-flemish-language-platform-central-to-this-campaign-is-a-website-brimming-with-scientific-insights-initiatives-and-practical-examples-with-it-teachers-can-make-the-difference-every-day-to-let-pupils-climb-higher-in-their-language-skills-and-understanding-on-june-02-2025-in-sint-truiden-belgium-02-06-2025-photo-by-bert-van-den-broucke-photonews"
-        },
-        {
-          "id": "a2adeee159",
-          "title": "Politics live blog: MR chairman Bouchez calls press conference just before start of budget conclave",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/mrvoorzitter-bouchez-roept-pers-samen-net-voor-start-van-concl~1796023339820/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "b6c625b773",
-          "title": "Region Brussels: After heavy criticism of bare concrete wasteland, Schumanplein reopened for 70 extra trees",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/06/dan-toch-meer-groen-voor-schumanplein-in-brussel/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "6b65d66bc6",
-          "title": "Region Kuurne: 14-year-old boy dies in truck blind spot accident on way to school",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/kuurne-ongeval-met-fietser/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "published_at": "2026-12-08T07:33:00+00:00",
+          "image_url": "https://images.hln.be/YzcyMTA3ZTdmYzFlZTFkOWNhYWEvZGlvLzI4MTEyMzgxNi9maXQtd2lkdGgvNDAw/rear-view-of-a-young-unrecognizable-hispanic-man-talking-on-a-smartphone-while-driving-his-car-concept-of-driving-and-road-safety-inzet-20220407-belgie-politiezone-antwerpen-biedt-u-graag-de-kans-om-up-to-date-stockfotos-of-beelden-te-maken-van-enkele-politievoertuigen-deze-worden-uiteraard-bestuurd-door-geuniformeerde-collegas-concreet-voorzien-we-een-ploeg-motards-van-de-verkeerspolitie-een-patrouille-van-het-fietsteam-een-combi-een-politiejeep-en-een-troepenvoertuig-van-de-mobiele-eenheid-de-geuniformeerde-collegas-kunnen-ook-gefotografeerd-of-gefilmd-worden-maar-zo-goed-mogelijk-onherkenbaar-voldoende-afstand-vanop-de-rug-in-het-voertuig-zeker-geen-close-ups-het-foto-videomoment-vindt-plaats-op-donderdag-7-april-van-13-uur-tot-16-uur-de-locatie-betreft-park-spoor-oost-we-spreken-af-ter-hoogte-van-de-inrit-halverwege-de-noordersingel-waar-voordien-het-test-en-vaccinatiedorp-zich-bevond-dat-biedt-een-stedelijke-open-omgeving-voor-de-beelden-zonder-impact-op-de-openbare-weg"
         }
       ]
     },
     "europe": {
-      "summary_en": "Ukraine remains central to European security concerns as President Zelenskyy warned the United Kingdom that Russia \"hates\" it and vowed to make Russian ships \"burn\" if they attack Ukrainian vessels, while the Kremlin disputed US intelligence assessments of the battlefield situation. European defense spending continues to rise amid escalating security threats, with arms manufacturers reporting record profits. Far-right political movements in Germany are positioning themselves to challenge centrist leadership as European institutions grapple with internal leadership transitions.",
+      "summary_en": "Germany faces a critical political moment as Saxony-Anhalt votes today amid far-right political dynamics, while Britain moves ahead with its youth social media ban set for May. The EU is managing budget debates and grappling with cybersecurity concerns as U.S. encryption initiatives raise questions for European data protection and digital sovereignty.",
       "headlines": [
         {
-          "id": "2ba2c7de6d",
-          "title": "Zelenskyy vows to make Russian ships 'burn' if they attack Ukrainian vessels",
-          "url": "https://www.politico.eu/article/vlodymyr-zelenskyy-vows-make-russia-ships-burn-neutral-waters/",
-          "source": "politico_eu",
-          "source_label": "Politico Europe",
-          "source_label_en": "Politico Europe",
-          "published_at": "2026-12-07T09:04:00+00:00",
-          "image_url": null
-        },
-        {
-          "id": "6bf6ea822a",
-          "title": "Kremlin: CIA director Ratcliffe does not have complete correct picture of battlefield situation in Ukraine",
-          "url": "https://www.hln.be/buitenland/kremlin-cia-directeur-ratcliffe-heeft-geen-volledig-juist-beeld-van-situatie-op-slagveld-in-oekraine~a93df6b5/",
+          "id": "252ce1860f",
+          "title": "British social media ban for under-16s takes effect end of May",
+          "url": "https://www.hln.be/buitenland/brits-socialemediaverbod-voor-jongeren-onder-16-gaat-eind-mei-in~a7af83f3a/",
           "source": "hln",
           "source_label": "HLN",
           "source_label_en": "HLN",
-          "published_at": "2026-12-07T10:56:00+00:00",
-          "image_url": "https://images.hln.be/NTU1NjM2Y2MyZTU5YTkwOGM0NzMvZGlvLzI4MTA2MDYzOS9maXQtd2lkdGgvNDAw/russian-president-vladimir-putin-chairs-a-meeting-with-members-of-the-government-via-video-link-at-the-kremlin-in-moscow-russia-december-2-2026-sputnik-alexander-kazakov-pool-via-reuters-attention-editors-this-image-was-provided-by-a-third-party-inzet-cia-director-john-ratcliffe-attends-the-reagan-national-defense-forum-in-simi-valley-california-us-december-5-2026-reuters-david-swanson"
+          "published_at": "2026-12-08T06:10:56+00:00",
+          "image_url": "https://images.hln.be/NjM5MjJlNGZjNDU2NzlmMjc0MTQvZGlvLzI4MTA2NDgxOS9maXQtd2lkdGgvNDAw/radstock-united-kingdom-november-27-in-this-photo-illustration-a-14-year-old-teenage-boy-looks-at-an-iphone-smartphone-screen-at-home-on-november-27-2026-in-radstock-england-earlier-this-year-former-uk-prime-minister-keir-starmer-announced-a-ban-on-social-media-for-under-16s-following-a-similar-australian-law-which-aims-to-stop-children-under-16-from-having-social-media-accounts-and-social-media-platforms-including-tiktok-facebook-snapchat-reddit-x-formerly-twitter-and-instagram-over-concerns-about-inappropriate-content-and-algorithms-that-encourage-addictive-levels-of-screen-time-photo-by-anna-barclay-getty-images"
         },
         {
-          "id": "985df43ca2",
-          "title": "Defense: Arms companies earning more than ever, especially in Europe",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/wapenindustrie-defensie-artificiele-intelligentie-sipri/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "6cf1625e7f",
+          "title": "All eyes on Germany today: will Saxony-Anhalt get a far-right minister-president?",
+          "url": "https://www.hln.be/buitenland/alle-ogen-vandaag-gericht-op-duitsland-krijgt-saksen-anhalt-een-extreemrechtse-minister-president~ae6e3d00/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-08T07:33:00+00:00",
+          "image_url": "https://images.hln.be/MTQzNWNhN2VkMTNiNmMxNzA3ZmMvZGlvLzI4MTEwNTE5NC9maXQtd2lkdGgvNDAw/file-ulrich-siegmund-leader-of-the-far-right-afd-alternative-for-germany-party-in-saxony-anhalt-arrives-for-the-constituent-session-of-the-new-elected-german-federal-state-parliament-of-saxony-anhalt-in-magdeburg-germany-tuesday-oct-6-2026-ap-photo-matthias-schrader-file"
         },
         {
-          "id": "5167c67641",
-          "title": "Inside the German far right's plan to take real power and humiliate Merz",
-          "url": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/",
+          "id": "7e04b814a7",
+          "title": "Spin or truth? Debunking EU budget claims",
+          "url": "https://www.politico.eu/article/spin-or-truth-debunking-eu-budget-claims/",
           "source": "politico_eu",
           "source_label": "Politico Europe",
           "source_label_en": "Politico Europe",
-          "published_at": "2026-12-07T03:00:00+00:00",
+          "published_at": "2026-12-07T19:59:50+00:00",
           "image_url": null
         },
         {
-          "id": "e8c26c353e",
-          "title": "Metsola and the return of Brussels' top jobs battle",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/metsola-and-the-return-of-brussels-top-jobs-battle/",
+          "id": "e22990ccdc",
+          "title": "US encryption push unnerves Europe's cybersecurity apparatus",
+          "url": "https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/",
           "source": "politico_eu",
           "source_label": "Politico Europe",
           "source_label_en": "Politico Europe",
-          "published_at": "2026-12-07T05:05:00+00:00",
+          "published_at": "2026-12-07T19:15:06+00:00",
           "image_url": null
         }
       ]
     },
     "world_top": {
-      "summary_en": "Search efforts for Malaysia Airlines Flight 370 resumed as the aircraft's disappearance marked its 12th anniversary, with 239 passengers and crew still unaccounted for. The Houthis struck Saudi Arabia's Riyadh, targeting a major financial tower and a power plant on a resort island, escalating Middle Eastern regional tensions. Violence in the Democratic Republic of Congo is worsening an ongoing Ebola outbreak, according to WHO warnings, while Beijing demanded US action following the deadly attack on a Chinese immigrant in New York.",
+      "summary_en": "The Russia-Ukraine war continues, with Russian advances slowing amid mounting losses, while U.S. policy shifts threaten to withdraw Ukraine support and European military presence if budget disputes trigger a government shutdown. Meanwhile, Syria marks two years of post-Assad transition, and major technology companies clash over intellectual property rights in the AI era as the New York Times sues Elon Musk's AI company for copyright infringement.",
       "headlines": [
         {
-          "id": "f42cc49f82",
-          "title": "Asia: Where is ghost flight MH370? More than 12 years after disappearance still being searched",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/nog-maar-eens-nieuwe-zoektocht-gestart-naar-vlucht-mh370-ruim-1/",
+          "id": "8c3aa09cfa",
+          "title": "Trump threatens to stop Ukraine support and withdraw troops from Europe if shutdown happens",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/trump-troepen-weghalen-europa-oekraine-shutdown/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -279,44 +258,34 @@
           "image_url": null
         },
         {
-          "id": "7d4038d40e",
-          "title": "Houthis strike Riyadh's Al Faisaliah Tower and power plant on Saudi resort island",
-          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-12-07T01:05:11+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=700&quality=85&auto=format&fit=max&s=17a5904de00a2602012d5662e0524acc"
-        },
-        {
-          "id": "1c1774a721",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc_world",
-          "source_label": "BBC World",
-          "source_label_en": "BBC World",
-          "published_at": "2026-12-06T14:08:35+00:00",
+          "id": "c4abcf1185",
+          "title": "Russian advance slows, losses increase: 'Position weaker than in years'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/zelensky-uitspraak-russische-positie-op-slagveld/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
           "image_url": null
         },
         {
-          "id": "cea94303af",
-          "title": "Beijing demands 'measures' from US after deadly attack on immigrant in New York",
-          "url": "https://www.hln.be/buitenland/peking-eist-maatregelen-van-vs-na-dodelijke-aanval-op-jie-jacky-cai-liang-42-in-new-york~a87d9e53/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-07T09:57:00+00:00",
-          "image_url": "https://images.hln.be/ODdiZWM5NmJkYmIxYjM2YzdmOGMvZGlvLzI4MTA5ODQyMy9maXQtd2lkdGgvNDAw/new-york-new-york-december-5-a-person-holds-a-picture-of-jacky-jie-cai-liang-a-42-year-old-chef-who-died-from-injuries-suffered-in-a-violent-assault-involving-a-group-of-teens-on-a-subway-platform-on-december-5-2026-in-new-york-city-police-arrested-and-charged-three-teenagers-aged-12-15-and-17-for-the-fatal-attack-ryan-murphy-getty-images-afp-photo-by-ryan-murphy-getty-images-north-america-getty-images-via-afp"
+          "id": "9053c783e9",
+          "title": "Two years after the overthrow of dictator Bashar al-Assad: how is Syria now?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/2-jaar-weg-assad-syrie-overzicht-hoe-gaat-het-nu/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
         },
         {
-          "id": "2a03c89f69",
-          "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+          "id": "fc62cb2742",
+          "title": "New York Times sues Elon Musk's AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
           "source": "guardian_world",
           "source_label": "The Guardian",
           "source_label_en": "The Guardian",
-          "published_at": "2026-12-06T21:51:43+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/634da27988330b4c2ae43fef05492d6b585dda86/85_0_1461_1169/master/1461.jpg?width=700&quality=85&auto=format&fit=max&s=f06d78490a32dc114f01f5d79cb0d0fa"
+          "published_at": "2026-12-08T06:53:47+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=700&quality=85&auto=format&fit=max&s=e1fe025dd76503aa6fd6027343e5ecf3"
         }
       ]
     },

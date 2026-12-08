@@ -1,0 +1,294 @@
+{
+  "generated_at": "2026-12-08T08:32:59.233621+00:00",
+  "date": "2026-12-08",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "5030533068",
+        "title": "\"נתניהו על סף נפילה\": כך מסקרים באיראן את ההכרזה של איזנקוט",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-e43fd94018f42a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-07T08:05:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/HAMSHARI_autoOrient_i.jpg"
+      },
+      {
+        "id": "2e1dc3cf3e",
+        "title": "לראשונה: איראן מאשרת לנשים לרכוב על אופנוע - אך עם תנאי מרכזי",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-284f2c1537f42a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-07T08:12:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/HIJAB_autoOrient_i.jpg"
+      },
+      {
+        "id": "d43f62309d",
+        "title": "מבנים הושמדו מהיסוד: עשרות פצועים ונזק כבד בסופת טורנדו עוצמתית בארה\"ב",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-19f0465456052a1026.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-07T12:12:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/07/AP26340797260923_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "ef82792dd9",
+        "title": "איראן תתיר לנשים להוציא רישיון לאופנוע – בתנאי שיעטו חיג'אב",
+        "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-07/ty-article/.premium/000001a2-5060-d276-abae-dbf354470000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T12:52:04+00:00",
+        "image_url": null
+      },
+      {
+        "id": "d70301ec4c",
+        "title": "למרות הכרזת איזנקוט, נתניהו לא ויתר. תקיפה באיראן לפני השבעת ממשלה היא עדיין אפשרות",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.highlight/000001a2-5030-dee8-a5be-f4bc67210000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T16:27:15+00:00",
+        "image_url": null
+      },
+      {
+        "id": "7aa61aad1e",
+        "title": "צפון קוריאה פתחה במבצע מימון המונים כדי לבנות ספינות מלחמה",
+        "url": "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article/.premium/000001a2-51b5-d276-abae-dbf7389b0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T18:54:56+00:00",
+        "image_url": null
+      },
+      {
+        "id": "390492e5fd",
+        "title": "חבר קונגרס יהודי טען כי ישראל ביצעה רצח עם בעזה – וחזר בו",
+        "url": "https://www.haaretz.co.il/news/world/america/2026-12-07/ty-article/.premium/000001a2-523c-de25-a1eb-577c2ef80000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-07T20:54:20+00:00",
+        "image_url": null
+      },
+      {
+        "id": "99153d6426",
+        "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
+        "url": "https://www.ynet.co.il/news/article/yokra14983127",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-07T22:00:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/HkLuJgsJ7e/HkLuJgsJ7e_0_0_850_479_0_medium.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Israel's political landscape is shifting as Gadi Eisenkot's government formation moves toward a parliamentary vote within days. At the same time, Jewish diaspora communities are navigating complex debates over Israel and Gaza policy, with incidents ranging from antisemitic disruptions at religious events to community groups challenging municipal divestment measures. A U.S. congressman has also characterized Israeli conduct in Gaza as meeting the definition of genocide.",
+      "headlines": [
+        {
+          "id": "b63555d1d1",
+          "title": "Canceled Chabad candle lighting in upstate NY bar rescheduled with anti-Zionist group",
+          "url": "https://www.jta.org/2026/12/07/united-states/canceled-chabad-candle-lighting-in-upstate-ny-bar-rescheduled-with-anti-zionist-group",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T22:26:16+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/12-7-Chabad-Beacon.jpeg"
+        },
+        {
+          "id": "c9990c6e89",
+          "title": "Rep. Nadler says Israeli conduct in Gaza meets the definition of genocide",
+          "url": "https://www.jta.org/2026/12/07/ny/rep-nadler-says-israeli-conduct-in-gaza-meets-the-definition-of-genocide",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T22:00:00+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Jerry-Nadler.jpg"
+        },
+        {
+          "id": "f5ff05e02b",
+          "title": "Jewish groups challenge Massachusetts city's Israel divestment measure",
+          "url": "https://www.jta.org/2026/12/07/united-states/jewish-groups-challenge-massachusetts-towns-israel-divestment-measure",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T20:18:43+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/11/Somerville-protest-2.jpeg"
+        },
+        {
+          "id": "337a431dbc",
+          "title": "Israel is on the verge of a new government. What next?",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-07T19:41:02+00:00",
+          "image_url": null
+        },
+        {
+          "id": "f0ba0eb9eb",
+          "title": "Seven-day countdown for Israel's parliament to vote on Eisenkot government officially under way – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-07T17:50:13+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=700&quality=85&auto=format&fit=max&s=7517a230e2fa79d5c47c21adbe7c3702"
+        },
+        {
+          "id": "60a7c223d1",
+          "title": "Eisenkot says he has a government, but is it a done deal? What happens now",
+          "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-07T17:40:28+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/GettyImages-2304040820-scaled.jpg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "A Belgian prison made headlines after a woman convicted of spousal murder escaped by swapping clothing with her daughter. Belgian authorities are also implementing new traffic safety measures that will empower police to immediately revoke drivers' licenses for cell phone use while driving.",
+      "headlines": [
+        {
+          "id": "fce34e2ea3",
+          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-07T18:30:23+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/35c9e0f4b901440ecbaaabaa099f9085eef52525/637_0_561_449/master/561.jpg?width=700&quality=85&auto=format&fit=max&s=f12b2e90c6d412367f139e289c20c35d"
+        },
+        {
+          "id": "7a5ab03845",
+          "title": "Police will soon be able to revoke driver's licenses for mobile phone use while driving",
+          "url": "https://www.hln.be/binnenland/politie-mag-binnenkort-zelf-rijbewijs-intrekken-bij-gsm-gebruik-achter-het-stuur~a1d24ff0/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-08T07:33:00+00:00",
+          "image_url": "https://images.hln.be/YzcyMTA3ZTdmYzFlZTFkOWNhYWEvZGlvLzI4MTEyMzgxNi9maXQtd2lkdGgvNDAw/rear-view-of-a-young-unrecognizable-hispanic-man-talking-on-a-smartphone-while-driving-his-car-concept-of-driving-and-road-safety-inzet-20220407-belgie-politiezone-antwerpen-biedt-u-graag-de-kans-om-up-to-date-stockfotos-of-beelden-te-maken-van-enkele-politievoertuigen-deze-worden-uiteraard-bestuurd-door-geuniformeerde-collegas-concreet-voorzien-we-een-ploeg-motards-van-de-verkeerspolitie-een-patrouille-van-het-fietsteam-een-combi-een-politiejeep-en-een-troepenvoertuig-van-de-mobiele-eenheid-de-geuniformeerde-collegas-kunnen-ook-gefotografeerd-of-gefilmd-worden-maar-zo-goed-mogelijk-onherkenbaar-voldoende-afstand-vanop-de-rug-in-het-voertuig-zeker-geen-close-ups-het-foto-videomoment-vindt-plaats-op-donderdag-7-april-van-13-uur-tot-16-uur-de-locatie-betreft-park-spoor-oost-we-spreken-af-ter-hoogte-van-de-inrit-halverwege-de-noordersingel-waar-voordien-het-test-en-vaccinatiedorp-zich-bevond-dat-biedt-een-stedelijke-open-omgeving-voor-de-beelden-zonder-impact-op-de-openbare-weg"
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Germany faces a critical political moment as Saxony-Anhalt votes today amid far-right political dynamics, while Britain moves ahead with its youth social media ban set for May. The EU is managing budget debates and grappling with cybersecurity concerns as U.S. encryption initiatives raise questions for European data protection and digital sovereignty.",
+      "headlines": [
+        {
+          "id": "252ce1860f",
+          "title": "British social media ban for under-16s takes effect end of May",
+          "url": "https://www.hln.be/buitenland/brits-socialemediaverbod-voor-jongeren-onder-16-gaat-eind-mei-in~a7af83f3a/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-08T06:10:56+00:00",
+          "image_url": "https://images.hln.be/NjM5MjJlNGZjNDU2NzlmMjc0MTQvZGlvLzI4MTA2NDgxOS9maXQtd2lkdGgvNDAw/radstock-united-kingdom-november-27-in-this-photo-illustration-a-14-year-old-teenage-boy-looks-at-an-iphone-smartphone-screen-at-home-on-november-27-2026-in-radstock-england-earlier-this-year-former-uk-prime-minister-keir-starmer-announced-a-ban-on-social-media-for-under-16s-following-a-similar-australian-law-which-aims-to-stop-children-under-16-from-having-social-media-accounts-and-social-media-platforms-including-tiktok-facebook-snapchat-reddit-x-formerly-twitter-and-instagram-over-concerns-about-inappropriate-content-and-algorithms-that-encourage-addictive-levels-of-screen-time-photo-by-anna-barclay-getty-images"
+        },
+        {
+          "id": "6cf1625e7f",
+          "title": "All eyes on Germany today: will Saxony-Anhalt get a far-right minister-president?",
+          "url": "https://www.hln.be/buitenland/alle-ogen-vandaag-gericht-op-duitsland-krijgt-saksen-anhalt-een-extreemrechtse-minister-president~ae6e3d00/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-08T07:33:00+00:00",
+          "image_url": "https://images.hln.be/MTQzNWNhN2VkMTNiNmMxNzA3ZmMvZGlvLzI4MTEwNTE5NC9maXQtd2lkdGgvNDAw/file-ulrich-siegmund-leader-of-the-far-right-afd-alternative-for-germany-party-in-saxony-anhalt-arrives-for-the-constituent-session-of-the-new-elected-german-federal-state-parliament-of-saxony-anhalt-in-magdeburg-germany-tuesday-oct-6-2026-ap-photo-matthias-schrader-file"
+        },
+        {
+          "id": "7e04b814a7",
+          "title": "Spin or truth? Debunking EU budget claims",
+          "url": "https://www.politico.eu/article/spin-or-truth-debunking-eu-budget-claims/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-07T19:59:50+00:00",
+          "image_url": null
+        },
+        {
+          "id": "e22990ccdc",
+          "title": "US encryption push unnerves Europe's cybersecurity apparatus",
+          "url": "https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-07T19:15:06+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "The Russia-Ukraine war continues, with Russian advances slowing amid mounting losses, while U.S. policy shifts threaten to withdraw Ukraine support and European military presence if budget disputes trigger a government shutdown. Meanwhile, Syria marks two years of post-Assad transition, and major technology companies clash over intellectual property rights in the AI era as the New York Times sues Elon Musk's AI company for copyright infringement.",
+      "headlines": [
+        {
+          "id": "8c3aa09cfa",
+          "title": "Trump threatens to stop Ukraine support and withdraw troops from Europe if shutdown happens",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/trump-troepen-weghalen-europa-oekraine-shutdown/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "c4abcf1185",
+          "title": "Russian advance slows, losses increase: 'Position weaker than in years'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/zelensky-uitspraak-russische-positie-op-slagveld/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "9053c783e9",
+          "title": "Two years after the overthrow of dictator Bashar al-Assad: how is Syria now?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/2-jaar-weg-assad-syrie-overzicht-hoe-gaat-het-nu/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "fc62cb2742",
+          "title": "New York Times sues Elon Musk's AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-08T06:53:47+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=700&quality=85&auto=format&fit=max&s=e1fe025dd76503aa6fd6027343e5ecf3"
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
