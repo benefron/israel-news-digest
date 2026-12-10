@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-09T07:28:11.111781+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T07:52:14.628015+00:00",
+  "date": "2026-12-10",
   "degraded": true,
   "top_general": {
     "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
     "headlines": [
       {
-        "id": "c6271a6af4",
-        "title": "דרמה פוליטית בגרמניה: הימין הקיצוני השתלט על מחוז לראשונה מאז מלחמה העולם השנייה",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-aa3b51c7e8452a1032.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-08T08:46:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/09/06/SIEGMUND_re_autoOrient_i.jpg"
-      },
-      {
-        "id": "aa3fd4ff20",
-        "title": "הגיוס הוא רק תירוץ: חוסר האמון בנתניהו הוא שגרם לפיצול בגוש החרדי",
-        "url": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5661-d619-adb3-7f7ba1dc0000",
+        "id": "2a39550156",
+        "title": "כאלף בני אדם הפגינו מול הכנסת נגד ממשלת איזנקוט; נתניהו: \"מתחילים במאבק\"",
+        "url": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c1e-de2c-a7f3-dd5e22580000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-09T04:00:54+00:00",
+        "published_at": "2026-12-09T19:33:09+00:00",
         "image_url": null
       },
       {
-        "id": "2683986823",
-        "title": "לראשונה: הפרקליטות מציעה עובדים סוציאליים לנפגעות ונפגעי תקיפה מינית",
-        "url": "https://www.kan.org.il/content/kan-news/local/1127987/",
+        "id": "ab982d1d7a",
+        "title": "יום השבעת הממשלה החדשה: הלו\"ז וסדר הנאומים | עדכונים שוטפים",
+        "url": "https://www.israelhayom.co.il/news/politics/article/22034152",
+        "source": "israel_hayom",
+        "source_label": "ישראל היום",
+        "source_label_he": "ישראל היום",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "234f5f9447",
+        "title": "פרקש-הכהן: \"לא נתנצל שעשינו הכול כדי להחליף את הממשלה\"",
+        "url": "https://www.kan.org.il/content/kan-news/politic/live-1128383/",
         "source": "kan",
         "source_label": "כאן 11",
         "source_label_he": "כאן 11",
@@ -36,54 +36,54 @@
         "image_url": null
       },
       {
-        "id": "d1754c8cc9",
-        "title": "נדל\"ן — והרבה מזומן: כך נבנתה ממשלת השינוי לטובה של החרדים",
-        "url": "https://www.themarker.com/news/politics/2026-12-08/ty-article/.premium/000001a2-563f-d630-a7aa-5eff7ba20000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-08T19:24:55+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-5663-de2c-a7f3-df7fda750000/d7/58/c863c4194e9cb8f8b7525293e68f/924834-1.jpg?width=108&height=81"
-      },
-      {
-        "id": "e78b93ba96",
-        "title": "כוננות שיא בפולין: אזהרת טרור חמורה לשוקי חג המולד – פחות מחודש אחרי הירי בקרקוב",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-19d9792a61152a1032.htm",
+        "id": "fdf7168d45",
+        "title": "הסיוע הסיני החשאי לשיקום תעשיות הנשק של איראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-f76689b709952a1032.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-08T05:37:00+00:00",
-        "image_url": "https://img.mako.co.il/2019/03/14/shutterstock_792587515_i.jpg"
+        "published_at": "2026-12-09T07:04:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/19/TRUMPXI_re_autoOrient_i.jpg"
       },
       {
-        "id": "d11cd39387",
-        "title": "בלי התלבטויות, לנדו מפצל את הציבור החרדי",
-        "url": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-56db-de2c-a7f3-dfdf43b80000",
+        "id": "1ce20af12f",
+        "title": "תקציב ביטחון מנופח, 2.3 מיליארד שקל לחינוך החרדי ועוד ועדה ליוקר המחיה",
+        "url": "https://www.themarker.com/news/2026-12-09/ty-article/.premium/000001a2-5b5e-de2c-a7f3-df5e4cbf0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-09T18:27:23+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-5b6e-dae2-a9af-7f6ed71d0000/1a/61/f030b18a4c6cb7c966ba92467838/363991.jpg?width=108&height=81"
+      },
+      {
+        "id": "3805c5c7a8",
+        "title": "ראשי ממשלה ובכירים לשעבר במערכת הביטחון לבג\"ץ: \"הורו למדינה לפעול נגד הטרור היהודי\"",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-09/ty-article/.premium/000001a2-5a30-d619-adb3-7f3a77340000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-09T04:00:50+00:00",
+        "published_at": "2026-12-09T19:45:13+00:00",
         "image_url": null
       },
       {
-        "id": "f0407aed51",
-        "title": "אחרי 12 שנה ללא התקדמות בפינוי־בינוי: הבורר שיחרר את הדיירים מהיזם",
-        "url": "https://www.themarker.com/realestate/2026-12-09/ty-article/.premium/000001a2-55eb-dfd8-aba2-dfebe05d0000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-09T04:08:53+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-576e-d3eb-a3af-577f3e0a0000/1e/e8/8a0ed0634f68abd76a18f80d2f24/457562.jpg?width=108&height=81"
+        "id": "3e2ba65f4e",
+        "title": "צה\"ל הקפיץ מסוק קרב וכוחות עתודה לגבול סוריה: \"סורקים באזור כדי לשלול חדירה\"",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566985",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-10T06:20:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1752663269/direct/AP25197369587447_wojop6.jpg"
       },
       {
-        "id": "da53a8e2cf",
-        "title": "תודה באמת שאתם מצייתים לחוק: האם איזנקוט יפול בפח של החרדים?",
-        "url": "https://www.themarker.com/news/politics/2026-12-09/ty-article/.premium/000001a2-556b-d15a-a9ba-ff7b5a7a0000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-09T04:11:18+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-55a0-d3eb-a3af-55f5c5fd0000/77/43/5835b0074cf08d304afc27a9ca94/233250-2.jpg?width=108&height=81"
+        "id": "de44b6754a",
+        "title": "נשלל החשד לחדירה בגבול סוריה, הוסרה הכוננות המוגברת ביישובים",
+        "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-10T06:29:19+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/B1st4kGlQl/B1st4kGlQl_0_83_1280_721_0_medium.jpg"
       }
     ]
   },
@@ -95,6 +95,7 @@
   "sources_fetched": [
     "haaretz",
     "ynet",
+    "israel_hayom",
     "kan",
     "mako",
     "walla",
@@ -103,10 +104,9 @@
     "times_of_israel",
     "maariv",
     "makor_rishon",
-    "reshet13",
     "i24"
   ],
   "sources_failed": [
-    "israel_hayom"
+    "reshet13"
   ]
 }
