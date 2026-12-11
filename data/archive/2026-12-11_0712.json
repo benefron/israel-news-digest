@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-11T15:44:32.546728+00:00",
+  "date": "2026-12-11",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "2c34a19445",
+        "title": "על אף עמדת רוב התושבים, עמיחי אליהו הכריז על בתים בניר עוז וכפר עזה אתרים לשימור",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/.premium/000001a2-5fe3-d619-adb3-7ffbe5860000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-10T13:55:07+00:00",
+        "image_url": null
+      },
+      {
+        "id": "62589104c3",
+        "title": "במערכת המשפט כבר חשים הקלה, אך נערכים למחלוקות סביב הפטור מגיוס",
+        "url": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5f52-d148-a9b7-dfda3e9d0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-10T15:10:20+00:00",
+        "image_url": null
+      },
+      {
+        "id": "7618142bac",
+        "title": "חיזבאללה וחמאס לא לבד: האתגרים שכבר מחכים לאיזנקוט",
+        "url": "https://www.mako.co.il/news-military/2026_q4/Article-d69ca647e6062a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-10T16:29:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/10/14/matosnisui0114_autoOrient_i.jpg"
+      },
+      {
+        "id": "eda5efb0f3",
+        "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
+        "url": "https://www.ynet.co.il/news/article/yokra14975884",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-10T22:00:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/03/08/B1XMvSIJh/B1XMvSIJh_0_0_1000_563_0_medium.jpg"
+      },
+      {
+        "id": "57f66b7f70",
+        "title": "הזעם של משרתי המילואים ושתיקת הרמטכ\"ל",
+        "url": "https://www.ynet.co.il/news/article/yokra14986572",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-11T03:27:56+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/r1mY11XHPgQx/r1mY11XHPgQx_1_20_1601_901_0_medium.jpg"
+      },
+      {
+        "id": "1b32fe0dc8",
+        "title": "הסדר הגיוס שבדרך נראה מחורר לחלוטין. לנוכח החלופות, זהו הרע במיעוטו",
+        "url": "https://www.haaretz.co.il/news/elections/2026-12-11/ty-article/.highlight/000001a2-61d5-d619-adb3-7ddf77530000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-11T04:01:13+00:00",
+        "image_url": null
+      },
+      {
+        "id": "cb7342b5b6",
+        "title": "צה\"ל תיאר עימות עם מחבל, הילדים ראו הוצאה להורג",
+        "url": "https://www.haaretz.co.il/news/twilightzone/2026-12-11/ty-article/.premium/000001a2-61a6-d148-a9b7-e3be408c0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-11T04:01:28+00:00",
+        "image_url": null
+      },
+      {
+        "id": "a93adaf734",
+        "title": "שלוש המלחמות של גדי — שהן מלחמה אחת",
+        "url": "https://www.themarker.com/weekend/2026-12-11/ty-article-magazine/.highlight/000001a2-5fcc-d619-adb3-7fde49860000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-11T04:22:29+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-63e6-ddd5-afe6-7bf6059c0000/65/04/f0d0d025470996bf1eba8ff260de/450497.jpg?width=108&height=81"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Israel has a new prime minister as Gadi Eisenkot takes office, drawing international attention with Trump's congratulations, while former PM Netanyahu vows to continue his political fight. The new government faces ongoing tensions over the detention of Israeli settlers without trial, which Netanyahu has criticized, calling for public demonstrations. Meanwhile, Jewish culture is experiencing renewed vitality, with a new generation of creators driving a Judaica renaissance.",
+      "headlines": [
+        {
+          "id": "9f34bb6754",
+          "title": "Middle East: Who are the key ministers in the government of newly-appointed Israeli Premier Gadi Eisenkot?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/israel-nieuwe-regering-wie-zijn-spilfiguren/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "6bd660c0aa",
+          "title": "Live - Israeli settlers may again be detained without trial • Netanyahu calls for new protests on Saturday",
+          "url": "https://www.demorgen.be/snelnieuws/live-israelische-kolonisten-mogen-weer-zonder-proces-worden-vastgezet-netanyahu-roept-op-tot-nieuwe-betogingen-op-zaterdag~ba7f8873/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T15:03:00+00:00",
+          "image_url": "https://image.demorgen.be/280880719/roi/320/320/691.1999999999999/529.2/afbeelding"
+        },
+        {
+          "id": "d3ccf511cc",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-11T11:40:39+00:00",
+          "image_url": null
+        },
+        {
+          "id": "74dd3fbae5",
+          "title": "A new generation of creators is fueling a Judaica renaissance",
+          "url": "https://www.jta.org/2026/12/11/united-states/a-new-generation-of-creators-is-fueling-a-judaica-renaissance",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-11T11:00:00+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Judaica-renaissance.jpeg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium's government formation is progressing as Prime Minister De Wever resumes talks with coalition party leaders, though the Vooruit party remains unconvinced by the coalition plans. Political tensions have been heightened by complications from the Verlinden case, which are affecting the conclave negotiations. The government has reached agreement on education reforms, including smaller kindergarten classes and reduced administrative burdens for schools. Changes to wage transparency rules are also advancing, though full implementation has been postponed to 2028.",
+      "headlines": [
+        {
+          "id": "90d12883df",
+          "title": "Live - Prime Minister De Wever resumes conclave with party leaders, especially Vooruit still not convinced",
+          "url": "https://www.demorgen.be/snelnieuws/live-premier-de-wever-hervat-conclaaf-met-voorzitters-om-15-uur-vooral-vooruit-is-nog-niet-overtuigd~bf7e76f4/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T09:13:00+00:00",
+          "image_url": "https://image.demorgen.be/280709546/roi/320/320/834.0200000000001/882.9000000000001/afbeelding"
+        },
+        {
+          "id": "b2b3b4d081",
+          "title": "'A knife in the back': will the conclave be hijacked by the Verlinden case?",
+          "url": "https://www.demorgen.be/nieuws/een-mes-in-de-rug-wordt-het-conclaaf-gekaapt-door-zaak-verlinden~bacdf321/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T12:59:00+00:00",
+          "image_url": "https://image.demorgen.be/281110657/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "e1ed71cc16",
+          "title": "Education agreement reached: smaller kindergarten classes, less administrative burden and simpler rules for schools",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/11/onderwijspact/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b4912b3081",
+          "title": "Knowing what colleagues earn may be possible in Belgium from 2028: wage transparency rules postponed",
+          "url": "https://www.demorgen.be/nieuws/weten-wat-collega-s-verdienen-kan-in-belgie-mogelijk-vanaf-2028-regels-voor-loontransparantie-uitgesteld~bc3ee908/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T10:00:21+00:00",
+          "image_url": "https://image.demorgen.be/272743638/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Ukraine continues to actively defend itself against Russian aggression, recently intercepting a Russian Geran-5 drone using an AI-powered drone for the first time, marking a significant tactical development. The conflict has claimed more lives, with 20 killed in a Russian attack on a bus in Zaporizhzhia and a Ukrainian general assassinated by a car bomb in Kyiv. Greece is confronting a political crisis after revelations that its government purchased and used illegal surveillance spyware against its own citizens.",
+      "headlines": [
+        {
+          "id": "aa74beb63d",
+          "title": "Ukraine intercepts Russian Geran-5 drone with AI-powered drone for the first time",
+          "url": "https://www.demorgen.be/oorlog-in-oekraine/oekraine-onderschept-voor-het-eerst-russische-geran-5-met-ai-drone~b0a14910/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-11T12:00:00+00:00",
+          "image_url": "https://image.demorgen.be/281211998/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "c26c8ef94a",
+          "title": "Ukraine-Russia War: 20 dead in Russian attack on bus in Zaporizhzhia, Ukrainian general killed by car bomb in Kyiv",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/20-doden-bij-russische-aanval-op-bus-in-zaporizja-oekraiense-ge~1793644191149/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "894c9ec478",
+          "title": "Spyware merchant says Greek government bought and used illegal spyware",
+          "url": "https://www.politico.eu/article/intellexa-founder-greece-government-bought-used-illegal-spyware/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-11T14:54:23+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "The United States Senate is racing to pass a government funding bill before the shutdown deadline, with negotiations intensifying over budget priorities. International politics is being shaped by discussions over the selection of a new United Nations secretary-general, which is expected to become a contentious issue drawing in numerous world leaders. Global security remains a focal point as researchers continue to expose significant vulnerabilities in international immigration systems.",
+      "headlines": [
+        {
+          "id": "3fa350ced0",
+          "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-11T15:07:45+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=700&quality=85&auto=format&fit=max&s=3015026fb14374f9f199c3a24ba64c70"
+        },
+        {
+          "id": "d4002163cd",
+          "title": "Burnham expected to be drawn into battle over new UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-11T05:00:47+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/268238af3419ebf5c0badb29ccc74fd6be2b7763/764_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=7669c6cc6702fc78affc77353bce541b"
+        },
+        {
+          "id": "f2f2bd9eff",
+          "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-11T09:45:23+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
