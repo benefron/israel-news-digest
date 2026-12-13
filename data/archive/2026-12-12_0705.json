@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-13T08:43:03.356972+00:00",
+  "date": "2026-12-12",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "763c5b7f73",
+        "title": "שיא של זעם ושפל באיראן: 57% לא מרוצים מההנהגה, 72% רואים הידרדרות בכלכלה",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-3b2ddb8cdfe52a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-11T07:40:00+00:00",
+        "image_url": "https://img.mako.co.il/2025/06/26/GettyImages-2220612626_autoOrient_i.jpg"
+      },
+      {
+        "id": "c8336461b7",
+        "title": "אחרי פחות משנתיים: מנכ\"ל משרד הביטחון אמיר ברעם יסיים את תפקידו",
+        "url": "https://www.themarker.com/news/security/2026-12-11/ty-article/.premium/000001a2-64a2-d770-afb7-e4afba510000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-11T10:57:46+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-64b7-ddd5-afe6-7ff797c40000/0f/7a/7c439eff428b9465f33e22727e23/696036.jpg?width=108&height=81"
+      },
+      {
+        "id": "26d0f965bf",
+        "title": "ליברמן: נחזיר את השימוש בצווי מעצר מינהליים נגד יהודים בגדה, נקים חיל טילים",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-64f4-d148-a9b7-e6feb0a80000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-11T12:17:11+00:00",
+        "image_url": null
+      },
+      {
+        "id": "6af0bf8a8e",
+        "title": "האיש שמאחורי הסנקציות נגד איראן מתריע: לישראל יש שנתיים להיערך",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001566792",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-11T13:30:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796818449/%D7%A1%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA_pfacgu.png"
+      },
+      {
+        "id": "6e5dd8a810",
+        "title": "עדויות: פלסטיני נורה למוות בלי להתעמת עם חיילים; צה\"ל: ניסה לחטוף נשק",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-64c5-dae2-a9af-6cef02630000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-11T15:43:56+00:00",
+        "image_url": null
+      },
+      {
+        "id": "66b65dc62e",
+        "title": "\"הצלת המדינה\" בקפלן, \"כן לשינוי\" בכיכר החטופים | ההפגנות הנגדיות בת\"א - ומפת החסימות",
+        "url": "https://www.ynet.co.il/news/article/hyeyxdtxqx",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-11T17:22:18+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "id": "4ac35561fe",
+        "title": "ליבריה תצטרף לכוח הייצוב הבינלאומי בעזה? \"ערכו סיור מקדים בשטח\"",
+        "url": "https://www.ynet.co.il/news/article/r1bxwaflmg",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-11T19:44:36+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/B1Z70ZAYxml/B1Z70ZAYxml_0_66_635_358_0_medium.jpg"
+      },
+      {
+        "id": "eb0c91ed60",
+        "title": "משרד הבריאות בעזה: שחקן כדורסל ולשעבר חבר נבחרת פלסטין נהרג בתקיפה ישראלית",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-66b2-dae2-a9af-6efafc330000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-11T20:38:56+00:00",
+        "image_url": null
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "i24"
+  ],
+  "sources_failed": [
+    "reshet13"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "c378c72e50",
+          "title": "Politiek Regeringspartijen denken aan 'De Wever II': \"Alsof het zo eenvoudig is\" 1 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/regering-bart-de-wever-ii-terzake/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "d6827a259b",
+          "title": "Politiek LIVEBLOG Magnette ziet \"geen andere optie dan verkiezingen\" terwijl Bouchez denkt aan \"BDW II\" 52 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/magnette-ziet-geen-andere-optie-dan-verkiezingen-terwijl-bouch~1796023339820/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "c9eab1c8c7",
+          "title": "Politiek Gaan we sowieso naar verkiezingen? Of zijn er nog alternatieven? Dit zijn de mogelijkheden 7 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/de-wever-koning/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "6aa3651131",
+          "title": "Jupiler Pro League Heerlijke hak zette de kers op de taart: Ementa laat Essevee helemaal herleven in spektakelstuk tegen Standard een minuut geleden",
+          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/14/zulte-waregem-standard-heerlijke-hak-zette-de-kers-op-de-taart-ementa-laat-essevee-helemaal-herleven-in-spektakelstuk-tegen-standard~1781872148494/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "77df4e81d7",
+          "title": "Regio Wommelgem Lichaam gevonden in loods in Wommelgem: “Vermoedelijk inbreker die door dak is gevallen” 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/lichaam-gevonden-in-loods-in-wommelgem-vermoedelijk-inbreker-di/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "596aad0328",
+          "title": "veldrijden Start in Antwerpen, gevolgd door 5 crossen en het WK als afsluiter: dit is het veldritprogramma van Mathieu van der Poel 4 uur geleden",
+          "url": "https://sporza.be/nl/2026/12/12/start-in-antwerpen-gevolgd-door-5-crossen-en-het-wk-als-afsluiter-dit-is-het-veldritprogramma-van-mathieu-van-der-poel~1797097294316/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
