@@ -1,97 +1,288 @@
 {
-  "generated_at": "2026-12-13T08:43:03.356972+00:00",
-  "date": "2026-12-12",
-  "degraded": true,
+  "generated_at": "2026-12-14T08:38:48.895385+00:00",
+  "date": "2026-12-14",
+  "degraded": false,
   "top_general": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "summary_he": "הממשלה החדשה בראשות איזנקוט עומדת בפני מבחן דיפלומטי, עם תוכניות לפגישה עם טראמפ בפלורידה. סעודיה משדרת שיתוף פעולה, אך משנה תנאים ודורשת פתרון שתי מדינות. בעזה, אתמול נפגעו עשרות בעקבות התקדמות צה\"ל.",
     "headlines": [
       {
-        "id": "763c5b7f73",
-        "title": "שיא של זעם ושפל באיראן: 57% לא מרוצים מההנהגה, 72% רואים הידרדרות בכלכלה",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-3b2ddb8cdfe52a1032.htm",
+        "id": "f3c2217280",
+        "title": "איזנקוט צפוי להיפגש בשבוע הבא עם טראמפ בפלורידה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7073-d313-adbb-79fb5de60000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-13T17:30:58+00:00",
+        "image_url": null
+      },
+      {
+        "id": "1e14bfca08",
+        "title": "המסר הסעודי לממשלת איזנקוט: \"לא נוכל לנרמל את היחסים עם ישראל - בלי פתרון שתי המדינות\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-fcce366ae3f62a1032.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-11T07:40:00+00:00",
-        "image_url": "https://img.mako.co.il/2025/06/26/GettyImages-2220612626_autoOrient_i.jpg"
+        "published_at": "2026-12-13T14:50:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/13/salman_autoOrient_i.jpg"
       },
       {
-        "id": "c8336461b7",
-        "title": "אחרי פחות משנתיים: מנכ\"ל משרד הביטחון אמיר ברעם יסיים את תפקידו",
-        "url": "https://www.themarker.com/news/security/2026-12-11/ty-article/.premium/000001a2-64a2-d770-afb7-e4afba510000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-11T10:57:46+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-64b7-ddd5-afe6-7ff797c40000/0f/7a/7c439eff428b9465f33e22727e23/696036.jpg?width=108&height=81"
-      },
-      {
-        "id": "26d0f965bf",
-        "title": "ליברמן: נחזיר את השימוש בצווי מעצר מינהליים נגד יהודים בגדה, נקים חיל טילים",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-64f4-d148-a9b7-e6feb0a80000",
+        "id": "bc4ae29ee0",
+        "title": "דיווח פלסטיני: חמישה נהרגו בתקיפות צה\"ל ברצועת עזה, בהם ילדה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7003-d313-adbb-79ab3bd70000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-11T12:17:11+00:00",
-        "image_url": null
-      },
-      {
-        "id": "6af0bf8a8e",
-        "title": "האיש שמאחורי הסנקציות נגד איראן מתריע: לישראל יש שנתיים להיערך",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001566792",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-11T13:30:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796818449/%D7%A1%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA_pfacgu.png"
-      },
-      {
-        "id": "6e5dd8a810",
-        "title": "עדויות: פלסטיני נורה למוות בלי להתעמת עם חיילים; צה\"ל: ניסה לחטוף נשק",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-64c5-dae2-a9af-6cef02630000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-11T15:43:56+00:00",
-        "image_url": null
-      },
-      {
-        "id": "66b65dc62e",
-        "title": "\"הצלת המדינה\" בקפלן, \"כן לשינוי\" בכיכר החטופים | ההפגנות הנגדיות בת\"א - ומפת החסימות",
-        "url": "https://www.ynet.co.il/news/article/hyeyxdtxqx",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-11T17:22:18+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "id": "4ac35561fe",
-        "title": "ליבריה תצטרף לכוח הייצוב הבינלאומי בעזה? \"ערכו סיור מקדים בשטח\"",
-        "url": "https://www.ynet.co.il/news/article/r1bxwaflmg",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-11T19:44:36+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/B1Z70ZAYxml/B1Z70ZAYxml_0_66_635_358_0_medium.jpg"
-      },
-      {
-        "id": "eb0c91ed60",
-        "title": "משרד הבריאות בעזה: שחקן כדורסל ולשעבר חבר נבחרת פלסטין נהרג בתקיפה ישראלית",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-66b2-dae2-a9af-6efafc330000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-11T20:38:56+00:00",
+        "published_at": "2026-12-13T18:13:08+00:00",
         "image_url": null
       }
     ]
   },
   "security_war": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
-    "headlines": []
+    "summary_he": "צה\"ל משקיע בעמדות ביטחוניות חדשות — איזנקוט מתחייב לפירוק חמאס תוך שנה וחצי, וחיל האוויר משדרג למטוסי F-35I. בחזית הצפון, המתיחות מתגברת בעקבות איומים איראניים, וסוריה מחזקת את ההגנה בעקבות פיצוץ.",
+    "headlines": [
+      {
+        "id": "5dacdb4c4d",
+        "title": "ההכרזה של איזנקוט: זה הדדליין לפירוק חמאס מנשקו",
+        "url": "https://www.walla.co.il/news/politics/383965894",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-14T08:18:00+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/3/9/0/4/3904887-46.jpg"
+      },
+      {
+        "id": "83883c3020",
+        "title": "חוד החנית של חיל האוויר - מלבנון עד איראן: עשור להגעת מטוסי ה-\"F-35I אדיר\"",
+        "url": "https://www.ynet.co.il/news/article/syqhtv2lql",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-14T03:12:22+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/HJBDjpwngmx/HJBDjpwngmx_0_0_1600_900_0_medium.jpg"
+      },
+      {
+        "id": "b03436916b",
+        "title": "שר ההגנה הסעודי ייפגש עם טראמפ ויקרא לו להפחית את המתיחות עם איראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-2d82887c22072a1032.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-13T16:09:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/08/26/AP25322601153246_autoOrient_i.jpg"
+      },
+      {
+        "id": "5308963c53",
+        "title": "מסבב נוסף מול איראן עד רעידת אדמה: השינויים בפיקוד העורף שיצילו חיים",
+        "url": "https://www.ynet.co.il/news/article/yokra14988679",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-14T04:46:45+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/12/01/H1xvSB7DSa/H1xvSB7DSa_210_125_2337_1316_0_medium.jpg"
+      }
+    ]
   },
-  "subjects": [],
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "הממשלה החדשה עוסקת בעדכוני מינהל ובחקירה היסטורית — ועדה ממלכתית על אירועי 7 באוקטובר מאשרת לחקור גם בכירים. בענייני הקואליציה, ליברמן דורש פתרון לפטורי הגיוס בתוך ימים ספורים.",
+      "headlines": [
+        {
+          "id": "706173ecf5",
+          "title": "הממשלה תאשר הקמת ועדת חקירה ממלכתית ל־7.10 שתוכל לגבש גם המלצות אישיות",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-710e-de6e-a7a2-ff4ecf630000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-14T04:00:28+00:00",
+          "image_url": null
+        },
+        {
+          "id": "65a751709a",
+          "title": "ליברמן מבקש מתווה פטור מגיוס בתוך 60 יום; עריק חרדי נעצר לראשונה מאז השבעת הממשלה",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-7022-de6e-a7a2-ff6eb02f0000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-13T16:34:53+00:00",
+          "image_url": null
+        },
+        {
+          "id": "3adf06be11",
+          "title": "כפי שפורסם ב\"הארץ\": איזנקוט הודיע כי ימנה את ניצן אלון לראש המל\"ל",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7053-d7a0-a3ae-70fbc6930000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-13T16:55:28+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "שר הכלכלה מקבל סמכויות מורחבות במאבק ביוקר המחיה, בעוד שר האוצר מאבחן בעיות רחבות בתעשיית המזון. בעלויות ישירות, נהגים נאלצים לשלם עד 15 אלף שקל על רישיון מעודכן.",
+      "headlines": [
+        {
+          "id": "c24938c5ad",
+          "title": "שר הכלכלה יקבל יותר סמכויות — ויהיה אמון על המלחמה ביוקר המחיה",
+          "url": "https://www.themarker.com/news/politics/2026-12-14/ty-article/.premium/000001a2-6f1a-d6e4-a3e3-6f9b07ca0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T04:06:38+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-701f-d313-adbb-79bf40e20000/bd/61/2115ab5a4f00819ff5f610a1f73a/480854.jpg?width=108&height=81"
+        },
+        {
+          "id": "e80218b565",
+          "title": "הרפורמות של שרי האוצר והכלכלה מציבות את ענקיות המזון במוקד",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001567225",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-14T03:54:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1637842187/direct/shutterstock_604036076_rl6lnf.jpg"
+        },
+        {
+          "id": "9cb8f2cb3f",
+          "title": "עד 15 אלף שקל וחמישה טסטים: למה הוצאת רישיון נהיגה נהפכה לבור כלכלי",
+          "url": "https://www.themarker.com/magazine/2026-12-14/ty-article-magazine/.premium/000001a2-2364-d47d-a3a3-e3fc42310000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T07:15:45+00:00",
+          "image_url": "https://img.haarets.co.il/bs/00000184-0456-d644-a39c-d577ff6c0000/c9/6e/6a4f40d14959b55a47d921fc68dd/1672009.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "שירותי מטא קרסו בתקלה עולמית, כשוואטסאפ, פייסבוק ואינסטגרם לא פעלו במשך שעות. בתחום הבינה המלאכותית, מנכ\"ל אנתרופיק הבהיר כי המודלים שלהם בטוחים לשימוש הציבור הרחב.",
+      "headlines": [
+        {
+          "id": "cee6d8e45e",
+          "title": "תקלה במטא: משתמשים דיווחו על שיבושים בוואטסאפ, פייסבוק ואינסטגרם",
+          "url": "https://www.themarker.com/news/2026-12-14/ty-article/000001a2-7303-d7a0-a3ae-73ebd9bb0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T05:26:01+00:00",
+          "image_url": "https://img.haarets.co.il/bs/0000017f-dbdd-db22-a17f-fffdbe740000/3a/37/de654c21b22c183b94c7be95caa6/1247765920.jpg?width=108&height=81"
+        },
+        {
+          "id": "78c7a19475",
+          "title": "מנכ\"ל אנתרופיק: אף אחד מהמודלים שלנו לא מסוכן מדי לשימוש הציבור הרחב",
+          "url": "https://www.themarker.com/wallstreet/2026-12-14/ty-article/.premium/000001a2-7382-de6e-a7a2-ffcea5510000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T08:07:29+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-0d16-d1f3-affb-2f7e81b10000/17/9a/8567dd1b4a448f734d2f2d574e4e/454137.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "culture_entertainment",
+      "label_he": "תרבות ובידור",
+      "summary_he": "השחקנית לירית בלבן הלכה לעולמה בגיל 55 לאחר קריירה עשירה בטלוויזיה. באוסטרליה, נערך טקס זיכרון לציון שנה לפיגוע בחוף בונדיי.",
+      "headlines": [
+        {
+          "id": "43f8fbec70",
+          "title": "בגיל 55: השחקנית לירית בלבן הלכה לעולמה",
+          "url": "https://www.walla.co.il/entertainment/ontheagenda/383965886",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-14T07:22:00+00:00",
+          "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/3/8/7/8/3878087-46.jpg"
+        },
+        {
+          "id": "0875431a71",
+          "title": "Australia flies flags at half-mast one year since Bondi Beach Hanukkah terror attack",
+          "url": "https://www.timesofisrael.com/australia-flies-flags-at-half-mast-one-year-since-bondi-beach-hanukkah-terror-attack/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-14T00:08:07+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26347691826047-1024x640.jpg"
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "label_he": "בריאות ורפואה",
+      "summary_he": "מחקר רפואי חדש מראה כי שילוב תרופות יכול למנוע התקדמות סרטן הדם.",
+      "headlines": [
+        {
+          "id": "57e5160196",
+          "title": "מחקר חדש: שילוב תרופות יכול למנוע את התקדמות סרטן הדם",
+          "url": "https://www.israelhayom.co.il/health/article/22058319",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "שוק הדיור מציב אתגרים כלכליים — גורמי מדיניות דנים כיצד לעודד ביקוש בלי להעלות מחירים. בנושא הפיתוח, קריית גת צפויה לקבל תחנת רכבת חדשה.",
+      "headlines": [
+        {
+          "id": "56da4bbb6a",
+          "title": "\"האתגר הוא לעודד ביקוש לדירות בלי לגרום לעליית מחירים\": מי ינהל את שוק הדיור?",
+          "url": "https://www.themarker.com/realestate/2026-12-14/ty-article/.highlight/000001a2-6f09-d313-adbb-6fa9912b0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T04:09:28+00:00",
+          "image_url": "https://img.haarets.co.il/bs/0000017f-e543-d9aa-afff-fd5b55c90000/26/fc/a28b68524abc5625cb16c2f33d05/4150846027.jpg?width=108&height=81"
+        },
+        {
+          "id": "31ae60b52e",
+          "title": "\"מי בא לקריית גת? למה שיבנו פה תחנה חדשה?\" תהו הנוסעים. כנראה שגם במשרד התחבורה חושבים כך",
+          "url": "https://www.themarker.com/news/transport/2026-12-14/ty-article-magazine/.premium/000001a2-6b70-d54c-aff7-eff00a940000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T04:00:03+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-705e-d313-adbb-79fec9fb0000/78/0b/53f9fe744baeb408f39d3df85724/434350.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "הממשלה החדשה פועלת בגדרי הסכם קואליציוני בענייני פטורי הגיוס לחרדים. בזירה הבינלאומית, שגרירות ישראל בדבלין שבה לפעילות מלאה.",
+      "headlines": [
+        {
+          "id": "84faa0dc1f",
+          "title": "הדילמה של איזנקוט וטרנר: האם להפר הבטחה לחרדים — או הנחיה של בג\"ץ?",
+          "url": "https://www.themarker.com/news/2026-12-14/ty-article/.premium/000001a2-6fbf-d6e4-a3e3-6fbf79500000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-14T04:05:45+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-7003-de6e-a7a2-ff4fc7cb0000/87/70/bd4deed9485296a64cdc3fd3eb19/447599.jpg?width=108&height=81"
+        },
+        {
+          "id": "5083f64259",
+          "title": "יהודי אירלנד שמחים על חזרת השגרירות: \"בשורה טובה\" - ו\"מבחן\"",
+          "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22058559",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    }
+  ],
   "sources_fetched": [
     "haaretz",
     "ynet",
@@ -104,19 +295,18 @@
     "times_of_israel",
     "maariv",
     "makor_rishon",
+    "reshet13",
     "i24"
   ],
-  "sources_failed": [
-    "reshet13"
-  ],
+  "sources_failed": [],
   "world": {
     "israel_jewish": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "summary_en": "Israel's diplomatic engagement is intensifying, with EU foreign affairs chief Kaja Kallas planning an imminent visit to demonstrate commitment from both sides, and Israel restoring its diplomatic presence in Ireland and Spain after a period of boycott. Meanwhile, domestic Israeli politics remain turbulent, with thousands protesting in Tel Aviv both for and against the new government; Israel's new foreign minister acknowledged the humanitarian tragedy in Gaza. Diplomatic appointments continue, with Ron Prosor named as Israel's next ambassador to the U.S., and Trump announcing plans to host the new Israeli prime minister in Florida next week.",
       "headlines": [
         {
-          "id": "c378c72e50",
-          "title": "Politiek Regeringspartijen denken aan 'De Wever II': \"Alsof het zo eenvoudig is\" 1 uur geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/regering-bart-de-wever-ii-terzake/",
+          "id": "2741cf3b21",
+          "title": "EU foreign affairs chief Kaja Kallas travels to Israel 'very soon': 'Clear signal from both sides'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/eubuitenlandchef-kaja-kallas-reist-zeer-binnenkort-naar-israe~1787143375321/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -124,9 +314,9 @@
           "image_url": null
         },
         {
-          "id": "d6827a259b",
-          "title": "Politiek LIVEBLOG Magnette ziet \"geen andere optie dan verkiezingen\" terwijl Bouchez denkt aan \"BDW II\" 52 minuten geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/magnette-ziet-geen-andere-optie-dan-verkiezingen-terwijl-bouch~1796023339820/",
+          "id": "5ce101b3f2",
+          "title": "Israel restores diplomatic presence in Ireland and Spain: 'End of boycott policy'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/israel-diplomatieke-aanwezigheid-ierland-spanje-yair-lapid/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -134,9 +324,9 @@
           "image_url": null
         },
         {
-          "id": "c9eab1c8c7",
-          "title": "Politiek Gaan we sowieso naar verkiezingen? Of zijn er nog alternatieven? Dit zijn de mogelijkheden 7 uur geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/de-wever-koning/",
+          "id": "bcc1240611",
+          "title": "Thousands of people protest in Tel Aviv for and against Israel's new government",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/duizenden-mensen-betogen-in-tel-aviv-voor-en-tegen-nieuwe-israel/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -144,9 +334,54 @@
           "image_url": null
         },
         {
-          "id": "6aa3651131",
-          "title": "Jupiler Pro League Heerlijke hak zette de kers op de taart: Ementa laat Essevee helemaal herleven in spektakelstuk tegen Standard een minuut geleden",
-          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/14/zulte-waregem-standard-heerlijke-hak-zette-de-kers-op-de-taart-ementa-laat-essevee-helemaal-herleven-in-spektakelstuk-tegen-standard~1781872148494/",
+          "id": "cb82f0e65c",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-14T05:17:58+00:00",
+          "image_url": null
+        },
+        {
+          "id": "a88112d681",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-13T18:45:13+00:00",
+          "image_url": null
+        },
+        {
+          "id": "2b5a1669f3",
+          "title": "Who is Ron Prosor? Israel's next ambassador to the U.S.",
+          "url": "https://www.jta.org/2026/12/13/israel/who-is-ron-prosor-israels-next-ambassador-to-the-u-s",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-13T15:05:03+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/GettyImages-2307039411-scaled.jpg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgian political parties are pursuing a government restart following recent instability, with Minister Crucke expressing hope that an agreement is possible in the short term. Former CD&V figurehead Pieter De Crem has launched a new political party called \"The Conservatives,\" signaling a shift in Belgium's political landscape. Meanwhile, local interest centers on the continuing story of Kobe and the gold discovery in Dendermonde.",
+      "headlines": [
+        {
+          "id": "4b4410ca45",
+          "title": "Parties hope for government restart, Rousseau dampens hopes for BDW II",
+          "url": "https://www.demorgen.be/politiek/partijen-hopen-op-doorstart-regering-rousseau-keldert-hoop-op-bdw-ii~b9e0f9ca/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-14T02:00:00+00:00",
+          "image_url": "https://image.demorgen.be/281319152/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "21b36e3871",
+          "title": "'The Conservatives are here': former CD&V figurehead Pieter De Crem launches new party",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/13/pieter-de-crem-nieuwe-partij-de-conservatieven/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -154,9 +389,9 @@
           "image_url": null
         },
         {
-          "id": "77df4e81d7",
-          "title": "Regio Wommelgem Lichaam gevonden in loods in Wommelgem: “Vermoedelijk inbreker die door dak is gevallen” 2 uur geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/lichaam-gevonden-in-loods-in-wommelgem-vermoedelijk-inbreker-di/",
+          "id": "0092139a59",
+          "title": "Politics LIVEBLOG Minister Crucke (Les Engagés): 'Agreement is still possible in the short term'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/minister-crucke-les-engages-akkoord-is-nog-mogelijk-op-korte~1796023339820/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -164,9 +399,9 @@
           "image_url": null
         },
         {
-          "id": "596aad0328",
-          "title": "veldrijden Start in Antwerpen, gevolgd door 5 crossen en het WK als afsluiter: dit is het veldritprogramma van Mathieu van der Poel 4 uur geleden",
-          "url": "https://sporza.be/nl/2026/12/12/start-in-antwerpen-gevolgd-door-5-crossen-en-het-wk-als-afsluiter-dit-is-het-veldritprogramma-van-mathieu-van-der-poel~1797097294316/",
+          "id": "42d02e8336",
+          "title": "The people of 2026: 'I've said 100 times that I didn't take gold' — how is Kobe doing now after the gold discovery in Dendermonde?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eindejaar-terugblik-mensen-van-2026-kobe-goudschat-dendermonde-9/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -175,18 +410,76 @@
         }
       ]
     },
-    "belgium": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
-    },
     "europe": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
+      "summary_en": "French politics entered a campaign phase with Lisnard's first major rally targeting Macron's political heirs and challenging the EU's direction. The United Kingdom faces a significant cybersecurity threat, with the government confirming that Russian intelligence conducted cyberattacks on the UK energy sector, escalating concerns about Russian cyber operations in Europe. The EU continues to address human rights considerations in its international dealings, particularly regarding engagement with Gulf states.",
+      "headlines": [
+        {
+          "id": "1ec84cea6a",
+          "title": "France's Lisnard takes aim at Macron's heirs — and the EU — in first major campaign rally",
+          "url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-13T18:43:49+00:00",
+          "image_url": null
+        },
+        {
+          "id": "79eaf31e8d",
+          "title": "Britain says Russian intelligence conducted cyberattack on UK energy sector",
+          "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-14T07:01:00+00:00",
+          "image_url": null
+        },
+        {
+          "id": "63a335b33e",
+          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+          "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-14T05:00:27+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/ea09fbc3232c4f9f683c6feaa7a09c22e6a38608/567_0_5670_4536/master/5670.jpg?width=700&quality=85&auto=format&fit=max&s=d337f68c509b520ce50836c246a86728"
+        }
+      ]
     },
     "world_top": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
+      "summary_en": "Canada mourned the death of former Prime Minister Paul Martin at age 88, marking the end of an era in Canadian politics. Australia reflected on a year since the Bondi shooting, as the nation seeks to find hope and unity amid ongoing divisions. A global outage affected Meta's services, including Instagram, Facebook, and WhatsApp, disrupting billions of users worldwide.",
+      "headlines": [
+        {
+          "id": "f19dd42e6c",
+          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-14T01:08:02+00:00",
+          "image_url": null
+        },
+        {
+          "id": "cae402af3a",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-13T19:02:42+00:00",
+          "image_url": null
+        },
+        {
+          "id": "5be1c39669",
+          "title": "Meta users 'having trouble' accessing Instagram, Facebook and WhatsApp across the world",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-14T07:54:06+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/f463058e6fd08ecf6986dcc75c6472a801d1ef60/402_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=ff595de52b6360501025126518182ee3"
+        }
+      ]
     },
-    "degraded": true
+    "degraded": false
   }
 }
