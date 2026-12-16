@@ -1,0 +1,481 @@
+{
+  "generated_at": "2026-12-16T07:12:37.198271+00:00",
+  "date": "2026-12-16",
+  "degraded": false,
+  "top_general": {
+    "summary_he": "טראמפ צפוי לדון עם איזנקוט בעתיד המלחמה באיראן, לצד איומים על תקיפה אפשרית. במקביל הודיע טראמפ כי טורקיה תקבל מטוסי F-35. בזירה הכלכלית, הדולר זינק לשיא מאז אוגוסט 2025, ומניית אבן קיסר קרסה בעקבות דיווח על פשיטת רגל אפשרית בארה\"ב.",
+    "headlines": [
+      {
+        "id": "a673a7d915",
+        "title": "טראמפ לקראת הפגישה עם איזנקוט: ייתכן שנכריע על המשך המלחמה באיראן",
+        "url": "https://www.makorrishon.co.il/news/world-news/article/405344",
+        "source": "makor_rishon",
+        "source_label": "מקור ראשון",
+        "source_label_he": "מקור ראשון",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "db61f69ab2",
+        "title": "Trump tells Erdogan Turkey qualifies for F-35 jets, they’ll be delivered ‘quickly’",
+        "url": "https://www.timesofisrael.com/trump-tells-erdogan-turkey-qualifies-for-f-35-jets-theyll-be-delivered-quickly/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-12-15T18:19:23+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26349730683001-1024x640.jpg"
+      },
+      {
+        "id": "40b6be15da",
+        "title": "\"מרחב הפעולה של בנק ישראל מצטמצם\": הדולר מזנק ל-3.39 שקלים - רמתו הגבוהה מאז אוגוסט 2025",
+        "url": "https://www.themarker.com/markets/2026-12-16/ty-article-live/000001a2-7d8c-de8a-abe2-7d9c3caa0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-16T06:33:13+00:00",
+        "image_url": "https://img.haarets.co.il/bs/0000017f-e3a5-d804-ad7f-f3ffc0e30000/0a/80/a4d5eaa631378f1fd256f45e8416/1554659684.jpg?width=108&height=81"
+      },
+      {
+        "id": "a9f3f866ff",
+        "title": "אבן קיסר התרסקה ב-63% בעקבות דיווח שלפיו תגיש בקשה לפשיטת רגל בארה\"ב",
+        "url": "https://www.themarker.com/markets/2026-12-15/ty-article/000001a2-7b24-d04e-adbf-7b3fa11e0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-15T19:27:10+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-7b27-d3e4-adb3-ffef38ef0000/d4/30/3545fd3a4b6dbd64bbe4f7233d06/566857.jpg?width=108&height=81"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "בישראל נשקלת אפשרות לתקיפה באיראן, כאשר טראמפ מאיים כי אם יידרש יתקוף את \"הר המכוש\". הפגישה המתוכננת בין טראמפ לאיזנקוט עשויה להכריע את המשך המלחמה. בנוסף, טראמפ הבטיח לארדואן אספקת מטוסי F-35 לטורקיה - מהלך שעשוי להשפיע גם על ישראל.",
+    "headlines": [
+      {
+        "id": "0281c7c228",
+        "title": "טראמפ מאיים על איראן: \"אם נצטרך לתקוף, אתקוף את הר המכוש\"",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001567687",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-16T06:11:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796035796/AP26334124117822_ytgqkf.jpg"
+      },
+      {
+        "id": "266ebb8bdd",
+        "title": "האם ממשלת השינוי תתקוף באיראן?",
+        "url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s1/1130203/",
+        "source": "kan",
+        "source_label": "כאן 11",
+        "source_label_he": "כאן 11",
+        "published_at": null,
+        "image_url": "https://www.kan.org.il/media/14jlljmk/1-אתר.jpg?rxy=0.4461885906087719,0.23928208090070302&width=490&height=272&v=1dd8c0aeec173c0"
+      },
+      {
+        "id": "4a2467658c",
+        "title": "טראמפ: אדון עם איזנקוט בפגישתנו על איראן, יש לנו יחסים טובים מאוד",
+        "url": "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-7a5d-de8a-abe2-7a5d9aad0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-15T15:41:24+00:00",
+        "image_url": null
+      },
+      {
+        "id": "df511f1417",
+        "title": "טראמפ הבטיח לארדואן F35: המכשולים בדרך - והאפשרות של ישראל להשפיע",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-a48847d155b72a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-15T20:47:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/01/n20-0112-35-ibud-1-1_re_autoOrient_i.jpg"
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "בזירה הפוליטית נבחן מועמד מוביל להחלפת נציב שב\"ס, ולפיד מתמודד עם ביקורת על מינויים פוליטיים ביש עתיד. בליאק חוזר לכנסת לראשות ועדה לרפורמות פיננסיות, ומקדם חוק שעשוי לעודד מרד בליכוד.",
+      "headlines": [
+        {
+          "id": "6980b7670e",
+          "title": "המועמד המוביל להחלפת נציב שב\"ס: בכיר בארגון ששירת תחת יאיר גולן בנח\"ל",
+          "url": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7aa7-df23-afba-7affeb220000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-16T04:00:20+00:00",
+          "image_url": null
+        },
+        {
+          "id": "6859f43219",
+          "title": "יאיר לפיד מתקשה להיפטר מהרגלים רעים: מינויים פוליטיים בכל משרדי יש עתיד",
+          "url": "https://www.themarker.com/news/politics/2026-12-16/ty-article/.premium/000001a2-794e-d04e-adbf-795f35380000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-16T04:11:53+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-797a-da6a-aff7-7bfaf3950000/fc/66/e2797ec64ff5b3bf59073cd2fa16/482458.jpg?width=108&height=81"
+        },
+        {
+          "id": "75662c25b9",
+          "title": "בליאק חוזר לכנסת ויעמוד בראשות ועדה לקידום רפורמות בפיננסים",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001567673",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-16T04:24:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1742115428/one%20time%20use%20only/_OAM9832_gople4.jpg"
+        },
+        {
+          "id": "d6ec523fcc",
+          "title": "בניסיון לעודד מרד בליכוד: החוק שעשוי לשנות את כללי המשחק בכנסת",
+          "url": "https://www.ynet.co.il/news/article/skyzvckz7x",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-16T06:10:50+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/B1SLjPTl7e/B1SLjPTl7e_358_54_1521_856_0_medium.jpg"
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "הדולר ממשיך להתחזק מול השקל לרמתו הגבוהה מזה למעלה משנה, ובנק ישראל מתמודד עם מרחב פעולה מצטמצם. בבורסות אסיה נרשמות עליות בהובלת סיאול, ובתל אביב נפתח לראשונה המסחר בגלובס.",
+      "headlines": [
+        {
+          "id": "026f8b1816",
+          "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001567620",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-16T06:15:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1677662936/COT_Pic/5-%D7%93%D7%91%D7%A8%D7%99%D7%9D_icj1ur.jpg"
+        },
+        {
+          "id": "f8a863ea25",
+          "title": "עליות במרבית בורסות אסיה בהובלת סיאול; הין נחלש לשפל של חמישה חודשים",
+          "url": "https://www.themarker.com/wallstreet/2026-12-16/ty-article-live/000001a2-68e1-d54c-aff7-eff16a400000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-16T05:56:00+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-79b4-df23-afba-7bfcb60c0000/8a/13/b8f163054d05bf76b710af9866df/922536.jpg?width=108&height=81"
+        },
+        {
+          "id": "4071bb983c",
+          "title": "הבוקר בתל אביב: גלובס פותח לראשונה את המסחר בבורסה",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001567329",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-16T03:56:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796907182/800_ijexyt.jpg"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "הדור הצעיר נערך לשינויים צפויים בשוק התעסוקה בעקבות התפתחות הבינה המלאכותית, תוך דיון גם בצריכת המים העצומה של מרכזי הנתונים.",
+      "headlines": [
+        {
+          "id": "ca7a8767ef",
+          "title": "לוקחים את עצמם בידיים: הדור הצעיר נערך לטלטלה בשוק התעסוקה בעידן ה-AI",
+          "url": "https://www.themarker.com/wallstreet/2026-12-16/ty-article/000001a2-4bfd-d1ea-abaa-cbfd23900000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-16T06:34:47+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-7d83-df23-afba-7fff7e460001/2f/84/72fcc9ff43728fd9fee021b4607f/823968-jpg-qsefi9ojmoez3-1hqa0a-iz-sh9-tzt.jpg?width=108&height=81"
+        },
+        {
+          "id": "69439910b1",
+          "title": "4.6 טריליון ליטר בשנה: האם הדאטה סנטרס יגמרו לנו את המים?",
+          "url": "https://www.themarker.com/markets/2026-12-16/ty-article/.highlight/000001a2-78e5-d3e4-adb3-fdedd33d0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-16T04:05:47+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-7900-d2a0-a7f3-7ba4193f0001/50/ce/7da1e3a94f7e91e4a2a47fb4fd54/381226.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "מחאות ועימותים נרשמו מחוץ לבתי חברי כנסת ובירושלים, לצד נתונים חדשים על ירידה בילודה בחברה החרדית בעשור האחרון.",
+      "headlines": [
+        {
+          "id": "1d4cca433a",
+          "title": "מחאות מחוץ לבתי חברות כנסת ועימותים בירושלים; לזימי: \"איימו על ילדיי\"",
+          "url": "https://www.israelhayom.co.il/news/local/article/22074765",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "9f254e26ff",
+          "title": "המכון הישראלי לדמוקרטיה: הילודה בחברה החרדית צנחה בעשור האחרון",
+          "url": "https://www.themarker.com/news/macroeconomics/2026-12-16/ty-article/.premium/000001a2-7ae1-d2a0-a7f3-7be56de70000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-16T04:15:55+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-7b1c-df23-afba-7bfc77290000/16/2e/fd765c0143cba651bb07fc756ef7/381020.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "ארגון \"אמנה\" נכנס לראשונה למזרח ירושלים במטרה לקדם הקמת שכונה יהודית באזור שייח ג'ראח.",
+      "headlines": [
+        {
+          "id": "a49944bbc2",
+          "title": "ארגון \"אמנה\" נכנס בפעם הראשונה למזרח ירושלים, ומקדם הקמת שכונה יהודית בשייח ג'ראח",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-78ad-d04e-adbf-79bfac620000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-16T04:00:22+00:00",
+          "image_url": null
+        }
+      ]
+    }
+  ],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Israel's government appointed new security and foreign ministers who pledged prison reforms and a crackdown on settler violence in the West Bank. The new prime minister's wife, Hannah Eisenkot, is American-born, illustrating Israel's international dimensions. Israel's and the EU's top diplomats promised to repair strained bilateral relations, signaling renewed diplomatic engagement amid regional tensions. Additionally, Jewish communities and educational institutions in the diaspora continue to advance cultural and educational initiatives.",
+      "headlines": [
+        {
+          "id": "95434790fb",
+          "title": "Israel's new security minister vows prison reforms amid scabies outbreak",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-16T07:00:32+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/ec0fd7735dc4224d79e2e63d257aa88ef2901472/658_0_3940_3152/master/3940.jpg?width=700&quality=85&auto=format&fit=max&s=6e3c79b6939fb776c077ed400bc4f949"
+        },
+        {
+          "id": "1e0fc91537",
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-15T20:31:46+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=700&quality=85&auto=format&fit=max&s=80df4f9e860b7e0750db4ed7d96a393b"
+        },
+        {
+          "id": "72edd28cc7",
+          "title": "Meet Hannah Eisenkot, the American-born wife of Israel's new prime minister",
+          "url": "https://www.jta.org/2026/12/15/israel/meet-hannah-eisenkot-the-american-born-wife-of-israels-new-prime-minister",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-15T16:18:49+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Gadi-and-Hannah-Eisenkot-121526.jpeg"
+        },
+        {
+          "id": "61d3b91c29",
+          "title": "Israel and EU's top diplomats promise to repair strained relations",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-15T14:46:47+00:00",
+          "image_url": null
+        },
+        {
+          "id": "c3df3e9f73",
+          "title": "Knicks star Jalen Brunson opens up about raising his daughter with Jewish traditions",
+          "url": "https://www.jta.org/2026/12/15/ny/knicks-star-jalen-brunson-opens-up-about-raising-his-daughter-with-jewish-traditions",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-15T22:11:42+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/GettyImages-2295807427.jpg"
+        },
+        {
+          "id": "2419d0bb70",
+          "title": "Josh Shapiro backs federal school-choice tax credit that could benefit Jewish schools",
+          "url": "https://www.jta.org/2026/12/15/united-states/pennsylvania-opts-into-federal-school-choice-tax-credit-that-could-benefit-jewish-schools",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-15T22:10:21+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Josh-Shapiro-121526.jpeg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgian political leadership remains in flux as senior officials debate government strategy amid uncertainty and tensions. Indian Prime Minister Modi's visit to Belgium highlighted significant economic and energy cooperation opportunities, particularly in the clean energy and diamond trade sectors. Belgium's economy showed mixed signals, with rail fares set to increase substantially while manufacturing and factory operations were the subject of strategic discussions.",
+      "headlines": [
+        {
+          "id": "5288212eb3",
+          "title": "Live – Magnette dissatisfied with 'ghost premier' silence; Van Peteghem: 'Period of uncertainty must not be a period of turmoil'",
+          "url": "https://www.demorgen.be/snelnieuws/live-magnette-niet-te-spreken-over-stilzwijgen-van-spookpremier-van-peteghem-periode-van-onzekerheid-mag-geen-periode-van-ontsporing-worden~bf7e76f4/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-15T18:13:00+00:00",
+          "image_url": "https://image.demorgen.be/281372343/roi/320/320/834.0200000000001/882.9000000000001/afbeelding"
+        },
+        {
+          "id": "ce9f7bcdb0",
+          "title": "Analysis: From Antwerp diamond to clean energy – why Indian PM Modi's visit is so important for Belgium",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/van-antwerpse-diamant-tot-europese-auto-s-waarom-het-bezoek-van/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "eef7048975",
+          "title": "Economy: Volvo Cars in talks with Chinese parent Geely about selling part of its Ghent factory",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/volvo-cars-praat-met-chinees-moederbedrijf-geely-over-verkoop-va/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "72a70e3780",
+          "title": "Mobility: Train travel will be significantly more expensive next year – these are the new NMBS rates",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/treintickets-en-abonnementen-bij-de-nmbs-worden-duurder-op-1-feb/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "d57136b7c7",
+          "title": "Flanders allocates an extra 3 million euros annually to address child abuse",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/vlaanderen-trekt-jaarlijks-3-miljoen-euro-extra-uit-voor-aanpak/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "The European Union condemned the U.S. MATCH Act, calling it an example of alleged double standards and coercive practices, while simultaneously concluding a major trade and diplomatic agreement with India. Germany's AfD party announced plans to establish an office dedicated to organizing \"remigration\" from an eastern state, reflecting deepening political polarization. Europe's protected natural areas face increasing wildfire risks, underscoring climate and environmental vulnerabilities across the continent.",
+      "headlines": [
+        {
+          "id": "5faf4d144c",
+          "title": "EU lawmakers condemn 'double standards', 'coercion' in US MATCH Act",
+          "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-16T06:07:56+00:00",
+          "image_url": null
+        },
+        {
+          "id": "8ba708d46a",
+          "title": "What Europe wins from its big India deal",
+          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-16T05:05:00+00:00",
+          "image_url": null
+        },
+        {
+          "id": "e0e525b01b",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-15T17:02:38+00:00",
+          "image_url": null
+        },
+        {
+          "id": "259b13dd6f",
+          "title": "Why Europe's protected areas are increasingly at risk of wildfire",
+          "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-16T05:00:30+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fff97a52341b26510a10c548bd518481"
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "The G20 summit in Brazil ended in diplomatic failure without an official final statement, as Brazil refused to sign an accord lacking provisions on climate change and the Ukraine war, with tensions among world leaders escalating. Fighting intensified in Ukraine as Kyiv came under heavy bombardment from ballistic missiles, resulting in multiple casualties. U.S. President Trump claimed at the summit that Putin seeks a deal while Zelensky does not, contributing to the broader diplomatic tensions. An Armenian official's social media post from a Trump Hotel sparked viral international attention.",
+      "headlines": [
+        {
+          "id": "19a2931abc",
+          "title": "Ukraine-Russia war LIVEBLOG: Kyiv bombarded with ballistic missiles; 7 deaths reported",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/kiev-bestookt-met-ballistische-raketten-al-7-doden-geteld~1793644191149/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "9677b35935",
+          "title": "Live – Debacle at end of G20 summit: no official final statement, Brazil refuses to sign; no mention of climate change and Ukraine war",
+          "url": "https://www.demorgen.be/nieuws/live-debacle-op-einde-g20-top-geen-officiele-slotverklaring-brazilie-weigert-ondertekening-geen-vermelding-klimaatverandering-en-oorlog-in-oekraine~b2c935bd/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-16T06:09:00+00:00",
+          "image_url": "https://image.demorgen.be/281384830/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "6e288a5653",
+          "title": "G20 summit LIVEBLOG Trump: 'I believe Putin wants a deal, but Zelensky doesn't'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/trump-ik-geloof-dat-poetin-een-deal-wil-maar-zelensky-niet~1797265346443/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "186a65fec5",
+          "title": "Armenian Premier shows his hotel room at Trump Hotel and goes viral",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/15/video-remier-van-armenie-gaat-viraal-tour-van-zijn-hotelkamer-in/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
