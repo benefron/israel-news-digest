@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-12-18T08:01:43.769010+00:00",
+  "date": "2026-12-18",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "51f67dea7d",
+        "title": "דימיטריס איטודיס הודיע: \"הזמן שלי בהפועל תל אביב הגיע לסיומו\"",
+        "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
+        "source": "israel_hayom",
+        "source_label": "ישראל היום",
+        "source_label_he": "ישראל היום",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "d0956366fc",
+        "title": "איראן מרחיבה את התקיפות במפרץ, וגובר החשש מהסלמה נוספת במלחמה",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-a9036939cb282a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-17T06:50:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/11/n20-1111-trump_hamini-ibud-1-3_autoOrient_i.jpg"
+      },
+      {
+        "id": "fb20a41f38",
+        "title": "תחקיר ראשוני בצה\"ל: הפגז שהרג את אנשי האו\"ם בסוריה כוון למטרה סמוכה למוצבם",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8533-d04e-adbf-c53b675f0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-17T19:58:43+00:00",
+        "image_url": null
+      },
+      {
+        "id": "0896d5df2f",
+        "title": "בעקבות לקחי 7 באוקטובר: מהפכת האימונים של צה\"ל בגבולות",
+        "url": "https://www.walla.co.il/news/military/383966385",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-18T04:00:00+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/1/6/1/3/1613581-46.jpg"
+      },
+      {
+        "id": "a0e75be6f3",
+        "title": "07:05 שובל עשן במרכז הארץ: משרד הביטחון מאשר - בוצע ניסוי טילים",
+        "url": "https://www.maariv.co.il/breaking-news/article-1399958",
+        "source": "maariv",
+        "source_label": "מעריב",
+        "source_label_he": "מעריב",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "0de0e25b95",
+        "title": "\"7 באוקטובר מיו\"ש\": כך תכננו בכירי חמאס מתקפה רצחנית - מתוך הכלא בישראל",
+        "url": "https://www.i24news.tv/he/news/news/defense-news/hamas-leaders-planned-west-bank-attack-from",
+        "source": "i24",
+        "source_label": "i24NEWS",
+        "source_label_he": "i24NEWS",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "244d5d84e0",
+        "title": "\"ההסתה הורגת אותנו\": ראשי המשק נגד הגזענות",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001568061",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-17T16:25:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797524606/AP26344652055581_wephpt.jpg"
+      },
+      {
+        "id": "eb501a8145",
+        "title": "האלימות נמשכת: בירושלים, חיפה ובאר שבע תקפו ערבים, אבנים הושלכו על שוטרים",
+        "url": "https://www.ynet.co.il/news/article/bktitazwqx",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-17T22:59:33+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/HJ1esqZZme/HJ1esqZZme_0_0_1280_721_0_medium.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "maariv",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "times_of_israel"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Recent Israeli-Palestinian and international Jewish-community developments are significant. Egypt is training Palestinian agents for Gaza diplomacy, while Israeli police arrested 15 anti-government protesters; meanwhile, Israel's government is advancing 3,000 new settler homes in the West Bank. Internationally, antisemitism inquiries in Australia found existing resources insufficient to prevent attacks, and France marked Holocaust remembrance with criticism of far-right extremism.",
+      "headlines": [
+        {
+          "id": "02018dff68",
+          "title": "Live - Egypt to train Palestinian agents for Gaza, says Trump's Peace Council • Fifteen protesters against Israeli government arrested",
+          "url": "https://www.demorgen.be/snelnieuws/live-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad-vijftien-betogers-tegen-israelische-regering-gearresteerd~ba7f8873/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T07:14:00+00:00",
+          "image_url": "https://image.demorgen.be/281453087/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "e4daf7d33d",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-17T15:55:52+00:00",
+          "image_url": null
+        },
+        {
+          "id": "04d9614c4e",
+          "title": "Angus Taylor says antisemitism royal commission report 'not good enough' as peak Jewish group welcomes findings",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-18T05:31:04+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/d73782242fd851636faf5560a0e186e2abbdf224/877_0_2725_2180/master/2725.jpg?width=700&quality=85&auto=format&fit=max&s=0550e93adfaef5bce7b7dc4c02e76bd7"
+        },
+        {
+          "id": "89d7209eb0",
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-18T05:18:13+00:00",
+          "image_url": null
+        },
+        {
+          "id": "21bed02172",
+          "title": "Macron condemns Le Pen's father at ceremony for Holocaust survivor",
+          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-17T16:09:50+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=700&quality=85&auto=format&fit=max&s=90b5a258f43e18589134c927d91ab491"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium's political landscape remains turbulent following the government's collapse. Annelies Verlinden is under police interrogation for misconduct in the i-Police files, while political negotiations are underway on constitutional reform and elections. Energy remains a concern, with Flanders deploying only nine new wind turbines this year—below the pace needed to meet its 2030 climate targets.",
+      "headlines": [
+        {
+          "id": "4efa453aa9",
+          "title": "Annelies Verlinden interrogated all day by police over i-Police file misconduct",
+          "url": "https://www.hln.be/binnenland/annelies-verlinden-de-hele-dag-ondervraagd-door-de-politie-over-gesjoemel-in-i-policedossier~a9cb0fe2/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T05:36:00+00:00",
+          "image_url": "https://images.hln.be/MDQ2NzAxMWZlMjRiZDBlN2Q2NDYvZGlvLzI4MTI0NDkxMy9maXQtd2lkdGgvNDAw/annelies-verlinden"
+        },
+        {
+          "id": "cff3ae07e3",
+          "title": "Politics Live Blog: Revise the Constitution and then elections? 'These will be more difficult negotiations than over the budget'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/even-de-grondwet-herzien-en-dan-verkiezingen-dit-worden-moeili~1796023339820/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "a9e1887486",
+          "title": "Politics: What is the cost of Belgium's government collapse, and will Europe force our country to cut spending?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/wat-kost-de-val-van-de-regering-de-wever-belgie/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "cfcf71f9d7",
+          "title": "Energy: Only 9 new land-based wind turbines in Flanders: 'Acceleration needed to meet 2030 targets'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Ukraine's military and diplomatic struggles continue to shape European news. President Zelenskyy has reportedly given up on support from the Trump administration, alarming Ukraine's allies, while Ukrainian forces continue attacking the strategic Crimea Bridge. The EU has imposed sanctions on a Russian oligarch linked to Trump family events, as Russian forces persist in targeting Ukrainian weapons factories despite the country's growing military-industrial capacity.",
+      "headlines": [
+        {
+          "id": "e42925cdf7",
+          "title": "Zelenskyy has given up on Trump — and Ukraine's allies are worried",
+          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "image_url": null
+        },
+        {
+          "id": "bea7195aa9",
+          "title": "Ukraine-Russia War Live Blog: Crimea Bridge traffic again interrupted following Ukrainian attack",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/verkeer-op-krimbrug-opnieuw-onderbroken-na-oekraiense-aanval-~1793644191149/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "5b24045245",
+          "title": "European Union imposes sanctions on Russian oligarch who helped pay for Trump's son's wedding",
+          "url": "https://www.hln.be/buitenland/europese-unie-legt-sancties-op-aan-russische-oligarch-die-meebetaalde-aan-huwelijk-van-trumps-zoon~acbf4b69/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T07:05:00+00:00",
+          "image_url": "https://images.hln.be/MTkwZjJkMDBkMWRmMDRkMzQ5NzAvZGlvLzI4MTQzNTkzNi9maXQtd2lkdGgvNDAw/file-photo-international-boxing-association-iba-president-umar-kremlev-attends-a-sports-parade-marking-the-athletes-day-at-the-exhibition-of-achievements-of-national-economy-vdnkh-in-moscow-russia-august-9-2025-reuters-yulia-morozova-file-photo"
+        },
+        {
+          "id": "a7f5d64e17",
+          "title": "Russians attempt to destroy Ukrainian weapons factories, but military industry continues to grow",
+          "url": "https://www.demorgen.be/nieuws/russen-proberen-oekraiense-wapenfabrieken-te-vernietigen-maar-militaire-industrie-blijft-groeien~b68a339c/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T05:00:00+00:00",
+          "image_url": "https://image.demorgen.be/280910352/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "Congress overrode President Trump's veto on releasing Epstein investigation documents, with Trump maintaining he has nothing to hide. Maritime incidents and political crises dominate global headlines: four oil tankers struck mines in the Strait of Hormuz, raising tensions in the Middle East, while Venezuela's deposed president Nicolás Maduro invoked immunity to halt prosecution proceedings.",
+      "headlines": [
+        {
+          "id": "9f58058728",
+          "title": "Epstein Case: Congress overrides Trump's veto on Epstein law; documents must be released",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/trump-veto-epstein-wet/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "f1e7309ab5",
+          "title": "Live - Trump repeats he has 'nothing to hide' in Epstein documents • Vance and Rubio would be a 'great' duo for presidential race",
+          "url": "https://www.demorgen.be/snelnieuws/live-trump-herhaalt-dat-hij-niets-te-verbergen-heeft-in-epstein-documenten-vance-en-rubio-zouden-geweldig-duo-zijn-voor-presidentsrace~b13cc951/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-17T21:16:00+00:00",
+          "image_url": "https://image.demorgen.be/281446699/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "c1124cfd5a",
+          "title": "Live - Four oil tankers hit mines in Strait of Hormuz",
+          "url": "https://www.demorgen.be/snelnieuws/live-vier-olietankers-op-mijnen-gelopen-in-straat-van-hormuz~be9c4f82/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T05:46:00+00:00",
+          "image_url": "https://image.demorgen.be/281454860/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "6a9ce4368e",
+          "title": "Deposed Venezuelan president Maduro invokes immunity and asks judge to stop trial proceedings",
+          "url": "https://www.hln.be/buitenland/afgezette-venezolaanse-president-maduro-beroept-zich-op-immuniteit-en-vraagt-rechter-strafzaak-stop-te-zetten~a8c76277/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T05:12:00+00:00",
+          "image_url": "https://images.hln.be/YTU5ZDEyNmU5MGYyODJhMzMwN2YvZGlvLzI4MDczNDE3MS9maXQtd2lkdGgvNDAw/files-this-image-posted-on-us-president-donald-trump-s-truth-social-account-on-january-3-2026-shows-what-president-trump-says-is-venezuela-s-president-nicolas-maduro-onboard-the-uss-iwo-jima-after-the-us-military-captured-him-on-january-3-2026-president-donald-trump-said-saturday-that-us-forces-had-captured-venezuelan-leader-nicolas-maduro-after-launching-a-large-scale-strike-on-the-south-american-country-the-united-states-of-america-has-successfully-carried-out-a-large-scale-strike-against-venezuela-and-its-leader-president-nicolas-maduro-who-has-been-along-with-his-wife-captured-and-flown-out-of-the-country-trump-said-on-truth-social-photo-by-handout-us-president-donald-trump-s-truth-social-account-afp-restricted-to-editorial-use-mandatory-credit-afp-photo-us-president-donald-trump-s-truth-social-account-handout-handout-no-marketing-no-advertising-campaigns-distributed-as-a-service-to-clients"
+        }
+      ]
+    },
+    "degraded": false
+  }
+}

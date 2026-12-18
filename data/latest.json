@@ -1,224 +1,97 @@
 {
-  "generated_at": "2026-12-17T07:35:41.277288+00:00",
-  "date": "2026-12-17",
-  "degraded": false,
+  "generated_at": "2026-12-18T08:01:43.769010+00:00",
+  "date": "2026-12-18",
+  "degraded": true,
   "top_general": {
-    "summary_he": "טראמפ הטיל וטו על חשיפת מסמכי אפשטיין, צעד שעורר דיונים בארצות הברית. בישראל, מונתה איילת שקד למנכ\"לית משרד הביטחון – המינוי הראשון של אישה לתפקיד. בחו\"ל, פורסם דו\"ח על מעצר עיתונאים ללא משפט בישראל, בהיקף גבוה יותר מכל מדינה אחרת. וברקע הביטחוני, התרחש אירוע בנחל או\"ם בסוריה.",
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
     "headlines": [
       {
-        "id": "0e335d0aec",
-        "title": "ברגע האחרון: טראמפ הטיל וטו על חשיפת מסמכי אפשטיין",
-        "url": "https://www.ynet.co.il/news/article/hkpgvl11zql",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-17T05:43:00+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/22/Hkk5key11be/Hkk5key11be_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "id": "73b3e052d4",
-        "title": "Former justice minister Ayelet Shaked named as first female director of Defense Ministry",
-        "url": "https://www.timesofisrael.com/liveblog-december-17-2026/",
-        "source": "times_of_israel",
-        "source_label": "Times of Israel",
-        "source_label_he": "Times of Israel",
-        "published_at": "2026-12-17T02:18:32+00:00",
-        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/F250507TN42-1024x640.jpg"
-      },
-      {
-        "id": "74ea8df792",
-        "title": "דו\"ח: ישראל כולאת עיתונאים בלי משפט יותר מכל מדינה אחרת",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-17T04:00:21+00:00",
+        "id": "51f67dea7d",
+        "title": "דימיטריס איטודיס הודיע: \"הזמן שלי בהפועל תל אביב הגיע לסיומו\"",
+        "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
+        "source": "israel_hayom",
+        "source_label": "ישראל היום",
+        "source_label_he": "ישראל היום",
+        "published_at": null,
         "image_url": null
       },
       {
-        "id": "b235496229",
-        "title": "לאחר התקרית במוצב האו\"ם: בצה\"ל הורו לעצור ירי ארטילרי",
-        "url": "https://www.kan.org.il/content/kan-news/defense/live-1131129/",
-        "source": "kan",
-        "source_label": "כאן 11",
-        "source_label_he": "כאן 11",
+        "id": "d0956366fc",
+        "title": "איראן מרחיבה את התקיפות במפרץ, וגובר החשש מהסלמה נוספת במלחמה",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-a9036939cb282a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-17T06:50:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/11/11/n20-1111-trump_hamini-ibud-1-3_autoOrient_i.jpg"
+      },
+      {
+        "id": "fb20a41f38",
+        "title": "תחקיר ראשוני בצה\"ל: הפגז שהרג את אנשי האו\"ם בסוריה כוון למטרה סמוכה למוצבם",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8533-d04e-adbf-c53b675f0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-17T19:58:43+00:00",
+        "image_url": null
+      },
+      {
+        "id": "0896d5df2f",
+        "title": "בעקבות לקחי 7 באוקטובר: מהפכת האימונים של צה\"ל בגבולות",
+        "url": "https://www.walla.co.il/news/military/383966385",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-18T04:00:00+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/1/6/1/3/1613581-46.jpg"
+      },
+      {
+        "id": "a0e75be6f3",
+        "title": "07:05 שובל עשן במרכז הארץ: משרד הביטחון מאשר - בוצע ניסוי טילים",
+        "url": "https://www.maariv.co.il/breaking-news/article-1399958",
+        "source": "maariv",
+        "source_label": "מעריב",
+        "source_label_he": "מעריב",
         "published_at": null,
-        "image_url": "https://www.kan.org.il/media/4fwpppbt/f261216js02.jpg?rxy=0.5335999755859375,0.1474347027002595&width=490&height=272&v=1dd8df27a4112f0"
-      }
-    ]
-  },
-  "security_war": {
-    "summary_he": "בעיר הבטוחה בישראל, הושלך רימון רסס לעבר בניין מגורים – האירוע הראשון מסוגו. בחו\"ל, מודיעין קנדי חושד כי איראן עומדת מאחורי התקיפות על בתי כנסת ודוכנים יהודיים. בזירה צבאית נוספת, חברת אלביט הודיעה על עסקה ביטחונית בהיקף של 7 מיליארד יורו. במקביל, מעריכים כי סיום עידן נתניהו יוביל להאצת יישום תוכנית השיקום בעזה.",
-    "headlines": [
-      {
-        "id": "cb57e3593a",
-        "title": "לראשונה בעיר הבטוחה בישראל: רימון רסס הושלך לבניין מגורים | תיעוד ההרס",
-        "url": "https://www.ynet.co.il/news/article/rk6tzvxbmg",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-16T19:43:54+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/Syxz115Llbmg/Syxz115Llbmg_66_487_641_361_0_medium.jpg"
+        "image_url": null
       },
       {
-        "id": "5e2f22bf55",
-        "title": "Canada spy chief hints Iran behind shootings at synagogues, Jewish shops and US consulate",
-        "url": "https://www.timesofisrael.com/canada-spy-chief-hints-iran-behind-shootings-at-synagogues-jewish-shops-and-us-consulate/",
-        "source": "times_of_israel",
-        "source_label": "Times of Israel",
-        "source_label_he": "Times of Israel",
-        "published_at": "2026-12-16T22:29:21+00:00",
-        "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/09/Screenshot-2026-09-21-201537-1024x640.jpg"
-      },
-      {
-        "id": "cb09d1182a",
-        "title": "7 מיליארד אירו: אלביט בדרך לעסקה הביטחונית הגדולה בתולדות המדינה",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001567864",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-17T06:30:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1745919653/direct/PULS_qk7ys7.jpg"
-      },
-      {
-        "id": "4edd938ce3",
-        "title": "\"אין מכשולים\": במועצת השלום מעריכים שסיום עידן נתניהו יאיץ את יישום תוכנית \"היום שאחרי\" בעזה",
-        "url": "https://www.i24news.tv/videos/watch/6b22e7c973f4ad0b916bf25f",
+        "id": "0de0e25b95",
+        "title": "\"7 באוקטובר מיו\"ש\": כך תכננו בכירי חמאס מתקפה רצחנית - מתוך הכלא בישראל",
+        "url": "https://www.i24news.tv/he/news/news/defense-news/hamas-leaders-planned-west-bank-attack-from",
         "source": "i24",
         "source_label": "i24NEWS",
         "source_label_he": "i24NEWS",
         "published_at": null,
-        "image_url": "https://insight-images-do.immergo.tv/resize?url=https%3A%2F%2Fi24israel.vod.immergo.tv%2Fi24israel%2Fapi-uploaded%2FWILDMOKA_72103956881.jpg%3Fi24he%3D1&width=640"
+        "image_url": null
+      },
+      {
+        "id": "244d5d84e0",
+        "title": "\"ההסתה הורגת אותנו\": ראשי המשק נגד הגזענות",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001568061",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-17T16:25:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797524606/AP26344652055581_wephpt.jpg"
+      },
+      {
+        "id": "eb501a8145",
+        "title": "האלימות נמשכת: בירושלים, חיפה ובאר שבע תקפו ערבים, אבנים הושלכו על שוטרים",
+        "url": "https://www.ynet.co.il/news/article/bktitazwqx",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-17T22:59:33+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/HJ1esqZZme/HJ1esqZZme_0_0_1280_721_0_medium.jpg"
       }
     ]
   },
-  "subjects": [
-    {
-      "key": "politics",
-      "label_he": "פוליטיקה וממשל",
-      "summary_he": "הכנסת ביטלה חוקים שהרחיבו את השליטה הממשלתית על המדיה. במקביל, עלו שאלות בנוגע ליעדי הממשלה הבאים לאחר ביטול שלושת החוקים הקודמים. בנוסף, הודיעה ההנהגה הרוחנית של ש\"ס כי לא תצטרף לממשלת איזנקוט, בנימוק כי זו משמיעה עמדות שמאליות.",
-      "headlines": [
-        {
-          "id": "49ed227058",
-          "title": "Knesset repeals legislation expanding government control over broadcast media",
-          "url": "https://www.timesofisrael.com/knesset-repeals-legislation-expanding-government-control-over-broadcast-media/",
-          "source": "times_of_israel",
-          "source_label": "Times of Israel",
-          "source_label_he": "Times of Israel",
-          "published_at": "2026-12-17T03:34:00+00:00",
-          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261123CG116-1024x640.jpg"
-        },
-        {
-          "id": "e07870d5f0",
-          "title": "אחרי ביטול שלושת החוקים: זה היעד הבא של ממשלת איזנקוט",
-          "url": "https://www.walla.co.il/news/politics/383966423",
-          "source": "walla",
-          "source_label": "וואלה",
-          "source_label_he": "וואלה",
-          "published_at": "2026-12-17T05:42:39+00:00",
-          "image_url": "https://image-resizer-walla.walla.cloud/image/2026/11/5/images/1796044024064_walla-media-picture_1280x854.webp?width=500"
-        },
-        {
-          "id": "3e48fbbf39",
-          "title": "Shas spiritual leadership rules out joining ‘leftist’ Eisenkot government",
-          "url": "https://www.timesofisrael.com/shas-spiritual-leadership-rules-out-joining-leftist-eisenkot-government/",
-          "source": "times_of_israel",
-          "source_label": "Times of Israel",
-          "source_label_he": "Times of Israel",
-          "published_at": "2026-12-16T21:40:22+00:00",
-          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/HZrT0cTXwAAAZ0G-1024x640.jpeg"
-        }
-      ]
-    },
-    {
-      "key": "cost_of_living",
-      "label_he": "יוקר המחיה וכלכלה",
-      "summary_he": "השקל נחלש באופן משמעותי וכיום נמנה עם המטבעות שנחלשו ביותר בעולם. במקביל, מניות הבנקים רושמות עליות חזקות, בעוד שהנפקות אגרות החוב זינקו ב-20% לשיא חדש.",
-      "headlines": [
-        {
-          "id": "998e72c2f4",
-          "title": "הסערה המושלמת: השקל הפך לאחד המטבעות שהכי נחלשו בעולם",
-          "url": "https://www.globes.co.il/news/article.aspx?did=1001567767",
-          "source": "globes",
-          "source_label": "גלובס",
-          "source_label_he": "גלובס",
-          "published_at": "2026-12-17T03:46:00+00:00",
-          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1693493491/COT_Pic/800_zqfhhk.jpg"
-        },
-        {
-          "id": "be58c662f1",
-          "title": "הבנקים דוהרים, הנדל\"ן התקרר: גיוסי האג\"ח זינקו ב-20% לשיא חדש",
-          "url": "https://www.themarker.com/markets/2026-12-17/ty-article/.highlight/000001a2-7dd5-d3e4-adb3-fddd5aac0000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-17T04:06:32+00:00",
-          "image_url": "https://img.haarets.co.il/bs/0000019b-f551-dd89-ab9f-ff55a3880001/60/36/1d2e66074f299e0a4674ffa58c9e/mefuzelet-homepage.jpg?width=108&height=81"
-        }
-      ]
-    },
-    {
-      "key": "health",
-      "label_he": "בריאות ורפואה",
-      "summary_he": "אנשים משלמים כספים כדי להיות מחוסנים בשיטות מסוימות, מגמה המדאיגה מומחי בריאות הציבור.",
-      "headlines": [
-        {
-          "id": "1865e056fd",
-          "title": "משלמים כדי שיציתו אותם: טרנד הבריאות שמדאיג את המומחים",
-          "url": "https://www.israelhayom.co.il/news/world-news/article/21722040",
-          "source": "israel_hayom",
-          "source_label": "ישראל היום",
-          "source_label_he": "ישראל היום",
-          "published_at": null,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "key": "tech",
-      "label_he": "טכנולוגיה והייטק",
-      "summary_he": "ניו זילנד קראה לתושביה להיערך לאירוע סייבר משמעותי ולאגור אספקה לשלושה ימים. במקביל, שווקי אסיה חוו עליות, בעוד שארצות הברית הכחישה דיווחים על תוכנית לרכישת נתח מסמסונג.",
-      "headlines": [
-        {
-          "id": "a5a2e433f1",
-          "title": "ניו זילנד קוראת לתושבים להתכונן לאירוע סייבר משמעותי — ולאגור אספקה לשלושה ימים",
-          "url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article/.premium/000001a2-82a3-d2a0-a7f3-9ba7ced90000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-17T06:42:24+00:00",
-          "image_url": "https://img.haarets.co.il/bs/000001a2-82ad-d04e-adbf-c3bf3e500000/90/f6/a1aaf2574d348c170860e6de311c/923422.jpg?width=108&height=81"
-        },
-        {
-          "id": "86a8ad93db",
-          "title": "עליות באסיה; ארה\"ב מכחישה בזעם דיווח על תוכנית לרכישת נתח מסמסונג; סופטבנק מזנקת",
-          "url": "https://www.themarker.com/wallstreet/2026-12-17/ty-article-live/000001a2-68e1-d54c-aff7-eff16a400000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-17T05:32:00+00:00",
-          "image_url": "https://img.haarets.co.il/bs/000001a2-8281-d04e-adbf-c39b49d60000/5d/a3/57401d05450bb40e0c8696ed247f/488284.jpg?width=108&height=81"
-        }
-      ]
-    },
-    {
-      "key": "real_estate",
-      "label_he": "נדל\"ן ודיור",
-      "summary_he": "מחירי הדירות החדשות בישראל ממשיכים לרדת בקצב שלא נראה מאז שנת 2023.",
-      "headlines": [
-        {
-          "id": "c5768689d6",
-          "title": "הנתון שמראה: מחירי הדירות החדשות יורדים בקצב שלא נראה מאז 2023",
-          "url": "https://www.globes.co.il/news/article.aspx?did=1001567771",
-          "source": "globes",
-          "source_label": "גלובס",
-          "source_label_he": "גלובס",
-          "published_at": "2026-12-17T03:47:00+00:00",
-          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1630846437/direct/shutterstock_1622160325_qubkpt.jpg"
-        }
-      ]
-    }
-  ],
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
   "sources_fetched": [
     "haaretz",
     "ynet",
@@ -228,56 +101,87 @@
     "walla",
     "globes",
     "themarker",
-    "times_of_israel",
     "maariv",
     "makor_rishon",
     "reshet13",
     "i24"
   ],
-  "sources_failed": [],
+  "sources_failed": [
+    "times_of_israel"
+  ],
   "world": {
     "israel_jewish": {
-      "summary_en": "Israeli military and political leadership face mounting tensions as former Chief of Staff Eisenkot breaks with Prime Minister Netanyahu's Gaza policy, advocating for stronger action against West Bank settlers while criticizing the lack of concrete improvements in Gaza. The IDF acknowledged inadvertently shelling a UN peacekeeping post in Syria, killing four peacekeepers, and an Israeli documentary accusing the military of deliberately targeting civilians has earned an Oscar nomination.",
+      "summary_en": "Recent Israeli-Palestinian and international Jewish-community developments are significant. Egypt is training Palestinian agents for Gaza diplomacy, while Israeli police arrested 15 anti-government protesters; meanwhile, Israel's government is advancing 3,000 new settler homes in the West Bank. Internationally, antisemitism inquiries in Australia found existing resources insufficient to prevent attacks, and France marked Holocaust remembrance with criticism of far-right extremism.",
       "headlines": [
         {
-          "id": "f4eafa89f1",
-          "title": "Eisenkot breaks with Netanyahu's policy: harder approach to settlers, but concrete changes in Gaza remain absent",
-          "url": "https://www.hln.be/buitenland/eisenkot-breekt-met-beleid-netanyahu-hardere-aanpak-van-kolonisten-maar-concrete-veranderingen-in-gaza-blijven-uit~ad8435e5/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-17T06:12:00+00:00",
-          "image_url": "https://images.hln.be/NmRkOWEwMWE5ZmVkNGRlNWU3NzUvZGlvLzI4MTM0NDg3NC9maXQtd2lkdGgvNDAw/israel-s-prime-minister-gadi-eisenkot-at-the-knesset-israel-s-parliament-in-jerusalem-december-14-2026-reuters-ammar-awad"
+          "id": "02018dff68",
+          "title": "Live - Egypt to train Palestinian agents for Gaza, says Trump's Peace Council • Fifteen protesters against Israeli government arrested",
+          "url": "https://www.demorgen.be/snelnieuws/live-egypte-gaat-palestijnse-politieagenten-voor-gaza-opleiden-meldt-trumps-vredesraad-vijftien-betogers-tegen-israelische-regering-gearresteerd~ba7f8873/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T07:14:00+00:00",
+          "image_url": "https://image.demorgen.be/281453087/feature-crop/320/320/afbeelding"
         },
         {
-          "id": "97a6913944",
-          "title": "IDF says it inadvertently shelled UN post in Syria, 4 peacekeepers killed",
-          "url": "https://www.jta.org/2026/12/16/israel/idf-says-it-inadvertently-shelled-un-post-in-syria-4-peacekeepers-killed",
-          "source": "jta",
-          "source_label": "JTA",
-          "source_label_en": "JTA",
-          "published_at": "2026-12-16T23:05:49+00:00",
-          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Syria-shell.jpg"
+          "id": "e4daf7d33d",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-17T15:55:52+00:00",
+          "image_url": null
         },
         {
-          "id": "a11e792103",
-          "title": "Israeli documentary 'NAZA,' which accuses IDF of targeting civilians, shortlisted for Oscar",
-          "url": "https://www.jta.org/2026/12/16/israel/israeli-documentary-naza-which-accuses-idf-of-targeting-civilians-shortlisted-for-oscar",
-          "source": "jta",
-          "source_label": "JTA",
-          "source_label_en": "JTA",
-          "published_at": "2026-12-16T22:25:40+00:00",
-          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/NAZA.jpeg"
+          "id": "04d9614c4e",
+          "title": "Angus Taylor says antisemitism royal commission report 'not good enough' as peak Jewish group welcomes findings",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-18T05:31:04+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/d73782242fd851636faf5560a0e186e2abbdf224/877_0_2725_2180/master/2725.jpg?width=700&quality=85&auto=format&fit=max&s=0550e93adfaef5bce7b7dc4c02e76bd7"
+        },
+        {
+          "id": "89d7209eb0",
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-18T05:18:13+00:00",
+          "image_url": null
+        },
+        {
+          "id": "21bed02172",
+          "title": "Macron condemns Le Pen's father at ceremony for Holocaust survivor",
+          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-17T16:09:50+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/e1902564e026d63268efdfbca127b6394f00715d/491_0_4911_3929/master/4911.jpg?width=700&quality=85&auto=format&fit=max&s=90b5a258f43e18589134c927d91ab491"
         }
       ]
     },
     "belgium": {
-      "summary_en": "Belgium faces multiple pressing challenges as emergency departments report record demand, with Antwerp hospitals treating over 200,000 patients for the first time, in a surge that reflects broader health system strain. Climate forecasters predict a 95% probability that Belgium will record its warmest year on record, while a human rights authority ruled that a swimming pool's burkini ban constitutes discrimination. Administrative changes include Brussels Airport's CEO announcing his departure after 60 years, and ongoing disputes over employment practices affecting transport workers.",
+      "summary_en": "Belgium's political landscape remains turbulent following the government's collapse. Annelies Verlinden is under police interrogation for misconduct in the i-Police files, while political negotiations are underway on constitutional reform and elections. Energy remains a concern, with Flanders deploying only nine new wind turbines this year—below the pace needed to meet its 2030 climate targets.",
       "headlines": [
         {
-          "id": "67eebc2020",
-          "title": "Neighborhood mourns Ottman '50 Cent' after tram accident in Schaarbeek: 'He was a monument in Schaarbeek'",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/ottman-50cent-uit-schaarbeek-overleden-na-aanrijding-met-tram/",
+          "id": "4efa453aa9",
+          "title": "Annelies Verlinden interrogated all day by police over i-Police file misconduct",
+          "url": "https://www.hln.be/binnenland/annelies-verlinden-de-hele-dag-ondervraagd-door-de-politie-over-gesjoemel-in-i-policedossier~a9cb0fe2/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T05:36:00+00:00",
+          "image_url": "https://images.hln.be/MDQ2NzAxMWZlMjRiZDBlN2Q2NDYvZGlvLzI4MTI0NDkxMy9maXQtd2lkdGgvNDAw/annelies-verlinden"
+        },
+        {
+          "id": "cff3ae07e3",
+          "title": "Politics Live Blog: Revise the Constitution and then elections? 'These will be more difficult negotiations than over the budget'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/even-de-grondwet-herzien-en-dan-verkiezingen-dit-worden-moeili~1796023339820/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -285,9 +189,9 @@
           "image_url": null
         },
         {
-          "id": "07c753079e",
-          "title": "CEO Feist leaves Brussels Airport without conflict with Flemish government: 'I'm 60, I'm done'",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/feist-reageert-na-vertrek-brussels-airport/",
+          "id": "a9e1887486",
+          "title": "Politics: What is the cost of Belgium's government collapse, and will Europe force our country to cut spending?",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/wat-kost-de-val-van-de-regering-de-wever-belgie/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -295,29 +199,9 @@
           "image_url": null
         },
         {
-          "id": "6d1175db16",
-          "title": "More than 95% chance of warmest year ever in Belgium",
-          "url": "https://www.hln.be/weernieuws/weerbericht~ac484c3e/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-17T05:50:00+00:00",
-          "image_url": "https://images.hln.be/NDAyNDQwOTk3NWJhNjg5Y2ExOTAvZGlvLzI4MTQyNDUxNy9maXQtd2lkdGgvNDAw/20260408-mol-mooi-weer-het-zilvermeer-in-mol-mensen-genieten-van-het-mooie-weer-op-8-april-aan-het-zilvermeer-in-mol-antwerpen-jongeren-lente-belgie-mol-mooi-weer-ouderen-recreatie-zilvermeer-zonnig-weer-zonnige-dagen-zon-202604081358-id-sebastiaan-franco-inzet-20260804-oostende-portretten-david-dehenauw-20260804-oostende-kmi-weerman-david-dehenauw-foto-bas-bogaerts-david-dehenauw-kmi-weerbericht-202608041349-id-bas-bogaerts"
-        },
-        {
-          "id": "d64e12d855",
-          "title": "Flemish Human Rights Institute: 'Burkini ban in Sint-Truiden swimming pool is discrimination'",
-          "url": "https://www.hln.be/sint-truiden/vlaams-mensenrechteninstituut-verbod-op-boerkini-in-zwembad-van-sint-truiden-is-discriminatie~a844fac8/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-17T04:16:00+00:00",
-          "image_url": "https://images.hln.be/NDQwOGJmMDM0MmRjZDE1MjRiZDQvZGlvLzI4MTQxNDg3NS9maXQtd2lkdGgvNDAw/lago-sint-truiden-bloesembad-extra-verfrissing-tot-23-00h-open-inzet-young-woman-in-burkini-swimming-in-the-sea-persian-gulf-jumeirah-beach-in-dubai"
-        },
-        {
-          "id": "eea1078604",
-          "title": "Those already poor are sinking deeper: unemployment benefit restrictions leave traces among the vulnerable",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/10/na-invoering-beperking-werkloosheidsuitkering-mensen-in-armoede/",
+          "id": "cfcf71f9d7",
+          "title": "Energy: Only 9 new land-based wind turbines in Flanders: 'Acceleration needed to meet 2030 targets'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/wind/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -327,12 +211,22 @@
       ]
     },
     "europe": {
-      "summary_en": "Ukraine's President Zelensky visited European leaders to express grave concern about U.S. policy direction, warning that statements suggest Trump favors Russian interests. The two nations conducted their largest prisoner exchange in nearly five years, swapping 1,002 prisoners each, while Russian forces attacked a Ukrainian museum, destroying three priceless 18th-century warships. In France, Marine Le Pen faces a court verdict on her legal case, expected before the presidential election, amid controversy over her party's involvement in Holocaust remembrance events.",
+      "summary_en": "Ukraine's military and diplomatic struggles continue to shape European news. President Zelenskyy has reportedly given up on support from the Trump administration, alarming Ukraine's allies, while Ukrainian forces continue attacking the strategic Crimea Bridge. The EU has imposed sanctions on a Russian oligarch linked to Trump family events, as Russian forces persist in targeting Ukrainian weapons factories despite the country's growing military-industrial capacity.",
       "headlines": [
         {
-          "id": "d83af32657",
-          "title": "Ukraine-Russia War: Zelensky makes lightning visit to European leaders: 'Trump sides with Russia'",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/zelensky-brengt-bliksembezoek-aan-europese-top-trump-kiest-de-~1793644191149/",
+          "id": "e42925cdf7",
+          "title": "Zelenskyy has given up on Trump — and Ukraine's allies are worried",
+          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "image_url": null
+        },
+        {
+          "id": "bea7195aa9",
+          "title": "Ukraine-Russia War Live Blog: Crimea Bridge traffic again interrupted following Ukrainian attack",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/verkeer-op-krimbrug-opnieuw-onderbroken-na-oekraiense-aanval-~1793644191149/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -340,63 +234,33 @@
           "image_url": null
         },
         {
-          "id": "850d2bb499",
-          "title": "Largest prisoner exchange in nearly 5 years of war: Ukraine and Russia exchange 1,002 soldiers each",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/oekraine-rusland-gevangenenruil/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "5b24045245",
+          "title": "European Union imposes sanctions on Russian oligarch who helped pay for Trump's son's wedding",
+          "url": "https://www.hln.be/buitenland/europese-unie-legt-sancties-op-aan-russische-oligarch-die-meebetaalde-aan-huwelijk-van-trumps-zoon~acbf4b69/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T07:05:00+00:00",
+          "image_url": "https://images.hln.be/MTkwZjJkMDBkMWRmMDRkMzQ5NzAvZGlvLzI4MTQzNTkzNi9maXQtd2lkdGgvNDAw/file-photo-international-boxing-association-iba-president-umar-kremlev-attends-a-sports-parade-marking-the-athletes-day-at-the-exhibition-of-achievements-of-national-economy-vdnkh-in-moscow-russia-august-9-2025-reuters-yulia-morozova-file-photo"
         },
         {
-          "id": "c56275e149",
-          "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-12-17T07:00:07+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/b2cf6174cb0c2f4ffd936f248661c3105c9d9ead/0_273_1200_960/master/1200.jpg?width=700&quality=85&auto=format&fit=max&s=2cf66217f0caa5e0e60fe07d06cb22cc"
-        },
-        {
-          "id": "c1cf9857ed",
-          "title": "Court of Cassation rejects Marine Le Pen's objections; her legal case will be decided before the presidential election",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/marine-le-pen-wacht-op-belangrijke-uitspraak-is-haar-rechtszaak/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "c3db726ec0",
-          "title": "Controversy over Auschwitz survivor ceremony: Le Pen refuses to distance her party",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/ginette-kolinka-ceremonie-rassemblement-national-marine-le-pen/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "a7f5d64e17",
+          "title": "Russians attempt to destroy Ukrainian weapons factories, but military industry continues to grow",
+          "url": "https://www.demorgen.be/nieuws/russen-proberen-oekraiense-wapenfabrieken-te-vernietigen-maar-militaire-industrie-blijft-groeien~b68a339c/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T05:00:00+00:00",
+          "image_url": "https://image.demorgen.be/280910352/feature-crop/320/320/afbeelding"
         }
       ]
     },
     "world_top": {
-      "summary_en": "Declassified British government documents reveal that former Prime Minister Tony Blair was advised to tell Irish republican figures he had deliberately overlooked IRA activity. President Trump moved to block the release of additional Epstein case documents despite legal pressure. In cultural news, street artist Banksy confirmed creating a mural on a Welsh phone shop, delighting the shop owner.",
+      "summary_en": "Congress overrode President Trump's veto on releasing Epstein investigation documents, with Trump maintaining he has nothing to hide. Maritime incidents and political crises dominate global headlines: four oil tankers struck mines in the Strait of Hormuz, raising tensions in the Middle East, while Venezuela's deposed president Nicolás Maduro invoked immunity to halt prosecution proceedings.",
       "headlines": [
         {
-          "id": "0ba2cb0d48",
-          "title": "Blair was advised to tell Sinn Féin he had 'turned a blind eye' to IRA activity, documents suggest",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-12-17T06:01:05+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/0b546e519e921b2db999759b705efdde83fd049a/64_0_1964_1571/master/1964.jpg?width=700&quality=85&auto=format&fit=max&s=74e055aa686b9b2b50148d2b1d1c284f"
-        },
-        {
           "id": "9f58058728",
-          "title": "President Trump blocks law over release of more Epstein documents (for now)",
+          "title": "Epstein Case: Congress overrides Trump's veto on Epstein law; documents must be released",
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/17/trump-veto-epstein-wet/",
           "source": "vrt",
           "source_label": "VRT NWS",
@@ -405,14 +269,34 @@
           "image_url": null
         },
         {
-          "id": "f91dcf77ee",
-          "title": "Banksy confirms he made mural on phone shop in Wales, shop owner is 'thrilled'",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/banksy-onthult-dat-hij-schilderij-op-telefoonwinkel-in-wales-hee/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "f1e7309ab5",
+          "title": "Live - Trump repeats he has 'nothing to hide' in Epstein documents • Vance and Rubio would be a 'great' duo for presidential race",
+          "url": "https://www.demorgen.be/snelnieuws/live-trump-herhaalt-dat-hij-niets-te-verbergen-heeft-in-epstein-documenten-vance-en-rubio-zouden-geweldig-duo-zijn-voor-presidentsrace~b13cc951/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-17T21:16:00+00:00",
+          "image_url": "https://image.demorgen.be/281446699/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "c1124cfd5a",
+          "title": "Live - Four oil tankers hit mines in Strait of Hormuz",
+          "url": "https://www.demorgen.be/snelnieuws/live-vier-olietankers-op-mijnen-gelopen-in-straat-van-hormuz~be9c4f82/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-18T05:46:00+00:00",
+          "image_url": "https://image.demorgen.be/281454860/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "6a9ce4368e",
+          "title": "Deposed Venezuelan president Maduro invokes immunity and asks judge to stop trial proceedings",
+          "url": "https://www.hln.be/buitenland/afgezette-venezolaanse-president-maduro-beroept-zich-op-immuniteit-en-vraagt-rechter-strafzaak-stop-te-zetten~a8c76277/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-18T05:12:00+00:00",
+          "image_url": "https://images.hln.be/YTU5ZDEyNmU5MGYyODJhMzMwN2YvZGlvLzI4MDczNDE3MS9maXQtd2lkdGgvNDAw/files-this-image-posted-on-us-president-donald-trump-s-truth-social-account-on-january-3-2026-shows-what-president-trump-says-is-venezuela-s-president-nicolas-maduro-onboard-the-uss-iwo-jima-after-the-us-military-captured-him-on-january-3-2026-president-donald-trump-said-saturday-that-us-forces-had-captured-venezuelan-leader-nicolas-maduro-after-launching-a-large-scale-strike-on-the-south-american-country-the-united-states-of-america-has-successfully-carried-out-a-large-scale-strike-against-venezuela-and-its-leader-president-nicolas-maduro-who-has-been-along-with-his-wife-captured-and-flown-out-of-the-country-trump-said-on-truth-social-photo-by-handout-us-president-donald-trump-s-truth-social-account-afp-restricted-to-editorial-use-mandatory-credit-afp-photo-us-president-donald-trump-s-truth-social-account-handout-handout-no-marketing-no-advertising-campaigns-distributed-as-a-service-to-clients"
         }
       ]
     },
