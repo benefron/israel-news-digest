@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-19T21:12:47.897119+00:00",
+  "date": "2026-12-19",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "18ce1bacd5",
+        "title": "חשיפה: הסוד הנוצץ והחברה הקרובה של המשטר באיראן שעוזרים לו לשרוד",
+        "url": "https://www.themarker.com/wallstreet/2026-12-18/ty-article/.premium/000001a2-8826-d92c-a9e3-daa7dc850000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-18T10:45:48+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-882a-deb3-adbe-ccefbeba0001/f8/da/b69629eb482da5c9c3b0a6b65e9a/iran-gold-3.jpg?width=108&height=81"
+      },
+      {
+        "id": "dc766a82ff",
+        "title": "איזנקוט לראשי רשויות בעוטף: לא נקבל שום תוצאה למעט פירוק חמאס מנשקו, זה ייקח זמן",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-88f5-deb3-adbe-ccf505830000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-18T11:52:07+00:00",
+        "image_url": null
+      },
+      {
+        "id": "9d5e46c560",
+        "title": "בעקבות הרג חיילי האו\"ם בסוריה, הרמטכ\"ל הורה להימנע מירי ארטילרי שאינו נגד אויב",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-893f-d92c-a9e3-dbbf41e10000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-18T13:07:06+00:00",
+        "image_url": null
+      },
+      {
+        "id": "3d6597ab11",
+        "title": "לפחות 19 הרוגים במפולת בוץ קטלנית בהרי האנדים: \"משפחות נקברו תחת האדמה\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-0ff4f1b66c982a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-18T15:58:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/18/peru134567861_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "1e218ea5d5",
+        "title": "מועצת הביטחון של האו\"ם אישרה הארכת חלק מהסמכויות של יוניפי\"ל בלבנון",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-8a11-deb3-adbe-ced53b820000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-18T17:34:40+00:00",
+        "image_url": null
+      },
+      {
+        "id": "1ba85af4b3",
+        "title": "הלבנונים \"הגשימו חלום\": שתו בירה בת\"א עם הקצין הבכיר - והכעיסו את חיזבאללה | תיעוד",
+        "url": "https://www.ynet.co.il/news/article/h1ef0qzwql",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-18T17:35:25+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/HylQrRy7Z7e/HylQrRy7Z7e_1_298_720_406_0_medium.jpg"
+      },
+      {
+        "id": "87358c5202",
+        "title": "מועצת הביטחון אישרה את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
+        "url": "https://www.ynet.co.il/news/article/hksdblqzqg",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-18T18:01:51+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/02/ryfoLF74mfl/ryfoLF74mfl_0_0_3000_2000_0_medium.jpg"
+      },
+      {
+        "id": "de81fc938b",
+        "title": "מועצת הביטחון של האו\"ם אישרה את ההצעה לנסיגה הדרגתית של כוחות יוניפי\"ל מלבנון",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-7d80b5cf54a82a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-18T18:03:00+00:00",
+        "image_url": "https://img.mako.co.il/2024/10/15/UNIFIK_re_autoOrient_i.jpg"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "makor_rishon",
+    "i24"
+  ],
+  "sources_failed": [
+    "maariv",
+    "reshet13"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "6eb7d575ca",
+          "title": "Bpost Cyberbeveiligingsincident bij Bpost: verschillende webshops kunnen geen nieuwe verzendingen aanmaken 3 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "dc2108dd8b",
+          "title": "00:55 Binnenland Bpost-woordvoerder: \"Grootste prioriteit is kijken of er persoonsgegevens zijn ontvreemd\" 1 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/19/-grootste-prioriteit-is-of-er-persoonsgegevens-ontvreemd-zijn-/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "89421cf18d",
+          "title": "Verenigd Koninkrijk \"Wacht maar tot ik volwassen ben\": wat 2 Britse meisjes in 1971 dachten over vrouwenrechten, en wat er van hen geworden is 1 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/virale-video-britse-9-jarige-schoolmeisjes-over-vrouwenrechten-1/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "3ca78cea75",
+          "title": "Politiek LIVEBLOG \"Kans op een doorstart van regering wordt kleiner met de dag\", zegt kabinetschef van MR-voorzitter Bouchez Gepubliceerd: 2 uur geleden Unizo: \"Ondernemersvertrouwen kent zwaarste terugval sinds 2022\" Gepubliceerd: 4 uur geleden Vandenbroucke op voorpagina Le Soir: \"Het woord is aan de burgers, wij bereiden verkiezingen voor\" Gepubliceerd: 5 uur geleden Ook MR twijfelt aan doorstart",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/kans-op-een-doorstart-van-regering-wordt-kleiner-met-de-dag-z~1796023339820/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "006cbdfab3",
+          "title": "Oorlog Rusland-Oekraïne Oplopende frustratie over onderhoud Oekraïense F-16's: Denemarken schrijft brief aan De Wever 4 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/nederland-wil-achterstallig-onderhoud-f-16-s-overnemen-van-belgi/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "3b6e64be58",
+          "title": "Gezondheid Na topless feestje in Atomium, liet Hannelien haar borsten preventief verwijderen door kankerrisico: \"Blijf mijn lichaam dankbaar\" 8 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/droomfabriek-genetisch-verhoogde-kans-op-borstkanker/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
