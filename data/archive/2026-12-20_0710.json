@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-21T09:06:32.666908+00:00",
+  "date": "2026-12-20",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "703c589393",
+        "title": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-19T14:39:51+00:00",
+        "image_url": null
+      },
+      {
+        "id": "be768812f7",
+        "title": "דיווח: איראן מרחיבה את התקיפות מעבר למצר הורמוז ומאיימת על אספקת הנפט",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-1ea980e53ce82a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-19T15:20:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/10/05/HORMUZ_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "8cc66d0773",
+        "title": "המבחן הראשון של איילת שקד במשרד הביטחון: לסגור את הבור שהשאיר אמיר ברעם",
+        "url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-19T15:20:17+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-8dbd-dbce-a3e2-fffde3870000/d9/30/68d68e77450eaef895e468030bd9/418487.jpg?width=108&height=81"
+      },
+      {
+        "id": "2ed77d5596",
+        "title": "בצל מחלוקות על הנוסח, הממשלה אמורה להצביע היום על מתווה הפטור מגיוס",
+        "url": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article/.premium/000001a2-8f5e-d92c-a9e3-dfdfc35d0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-19T18:56:22+00:00",
+        "image_url": null
+      },
+      {
+        "id": "f37928c2ba",
+        "title": "אגף התקציבים יוצא נגד מתווה הפטור מגיוס: \"הפסד כפול\"",
+        "url": "https://www.themarker.com/news/macroeconomics/2026-12-19/ty-article/.premium/000001a2-8fa7-d329-a1a6-bfaf61960000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-19T19:03:02+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-8fa8-d92c-a9e3-dfab40240000/7d/4f/90df73ff43e3ab37591e4d1eba54/419093.jpg?width=108&height=81"
+      },
+      {
+        "id": "ec8cdefcf2",
+        "title": "המלחמה על סוכני הבינה המלאכותית",
+        "url": "https://www.ynet.co.il/news/theheadline/article/f8wo3h33j",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-20T03:00:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/B1bJYz11Zmg/B1bJYz11Zmg_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "id": "27f3437d1c",
+        "title": "אסמעיל הותקף בראשון לציון: \"ראיתי עוד ועוד ידיים משתתפות בתקיפה\"",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article-magazine/.premium/000001a2-8f75-d92c-a9e3-dff7ea6d0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-20T04:00:26+00:00",
+        "image_url": null
+      },
+      {
+        "id": "6f16f24fc6",
+        "title": "הגדלת תקציב הביטחון גרועה לכלכלה, ולא פחות מכך גם לצבא",
+        "url": "https://www.themarker.com/news/macroeconomics/2026-12-20/ty-article/.premium/000001a2-832f-df23-afba-dbffd6a40000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-20T04:26:44+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-843b-df23-afba-defff1960000/bc/13/44de26454784966e0deede642a86/879032.jpg?width=108&height=81"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "makor_rishon",
+    "reshet13"
+  ],
+  "sources_failed": [
+    "maariv",
+    "i24"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "e124a1df57",
+          "title": "Cyberaanvallen Ook cyberaanval bij Carrefour: mogelijk persoonsgegevens van klanten gestolen zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "f4532eb91c",
+          "title": "De Warmste Week Belle Perez staat jaar na overlijden echtgenoot opnieuw op podium: \"Besef meer dan ooit dat ik muziek nodig heb\" zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/belle-perez-na-moeilijk-jaar-kerst-zal-nooit-meer-hetzelfde-zi/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "fce32b6435",
+          "title": "Regio Antwerpen (Stad) Veel schade aan appartementsgebouw in Antwerpen na felle brand zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/brand-antwerpen-ommeganckstraat/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b805ffddd6",
+          "title": "01:32 Journaal Nieuwe serie 'Altijd welkom' met Pommelien Thijs wil de dood bespreekbaarder maken zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/20/video-altijd-welkom-vrt-max-pommelien-thijs-barbara-sarafian/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "081f9a2a37",
+          "title": "Mobiliteit Staking bij De Lijn: \"Controleer 's ochtends of je bus rijdt via app of website\" zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/staking-de-lijn-maandag/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "a9267fac26",
+          "title": "Politiek Prévot vraagt onderzoek naar filmpje van pro-Palestijnse activisten op Brusselse kerstmarkt zo 20 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/maxime-prevot-onderzoek-oproepen-intifada-brussel-kerstmarkt/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
