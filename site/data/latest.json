@@ -1,97 +1,288 @@
 {
-  "generated_at": "2026-12-21T09:06:32.666908+00:00",
-  "date": "2026-12-20",
-  "degraded": true,
+  "generated_at": "2026-12-22T07:57:30.055788+00:00",
+  "date": "2026-12-22",
+  "degraded": false,
   "top_general": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "summary_he": "השבוע התאפיין בסערה פוליטית חריפה סביב פעולה צבאית, בעקבות שינוי בהנהגה הצבאית. לעמדות הביטחוניות החדשות יש השלכות על המדיניות כלפי איראן ועזה, והן מעלות שאלות משמעותיות על קבלת ההחלטות בראשות הממשלה. בנוסף, התלקחויות פנים-ישראליות סביב ערכים חברתיים וממשליים הגבירו את המתיחות בציבור.",
     "headlines": [
       {
-        "id": "703c589393",
-        "title": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000",
+        "id": "43142300e8",
+        "title": "בניגוד לטענת נתניהו, איזנקוט אמר שלא עודכן על הוראתו להיערך לתקיפה באיראן",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-19T14:39:51+00:00",
+        "published_at": "2026-12-22T00:52:08+00:00",
         "image_url": null
       },
       {
-        "id": "be768812f7",
-        "title": "דיווח: איראן מרחיבה את התקיפות מעבר למצר הורמוז ומאיימת על אספקת הנפט",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-1ea980e53ce82a1033.htm",
+        "id": "784030bc27",
+        "title": "איזנקוט המריא לארה\"ב, והתייחס בקולו לסערת התקיפה באיראן שלא הייתה: \"איך יכול להיות שהאמריקנים לא ידעו?!\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-e7d3bb6a63c92a1034.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-19T15:20:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/10/05/HORMUZ_re_autoOrient_i.jpg"
+        "published_at": "2026-12-22T05:37:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/20/F261220YS30_autoOrient_i.jpg"
       },
       {
-        "id": "8cc66d0773",
-        "title": "המבחן הראשון של איילת שקד במשרד הביטחון: לסגור את הבור שהשאיר אמיר ברעם",
-        "url": "https://www.themarker.com/news/security/2026-12-19/ty-article/.premium/000001a2-8d99-dbce-a3e2-fffd16de0000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-19T15:20:17+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-8dbd-dbce-a3e2-fffde3870000/d9/30/68d68e77450eaef895e468030bd9/418487.jpg?width=108&height=81"
+        "id": "1439d52c52",
+        "title": "קרב הגרסאות על התקיפה באיראן והטענות הקשות",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001568438",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-22T07:05:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797758183/WhatsApp_Image_2026-12-20_at_09.58.01_ctkfdl.jpg"
       },
       {
-        "id": "2ed77d5596",
-        "title": "בצל מחלוקות על הנוסח, הממשלה אמורה להצביע היום על מתווה הפטור מגיוס",
-        "url": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article/.premium/000001a2-8f5e-d92c-a9e3-dfdfc35d0000",
+        "id": "7db99ad2e3",
+        "title": "הרשויות בעזה: שישה נהרגו בתקיפות צה\"ל ביממה האחרונה, בהם ילד",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-989b-d738-adb7-fefb602c0000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-19T18:56:22+00:00",
+        "published_at": "2026-12-21T14:08:20+00:00",
         "image_url": null
-      },
-      {
-        "id": "f37928c2ba",
-        "title": "אגף התקציבים יוצא נגד מתווה הפטור מגיוס: \"הפסד כפול\"",
-        "url": "https://www.themarker.com/news/macroeconomics/2026-12-19/ty-article/.premium/000001a2-8fa7-d329-a1a6-bfaf61960000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-19T19:03:02+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-8fa8-d92c-a9e3-dfab40240000/7d/4f/90df73ff43e3ab37591e4d1eba54/419093.jpg?width=108&height=81"
-      },
-      {
-        "id": "ec8cdefcf2",
-        "title": "המלחמה על סוכני הבינה המלאכותית",
-        "url": "https://www.ynet.co.il/news/theheadline/article/f8wo3h33j",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-20T03:00:00+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/B1bJYz11Zmg/B1bJYz11Zmg_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "id": "27f3437d1c",
-        "title": "אסמעיל הותקף בראשון לציון: \"ראיתי עוד ועוד ידיים משתתפות בתקיפה\"",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article-magazine/.premium/000001a2-8f75-d92c-a9e3-dff7ea6d0000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-20T04:00:26+00:00",
-        "image_url": null
-      },
-      {
-        "id": "6f16f24fc6",
-        "title": "הגדלת תקציב הביטחון גרועה לכלכלה, ולא פחות מכך גם לצבא",
-        "url": "https://www.themarker.com/news/macroeconomics/2026-12-20/ty-article/.premium/000001a2-832f-df23-afba-dbffd6a40000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2026-12-20T04:26:44+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-843b-df23-afba-defff1960000/bc/13/44de26454784966e0deede642a86/879032.jpg?width=108&height=81"
       }
     ]
   },
   "security_war": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
-    "headlines": []
+    "summary_he": "באיראן חוסל מהנדס בכיר בתוכנית הנשקים הכימיים שלה, במה שנראה כחלק מפעולה סמויה. טהראן הזהירה מפני תגובה קשה בעיראק, תוך שהיא מאיימת בירי טילים. בגבול, איראן שיגרה אש לעבר מערכת פטריוט אמריקנית בכווית. בעזה, מבצעי צה\"ל הותירו הרוגים. במקביל, גורמי ביטחון מזהירים מפני הסלמה מלאכותית עקב שיח תוקפני ברשתות.",
+    "headlines": [
+      {
+        "id": "73800c8257",
+        "title": "נטען שעסק בפיתוח הנשק הכימי של איראן: זה המהנדס שחוסל בפיצוץ הרכב בטהראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-f03d467daaa92a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-21T22:26:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/22/mehandes2_autoOrient_i.jpg"
+      },
+      {
+        "id": "712b48be0a",
+        "title": "באיראן מזהירים מחזרה למלחמת הצללים בעידן איזנקוט: \"התגובה לחיסול יכולה להיות ירי טילים\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-86742849cf892a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-21T14:31:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/20/irannnnn2012_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "54b52290d2",
+        "title": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase",
+        "url": "https://www.timesofisrael.com/irans-irgc-says-it-struck-us-patriot-missile-defense-system-at-kuwait-airbase/",
+        "source": "times_of_israel",
+        "source_label": "Times of Israel",
+        "source_label_he": "Times of Israel",
+        "published_at": "2026-12-22T03:18:05+00:00",
+        "image_url": "https://static-cdn.toi-media.com/www/uploads/2024/06/AP24163782412587-e1719577437700-1024x640.jpg"
+      },
+      {
+        "id": "7db99ad2e3",
+        "title": "הרשויות בעזה: שישה נהרגו בתקיפות צה\"ל ביממה האחרונה, בהם ילד",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-989b-d738-adb7-fefb602c0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-21T14:08:20+00:00",
+        "image_url": null
+      },
+      {
+        "id": "2b94931bde",
+        "title": "במערכת הביטחון מתריעים שהשיח על תקיפה עלול להוביל את איראן להסלמה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9a17-d8db-a7f3-9bf7063a0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-21T19:33:56+00:00",
+        "image_url": null
+      }
+    ]
   },
-  "subjects": [],
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "השלטון החדש עומד בפני אישור מיידי של תקציב שנתי, בתוך עימותי קואליציה. הממשלה מנסה לעמוד ביעדי הגירעון, אך ההסכמים הקואליציוניים מקשים עליה. בנוסף, מתווה הפטור מגיוס מתמודד עם אתגרים משפטיים כבדים.",
+      "headlines": [
+        {
+          "id": "770112a50d",
+          "title": "דיוני התקציב החלו: ההסכמים הקואליציוניים יקשו על עמידה בגירעון",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001568378",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-22T04:04:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1691936626/direct/shutterstock_2166940899_u5oid3.jpg"
+        },
+        {
+          "id": "0d9a2df93e",
+          "title": "מקורות בקואליציה: מתווה הפטור מגיוס לא יעבור בבג\"ץ, אישורו נועד להרוויח זמן",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-992d-d4c9-a3ef-9d3decb50000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-21T16:48:19+00:00",
+          "image_url": null
+        },
+        {
+          "id": "54c0656390",
+          "title": "טראמפ ומנהיגי האזור ינסו לברר אם איזנקוט מציע חלון הזדמנויות לשינוי",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-22T04:00:51+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "מחירי החניה והתחבורה הקפיצו את העלויות לצרכנים. בורסת תל אביב מנהלת שנה סוערת עם תנודות חדות במחירי המניות. חברות הטכנולוגיה וענף הבנייה חווים משברים כלכליים משמעותיים.",
+      "headlines": [
+        {
+          "id": "c5c1592ab1",
+          "title": "אחרי העלייה במחירי החניה, הוגש תזכיר חוק לביטול החיוב לפי דקות בחניונים",
+          "url": "https://www.themarker.com/news/transport/2026-12-21/ty-article/.premium/000001a2-99b9-d4c9-a3ef-9db9e49d0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-21T18:25:18+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-99c3-d738-adb7-ffebd1500000/67/3b/995f7c8d4ea18e9cb659f5d9e907/293026-2.jpg?width=108&height=81"
+        },
+        {
+          "id": "d6fd86d37d",
+          "title": "עם תשואה של 260%: המניה ששינתה את פני השוק",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001568394",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-22T04:08:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1770816994/COT_Pic/800_ypdpz4.jpg"
+        },
+        {
+          "id": "1869ea96a2",
+          "title": "נשיא נמל חיפה עוזב אחרי שנתיים — ומה נשאר מהתוכניות של אדאני?",
+          "url": "https://www.themarker.com/news/energy/2026-12-22/ty-article/.premium/000001a2-92f6-d92c-a9e3-daf7e8f20000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-22T04:00:51+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-93da-d92c-a9e3-dbdbc0f70000/78/a6/a6b4fab0474e9904c2616c169720/932913.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "label_he": "בריאות ורפואה",
+      "summary_he": "סין דיווחה על שלושה מקרי הדבקה בנגיף MERS, כשאחד המטופלים הלך לעולמו.",
+      "headlines": [
+        {
+          "id": "70cf330f62",
+          "title": "סין אישרה שלושה מקרי הידבקות בנגיף ה־‏MERS; חולה אחת מתה",
+          "url": "https://www.haaretz.co.il/news/world/asia/2026-12-21/ty-article/.premium/000001a2-99d1-d970-a5ae-fdffbc440000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-21T18:44:36+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "דמויות בכירות בתעשיית הטכנולוגיה מתכננות ביקורים בישראל לשם משא ומתן על שיתופי פעולה.",
+      "headlines": [
+        {
+          "id": "7755b77ab5",
+          "title": "פגישות עם מנכ\"לים בכירים במשק: סם אלטמן בוחן ביקור בישראל",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001568440",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-22T05:49:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1734594538/one%20time%20use%20only/56789_uf25nz.jpg"
+        }
+      ]
+    },
+    {
+      "key": "culture_entertainment",
+      "label_he": "תרבות ובידור",
+      "summary_he": "הקהילה התרבותית מקיימת שיח על זהות עברית ועל התהליכים העוברים על החברה. יצירות אמנותיות ישראליות זוכות להכרה בינלאומית.",
+      "headlines": [
+        {
+          "id": "efb9fc5604",
+          "title": "Still Life in Israel: Oscar-shortlisted filmmaker Hilla Medalia tells Israel’s toughest stories",
+          "url": "https://www.timesofisrael.com/still-life-in-israel-oscar-shortlisted-filmmaker-hilla-medalia-tells-israels-toughest-stories/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-21T20:43:40+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/Thumbnails-still-life-in-israel-1-e1797773347654-1024x640.jpg"
+        },
+        {
+          "id": "4779e903bc",
+          "title": "עלה בידי, שינוי או אולי אחדות - מי מהן תהיה המילה העברית של השנה? הצביעו",
+          "url": "https://www.ynet.co.il/news/article/yokra14997707",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-21T22:00:00+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/12/14/SymTeYI5t/SymTeYI5t_0_0_767_432_0_medium.jpg"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "בולטות מתיחויות חברתיות סביב פגיעה בחירויות הפרט בישראל ודבקות בערכים אידאולוגיים, על רקע המהומות.",
+      "headlines": [
+        {
+          "id": "271b31ab0e",
+          "title": "המשטרה עצרה שישה מפגינים נגד הממשלה בירושלים ובראש העין",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-99e2-d738-adb7-ffeafcf40000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-21T18:43:27+00:00",
+          "image_url": null
+        },
+        {
+          "id": "2020b5b3c7",
+          "title": "4 arrested for throwing Molotov cocktail, rocks at police in riot blocking Jerusalem entrance",
+          "url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance/",
+          "source": "times_of_israel",
+          "source_label": "Times of Israel",
+          "source_label_he": "Times of Israel",
+          "published_at": "2026-12-21T23:14:58+00:00",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261221CG202-1024x640.jpg"
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "תכנון העיר תל אביב משתנה בעקבות דיונים על הנדל\"ן, תוך שהוא מתמודד עם שאלות של בטיחות בנייה.",
+      "headlines": [
+        {
+          "id": "24ddadf95e",
+          "title": "עיריית ת\"א נסוגה מהריסת הבניין באיכילוב — אך הוא נותר מסוכן",
+          "url": "https://www.themarker.com/realestate/2026-12-22/ty-article/.highlight/000001a2-9998-d9ee-afe3-99dd0a000000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-22T04:04:32+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-99a3-d3ee-a9eb-bba7441c0000/13/f5/e3cc854d4bab807994a63420a5fa/426837.jpg?width=108&height=81"
+        }
+      ]
+    }
+  ],
   "sources_fetched": [
     "haaretz",
     "ynet",
@@ -103,70 +294,125 @@
     "themarker",
     "times_of_israel",
     "makor_rishon",
-    "reshet13"
+    "reshet13",
+    "i24"
   ],
   "sources_failed": [
-    "maariv",
-    "i24"
+    "maariv"
   ],
   "world": {
     "israel_jewish": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "summary_en": "Israeli political tensions intensify over military strategy decisions, with Netanyahu accusing officials of blocking an Iran strike. Recent Israeli military operations in Gaza resulted in seven deaths according to health officials, while French Foreign Minister Jean-Noël Barrot made a historic visit to Gaza, the first by a foreign minister since October 2023. In related developments, US authorities convicted a Buffalo gunman of antisemitic hate crimes and barred far-left activists who had infiltrated an Israeli defense firm, while the Senate failed to advance a defense bill containing provisions supporting Israel.",
       "headlines": [
         {
-          "id": "e124a1df57",
-          "title": "Cyberaanvallen Ook cyberaanval bij Carrefour: mogelijk persoonsgegevens van klanten gestolen zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
+          "id": "be39e83278",
+          "title": "Netanyahu accuses Eisenkot and Liberman of nixing Iran strike",
+          "url": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-21T23:21:33+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/12.21-Netanyahu-scaled.jpg"
+        },
+        {
+          "id": "c824708fed",
+          "title": "US bars entry to 'far-left terrorists' who broke into Israeli defense firm",
+          "url": "https://www.jta.org/2026/12/21/united-states/us-bars-entry-to-far-left-terrorists-who-broke-into-israeli-defense-firm",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-21T23:19:12+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Palestine-Action.jpeg"
+        },
+        {
+          "id": "0d4fa5c221",
+          "title": "Buffalo gunman who spread antisemitic conspiracy theory convicted of hate crime charges",
+          "url": "https://www.jta.org/2026/12/21/united-states/buffalo-gunman-who-spread-antisemitic-conspiracy-theory-convicted-of-hate-crime-charges",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-21T22:46:48+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Buffalo-261221.jpeg"
+        },
+        {
+          "id": "7f0886fbf0",
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-21T22:44:35+00:00",
           "image_url": null
         },
         {
-          "id": "f4532eb91c",
-          "title": "De Warmste Week Belle Perez staat jaar na overlijden echtgenoot opnieuw op podium: \"Besef meer dan ooit dat ik muziek nodig heb\" zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/belle-perez-na-moeilijk-jaar-kerst-zal-nooit-meer-hetzelfde-zi/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
+          "id": "a08ccc02e5",
+          "title": "Senate fails to advance defense bill, leaving Israeli provisions to next Congress",
+          "url": "https://www.jta.org/2026/12/21/politics/senate-fails-to-advance-defense-bill-leaving-israeli-provisions-to-next-congress",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-21T19:19:40+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/12-21-2026-Iron-Dome-scaled.jpg"
+        },
+        {
+          "id": "ed0bc1226f",
+          "title": "French minister Jean-Noël Barrot makes 'symbolic' visit to Gaza, first foreign minister since October 2023",
+          "url": "https://www.demorgen.be/nieuws/fransman-jean-noel-barrot-brengt-symbolisch-bezoek-aan-gaza-als-eerste-buitenlandse-minister-sinds-oktober-2023~b8b7f7c1/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-21T18:19:00+00:00",
+          "image_url": "https://image.demorgen.be/281541053/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium faces political and economic turmoil following its government's collapse. The country has postponed its purchase of US fighter jets amid the political instability, while the central bank governor warns that Belgium has limited time to stabilize its finances and suggests citizens stock up on cash. The major political parties N-VA and MR are locked in negotiations over the timing of early elections and constitutional reform. Additional military personnel have been deployed to Brussels for New Year's Eve security.",
+      "headlines": [
+        {
+          "id": "b904adf2ba",
+          "title": "Belgium puts US fighter jet purchase on ice after government collapse",
+          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-21T16:46:36+00:00",
           "image_url": null
         },
         {
-          "id": "fce32b6435",
-          "title": "Regio Antwerpen (Stad) Veel schade aan appartementsgebouw in Antwerpen na felle brand zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/brand-antwerpen-ommeganckstraat/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "6726669fa7",
+          "title": "Belgium has little time to get its affairs in order, says governor Pierre Wunsch: 'It's not a bad idea to stock up on cash at home'",
+          "url": "https://www.demorgen.be/nieuws/belgie-heeft-weinig-tijd-om-orde-op-zaken-te-stellen-zegt-gouverneur-pierre-wunsch-het-is-geen-gek-idee-een-voorraad-cash-in-huis-te-halen~b9abe587/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-22T05:00:00+00:00",
+          "image_url": "https://image.demorgen.be/281469656/roi/320/320/1516/620/afbeelding"
         },
         {
-          "id": "b805ffddd6",
-          "title": "01:32 Journaal Nieuwe serie 'Altijd welkom' met Pommelien Thijs wil de dood bespreekbaarder maken zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/20/video-altijd-welkom-vrt-max-pommelien-thijs-barbara-sarafian/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "235e91c86e",
+          "title": "'MR blocks everything': after government collapse, fight over state reform",
+          "url": "https://www.demorgen.be/politiek/mr-blokkeert-alles-na-de-regeringsval-begint-strijd-om-een-staatshervorming~b7f2821b/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-21T17:45:00+00:00",
+          "image_url": "https://image.demorgen.be/281444054/feature-crop/320/320/afbeelding"
         },
         {
-          "id": "081f9a2a37",
-          "title": "Mobiliteit Staking bij De Lijn: \"Controleer 's ochtends of je bus rijdt via app of website\" zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/staking-de-lijn-maandag/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "a11866133b",
+          "title": "Gambling with the constitution: how the N-VA and MR duel will determine the date of early elections",
+          "url": "https://www.hln.be/binnenland/pokeren-met-de-grondwet-hoe-het-duel-tussen-n-va-en-mr-de-datum-van-vervroegde-verkiezingen-zal-bepalen~aa949755/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-22T06:00:00+00:00",
+          "image_url": "https://images.hln.be/MmVhNDQ2MGExMGMyNzNjZjg5ZDkvZGlvLzI4MTU0ODAxNC9maXQtd2lkdGgvNDAw/prime-minister-bart-de-wever-and-mr-s-georges-louis-bouchez-pictured-during-a-plenary-session-of-the-chamber-at-the-federal-parliament-in-brussels-thursday-1-october-2026-this-is-the-rentree-session-after-the-summer-break-belga-photo-eric-lalmand"
         },
         {
-          "id": "a9267fac26",
-          "title": "Politiek Prévot vraagt onderzoek naar filmpje van pro-Palestijnse activisten op Brusselse kerstmarkt zo 20 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/20/maxime-prevot-onderzoek-oproepen-intifada-brussel-kerstmarkt/",
+          "id": "2b5389bbb9",
+          "title": "Justice: Extra military personnel on streets during New Year's night in Brussels",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/extra-militairen-op-straat-tijdens-oudejaarsnacht-in-brussel/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -175,18 +421,86 @@
         }
       ]
     },
-    "belgium": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
-    },
     "europe": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
+      "summary_en": "European geopolitical tensions are rising as the United States pressures Europe to negotiate directly with Russia on security or risk losing American defense commitments to Ukraine. Europe is also addressing immediate security concerns following a deadly explosion in Serbia, with Poland strengthening security around Europe's last remaining TNT factory and investigators from multiple countries helping establish the cause. On economic matters, the EU and UK have agreed to suspend tariffs on each other's electric vehicle exports, potentially easing trade tensions between the two blocs.",
+      "headlines": [
+        {
+          "id": "9892aa1fa5",
+          "title": "US tells Europe: Make a security deal with Putin or we won't protect Ukraine",
+          "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": "2026-12-21T21:00:37+00:00",
+          "image_url": null
+        },
+        {
+          "id": "06bfe3792b",
+          "title": "EU and UK agree to suspend tariffs on each other's EV exports",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-21T15:07:24+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&quality=85&auto=format&fit=max&s=c99ac823e3282d409734f62a27062c4d"
+        },
+        {
+          "id": "143a2ec0a7",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-21T13:08:30+00:00",
+          "image_url": null
+        },
+        {
+          "id": "aa92e47d22",
+          "title": "Poland strengthens security around last TNT factory in Europe after heavy explosion in Serbia: 'Capacity is collapsing'",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/polen-versterking-tnt-fabriek-na-explosie-servie-rusland-oorlog/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
     },
     "world_top": {
-      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
-      "headlines": []
+      "summary_en": "The United Nations faces institutional turmoil as a disagreement between the UK and UAE forced the appointment of a caretaker secretary-general. Australia's political landscape shows activity ahead of federal elections, with the One Nation party announcing a $16 million war chest for campaign spending. In US politics, Lauren Boebert, a prominent MAGA supporter and former Trump ally, resigned early from her congressional seat.",
+      "headlines": [
+        {
+          "id": "3ba53455b5",
+          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-21T21:56:46+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/a8d3f90da11894cc7a12526faddf35384ef3c399/712_431_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=55ff0ba4d02bdaa2a6d0b9dd7ef220e7"
+        },
+        {
+          "id": "563f3e630a",
+          "title": "One Nation tells members of $16m war chest ahead of next federal election",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-22T04:54:35+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/f6c2261906bf6b481b4070551f8ba9148e481d2b/1293_154_6023_4818/master/6023.jpg?width=700&quality=85&auto=format&fit=max&s=8f76170897b861023767b347a8f41046"
+        },
+        {
+          "id": "c197fa842a",
+          "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-21T23:33:40+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=700&quality=85&auto=format&fit=max&s=4e85668bc2b3ee9af83511567d8455ea"
+        }
+      ]
     },
-    "degraded": true
+    "degraded": false
   }
 }
