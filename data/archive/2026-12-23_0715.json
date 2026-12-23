@@ -1,0 +1,346 @@
+{
+  "generated_at": "2026-12-23T10:53:23.853029+00:00",
+  "date": "2026-12-23",
+  "degraded": false,
+  "top_general": {
+    "summary_he": "טראמפ הציג לאמריקנים את ראש הממשלה החדש של ישראל בעקבות פגישה משמעותית. בנוסף, האיחוד האירופי הודיע על סדרת מחוות חיוביות לישראל כחלק מתהליך יצירת דף חדש בקשרים. במישור הביטחון, חוקרים דיווחו על הוצאת דין נגד מדען איראני שעמד בראש פרויקט נשק כימי, וכן עלתה החשיפה של עלויות ביטחון שחרגו משנה שעברה.",
+    "headlines": [
+      {
+        "id": "6fd2d8953c",
+        "title": "טראמפ הציג לאמריקנים את רה\"מ החדש מישראל",
+        "url": "https://www.walla.co.il/news/opinions/383967345",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-23T07:45:53+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/4/1/2/8/4128505-46.jpg"
+      },
+      {
+        "id": "eea64b666e",
+        "title": "האיחוד האירופי הודיע רשמית על שורה של מחוות חיוביות לישראל - וגם על התמורה שירושלים תספק",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-29ff9e9b7b1a2a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-23T07:17:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/15/F261215YS02_autoOrient_i.jpg"
+      },
+      {
+        "id": "bf20372df6",
+        "title": "דיווח: המדען שחוסל בטהראן עמד בראש פרויקט הנשק הכימי של איראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-1da707876eb92a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-22T07:14:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/22/mehandes2_autoOrient_i.jpg"
+      },
+      {
+        "id": "2794e4bd1c",
+        "title": "הגולם קם על יוצרו: תקציב הביטחון חרג ב–20 מיליארד שקל, ואף אחד לא בטוח מדוע",
+        "url": "https://www.themarker.com/news/macroeconomics/2026-12-22/ty-article/.premium/000001a2-9d58-d9ee-afe3-9d5d59e60000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2026-12-22T18:59:18+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-9da2-da8c-a9e3-dffe55600000/d2/68/115e1f6e4ad89ed313bc591df991/356979.jpg?width=108&height=81"
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "בחזיתות אזורמו, ישראל מתמודדת עם איומים מרובים. בעזה, צוותי הצלה דיווחו על הרוגים בתקיפה של צה\"ל, בעוד שבלבנון חוקרים עדויות על התארגנות של תומכי חיזבאללה. בעקבות הפגישה עם טראמפ, ראש הממשלה הישראלי הודיע כי נשק כימי בעזת אירן סרק בתקיפה, וגם שלח אזהרה מפורשת לחמאס בנושא הטקטיקות הצבאיות.",
+    "headlines": [
+      {
+        "id": "fc73d37809",
+        "title": "צוותי הצלה ברצועה: לפחות שלושה נהרגו בתקיפה של צה\"ל על מכונית בעיר עזה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9de2-d1d0-a7b7-ddfa764b0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-22T13:35:10+00:00",
+        "image_url": null
+      },
+      {
+        "id": "09f8248e95",
+        "title": "לבנון: תומכי חיזבאללה הבעירו צמיגים וחסמו הבוקר כבישים בביירות",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001568643",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2026-12-23T06:16:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796481194/AP26338544317957_pao19k.jpg"
+      },
+      {
+        "id": "8be55687ae",
+        "title": "איזנקוט אחרי הפגישה עם טראמפ: נסכל נשק כימי באיראן",
+        "url": "https://www.kan.org.il/content/kan-news/defense/1133039/",
+        "source": "kan",
+        "source_label": "כאן 11",
+        "source_label_he": "כאן 11",
+        "published_at": null,
+        "image_url": "https://www.kan.org.il/media/1j1bfgh1/2026-12-23t003326z_989711193_hp1emcm1qtp0g_rtrmadp_3_usa-trump.jpg?rxy=0.5020048869118476,0.35990555913286115&width=490&height=272&v=1dd92a0e0b71360"
+      },
+      {
+        "id": "1eb51f26e0",
+        "title": "איזנקוט התייחס ל\"פקודת התקיפה\" של נתניהו - ושלח אזהרה לחמאס",
+        "url": "https://www.israelhayom.co.il/news/geopolitics/article/22122318",
+        "source": "israel_hayom",
+        "source_label": "ישראל היום",
+        "source_label_he": "ישראל היום",
+        "published_at": null,
+        "image_url": null
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "בחברה הפוליטית בישראל, הודעות מהדמוקרטים האמריקנים הגיעו לראש הממשלה במקביל לתגובות בינלאומיות לפגישה עם טראמפ. בהיבט הפנימי, השר העלה שאלות בנוגע ליציאת גורמים מהממשלה, תוך שהדגיש היציבות של הנהגה.",
+      "headlines": [
+        {
+          "id": "695ff27669",
+          "title": "\"צומת דרכים\" | לא רק טראמפ מחכה לאיזנקוט: המסר של הדמוקרטים לראש הממשלה",
+          "url": "https://www.mako.co.il/news-world/2026_q4/Article-a89159e014e92a1034.htm",
+          "source": "mako",
+          "source_label": "N12",
+          "source_label_he": "N12",
+          "published_at": "2026-12-22T15:09:00+00:00",
+          "image_url": "https://img.mako.co.il/2026/12/22/CJ_re_autoOrient_i.jpg"
+        },
+        {
+          "id": "8fc4acf86f",
+          "title": "בין האיום האיראני למאבק הפוליטי בישראל: בעולם מגיבים לפגישת טראמפ ואיזנקוט",
+          "url": "https://www.mako.co.il/news-world/2026_q4/Article-ea1c6681b60a2a1034.htm",
+          "source": "mako",
+          "source_label": "N12",
+          "source_label_he": "N12",
+          "published_at": "2026-12-23T04:49:00+00:00",
+          "image_url": "https://img.mako.co.il/2026/12/23/2026-12-22T222912Z_1935301894_HP1EMCM1QGM0A_RTRMADP_3_USA-TRUMP_autoOrient_i.jpg"
+        },
+        {
+          "id": "4a20a6d763",
+          "title": "איזנקוט: \"דריכת המערכת? סיפורי עלי באבא. דוד זיני? לא אמרתי שהוא יעזוב\"",
+          "url": "https://www.ynet.co.il/news/article/hyinmtuwxg",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-23T04:59:36+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/B1f3ct00ZXe/B1f3ct00ZXe_0_12_3000_1689_0_medium.jpg"
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "בשוק המקומי, שרטטו חברות ביטחוניות וטכנולוגיות מחדש את השקעותיהן: מניה היסטורית איבדה עמדה, וחברה אחת סבלה מכשל בקרן השקעות, בעוד שתנועות בעמק הסיליקון חושפות רכישות גדולות של חברות אמריקאיות בישראל.",
+      "headlines": [
+        {
+          "id": "4017f6cd7d",
+          "title": "טבע כבר לא \"המניה של העם\", ומי אשם בפיאסקו של סלייס? שתי הערות על השוק המקומי",
+          "url": "https://www.themarker.com/markets/2026-12-23/ty-article/.premium/000001a2-a165-dcd0-adbf-bd75cdf20000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-23T06:47:14+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-a183-df37-aff6-bbb326290000/77/78/ad09e1d54cc49434469ac54b4fdd/362226.jpg?width=108&height=81"
+        },
+        {
+          "id": "46f3a51138",
+          "title": "רצף השקות בעמק הסיליקון חושף מה עמד מאחורי רכישת הענק של אפל בישראל",
+          "url": "https://www.themarker.com/technation/2026-12-23/ty-article/.highlight/000001a2-9d49-d738-adb7-ff6bc7720000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-23T04:48:22+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-9d9f-da91-afeb-fd9f33390000/df/3f/9714b0a0459bbf792aa2ac172655/898599-2.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "בעולם ההייטק, שרשרת השקות בעמק הסיליקון מגלה אסטרטגיות רכישה של חברות גדולות כמו אפל בישראל, המעידה על המשך עדיפות לשוק הישראלי.",
+      "headlines": [
+        {
+          "id": "46f3a51138",
+          "title": "רצף השקות בעמק הסיליקון חושף מה עמד מאחורי רכישת הענק של אפל בישראל",
+          "url": "https://www.themarker.com/technation/2026-12-23/ty-article/.highlight/000001a2-9d49-d738-adb7-ff6bc7720000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-23T04:48:22+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-9d9f-da91-afeb-fd9f33390000/df/3f/9714b0a0459bbf792aa2ac172655/898599-2.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "culture_entertainment",
+      "label_he": "תרבות ובידור",
+      "summary_he": "בעולם הבידור, כוכבת הסדרה הפופולרית שיתפה כתבות אישיות על מחווה בעולם השיתוף והבריאות, וכמו כן פרסום על טריקים נוחים לנוסעי טיסות.",
+      "headlines": [
+        {
+          "id": "237db95025",
+          "title": "כוכבת \"חתונמי\" חושפת: \"יש פרק שלא סיפרתי\"",
+          "url": "https://www.israelhayom.co.il/forreal/localy/article/22122001",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "ce470a2e28",
+          "title": "כוכבת \"חתונמי\": \"ניסיתי להיכנס להריון השנה וזה לא צלח\"",
+          "url": "https://www.israelhayom.co.il/forreal/localy/article/22122756",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b0e36731b3",
+          "title": "גאוני: הטריק עם השמיכה שהופך את הטיסה לנוחה יותר",
+          "url": "https://www.walla.co.il/travel/news-travel/383967350",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-23T07:38:00+00:00",
+          "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1798011297911_walla-media-picture_938x1056.webp?width=500"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "לאחר עשרות שנים של המתנה, עיריית תל אביב אישרה הסדרה משפטית להסדרת בית העלמין המוסלמי בעיר ישנה של יפו, צעד המהווה מרחק משמעותי בנושא הרגולציה וההכרה.",
+      "headlines": [
+        {
+          "id": "e00995a159",
+          "title": "לאחר עשרות שנים, עיריית תל אביב אישרה להסדיר את בית העלמין המוסלמי ביפו",
+          "url": "https://www.haaretz.co.il/news/local/2026-12-22/ty-article/000001a2-9e49-d1d0-a7b7-df59f69b0000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-22T17:19:32+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "label_he": "סביבה ואקלים",
+      "summary_he": "בנושא התשתיות ושיפור הכבישים, חברות ממחזרות רצף של אספלט ישן במטרה להפחית עלויות ואף להשיג חיסכון בתקצוב הציבורי.",
+      "headlines": [
+        {
+          "id": "580565f991",
+          "title": "נלבישך שלמת מחזור וזפת: למה מגרדים את הכבישים",
+          "url": "https://www.themarker.com/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-2647-d62c-adb7-2e4fcdd10000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-23T04:24:48+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-2647-d62c-adb7-2e4fbc630000/16/ed/eee8db54453b832e7c6c2c99c895/67024453.JPG?width=108&height=81"
+        }
+      ]
+    }
+  ],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "maariv"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "68d82269ae",
+          "title": "Israel’s new government promised a fresh start. Protests complicate the picture for U.S. Jews.",
+          "url": "https://www.jta.org/2026/12/22/united-states/israels-new-government-promised-a-fresh-start-protests-complicate-the-picture-for-u-s-jews",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-22T22:43:34+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/הפגנה_19.12.26_תמונה_כללית-scaled.jpg"
+        },
+        {
+          "id": "93da72c0d8",
+          "title": "Mobiliteit Tweedehandskeuring niet meer verplicht: wat moet je doen als je een auto koopt of verkoopt? 3 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/tweedehandskeuring-niet-langer-verplicht-dit-moet-je-doen-als-p/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "3e70a3f81d",
+          "title": "Mobiliteit Topvrouw Ann Schoubs van De Lijn vecht haar ontslag juridisch aan 57 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/topvrouw-ann-schoubs-van-de-lijn-vecht-haar-ontslag-juridisch-aa/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b21fd551ae",
+          "title": "Gezondheid Vlaanderen wil dementie sneller opsporen en meer inzetten op preventie: \"Mensen kunnen zelf hun hersenen trainen\" 4 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/dementieplan-gennez-mantelzorgers-ondersteuning/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "fe33ee177a",
+          "title": "Politiek Ministerraad keurt 5 extra dagen geboorteverlof goed, op te nemen vanaf april 2027 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/23/ministerraad-keurt-5-extra-dagen-geboorteverlof-goed-op-te-neme/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "e0b8c10576",
+          "title": "01:51 Films & Series 5 iconische filmrollen van Clint Eastwood 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/23/video-clint-eastwood-iconische-rollen/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
