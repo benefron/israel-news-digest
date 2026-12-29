@@ -1,74 +1,94 @@
 {
-  "generated_at": "2026-12-28T14:43:14.624155+00:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T08:18:56.080247+00:00",
+  "date": "2026-12-29",
   "degraded": false,
   "top_general": {
-    "summary_he": "בעקבות התפטרות מנהל בנק ישראל חלה ירידה משמעותית בבורסה ובמדד הביטוח. הערכות כלכליות מדווחות על פוטנציאל לפיטורים של עד 15 אלף עובדים בתעשיות הבנקאות והביטוח. בנוסף, שר הכספים לשעבר משה כחלון שבר את שתיקתו והעיר לממשלה על \"טעויות גדולות\".",
+    "summary_he": "דיווחים בישראל מצביעים על תוכניות צבאיות להגברת הלחץ על איראן, בעוד באירופה אוקראינה רשמה הצלחה היסטורית בשימוש במערך טילים מתוצרת עצמית בתקיפת רוסיה. בעזה הודיע משרד הבריאות כי מאז אוקטובר נהרגו 75 אלף בני אדם. סיאול הובילה את שווקי אסיה בעלייה משמעותית.",
     "headlines": [
       {
-        "id": "4fae5e81f9",
-        "title": "אחרי התפטרות הנגיד: ירידות במסחר, מדד הביטוח מאבד 2%; הדולר מתחזק",
-        "url": "https://www.themarker.com/markets/2026-12-28/ty-article-live/000001a2-bb07-da91-afeb-fb9fb17e0000",
+        "id": "111068e600",
+        "title": "מלחמת הכוכבים: ההפתעה שצה\"ל מתכנן לאיראן",
+        "url": "https://www.walla.co.il/news/military/383968140",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-29T04:07:35+00:00",
+        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1798455450897_walla-media-picture_1671x941.webp?width=500"
+      },
+      {
+        "id": "7890fdf084",
+        "title": "אוקראינה רושמת הישג היסטורי: תקפה ברוסיה באמצעות מערך טילים מתוצרת עצמית",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-78dcb60800cb2a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-28T09:37:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/07/18/russia18071_autoOrient_i.jpg"
+      },
+      {
+        "id": "740ec0ae68",
+        "title": "משרד הבריאות בעזה הודיע כי מאז 7 באוקטובר נהרגו 75 אלף בני אדם",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bc0e-dc6a-adf7-fe0e6b0f0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-28T16:01:24+00:00",
+        "image_url": null
+      },
+      {
+        "id": "1660be1cd9",
+        "title": "עליות באסיה בהובלת סיאול שמוסיפה 1.4%; מחירי הנפט עולים ביותר מ-1%",
+        "url": "https://www.themarker.com/wallstreet/2026-12-29/ty-article-live/000001a2-bb0b-dcd0-adbf-bf1f3ad90000",
         "source": "themarker",
         "source_label": "TheMarker",
         "source_label_he": "TheMarker",
-        "published_at": "2026-12-28T05:38:53+00:00",
-        "image_url": "https://img.haarets.co.il/bs/00000181-c81d-d7aa-adf5-ec5f5f190000/79/82/95a6135f4af9a91f4ba49478968e/573752.jpg?width=108&height=81"
-      },
-      {
-        "id": "4c99dc62c5",
-        "title": "תחזית אימים: עד 15 אלף עובדי בנקים וביטוח יאבדו את עבודתם בקרוב",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569121",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-28T09:20:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798379256/P-8_d0f5pr.png"
-      },
-      {
-        "id": "aae46168d5",
-        "title": "משה כחלון שובר שתיקה ומזהיר את הממשלה מפני \"טעות גדולה\"",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569212",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2026-12-28T09:16:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798449759/WhatsApp_Image_2026-12-28_at_11.21.58_lnwwj8.jpg"
+        "published_at": "2026-12-29T05:30:00+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-c048-df37-aff6-dbfa513b0000/85/5d/aa271bfb4ccb8054c3c8be3cb531/607714.jpg?width=108&height=81"
       }
     ]
   },
   "security_war": {
-    "summary_he": "בתחום הביטחון, מונה אלוף חדש לפיקוד המרכז. במודיעין עילית, התפרעויות הובילו לפגיעות בשוטרים ובחיילים, עם מעצרים. כמו כן, רופאים פועלים להצלת ילד בן 9 שנפגע מתקרית ירי.",
+    "summary_he": "סודאן ואתיופיה עומדות על סף קונפליקט חדש בזירה הגיאופוליטית. הערכות ביטחוניות מצביעות על כך שהנזק לחיזבאללה עדיין לא מגיע לרמת היעדים הביטחוניים. צה״ל משלים סבב מינויים בהנהגתו הצבאית, וההתקיפה האמריקנית בקובה משקפת הסלמה גיאופוליטית.",
     "headlines": [
       {
-        "id": "5611e92e3c",
-        "title": "אין שינוי בתוכנית: זה אלוף פיקוד המרכז הבא, שיחליף את הקצין שכ\"ץ הדיח בשידור חי",
-        "url": "https://www.ynet.co.il/news/article/bk8nfiyfxe",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-28T09:28:37+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/24/ByznPbkXJme/ByznPbkXJme_0_60_2560_1442_0_medium.jpg"
+        "id": "e78a842bac",
+        "title": "חשש ממלחמה חדשה באפריקה: סודאן מאשימה את אתיופיה במתקפה בשטחה",
+        "url": "https://www.mako.co.il/news-world/2027_q1/Article-baed39ef16bb2a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-28T06:43:00+00:00",
+        "image_url": "https://img.mako.co.il/2025/10/29/PORT_autoOrient_i.jpg"
       },
       {
-        "id": "7a2ca46eeb",
-        "title": "התפרעויות במודיעין עילית ויידוי אבנים לעבר הכוחות: שוטר וחייל נפצעו, 7 נעצרו",
-        "url": "https://www.ynet.co.il/news/article/byv8ze1z7g",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-28T01:25:10+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/SJpbWNyMQg/SJpbWNyMQg_0_314_768_433_0_medium.jpg"
+        "id": "4cdfa7677d",
+        "title": "\"שיטת הציד\" החדשה וההערכה: חיזבאללה נפגע, אך זה לא מספיק",
+        "url": "https://13tv.co.il/item/news/politics/security/pg7bu-905547078/",
+        "source": "reshet13",
+        "source_label": "חדשות 13",
+        "source_label_he": "חדשות 13",
+        "published_at": null,
+        "image_url": null
       },
       {
-        "id": "6bc146fc12",
-        "title": "הרופאים נלחמים על חייו של בן 9: תיעוד הירי - וה\"הודנה\" לשבוע",
-        "url": "https://www.ynet.co.il/news/article/sj4xed1gxe",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-28T05:54:42+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/HklteudJzQe/HklteudJzQe_0_0_850_479_0_medium.jpg"
+        "id": "9e9a151e2a",
+        "title": "סבב מינויים בצה\"ל: רונן עזורי ימונה למזכיר הצבאי של ליברמן, אליעד מואטי למפקד אוגדת איו\"ש",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bcbe-da8c-a9e3-fefee9870000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-28T13:02:37+00:00",
+        "image_url": null
+      },
+      {
+        "id": "bc2f6c552a",
+        "title": "התקיפה האמריקנית בקובה עלולה להעניק למשטר חבל הצלה",
+        "url": "https://www.kan.org.il/content/kan-news/opinions/1134820/",
+        "source": "kan",
+        "source_label": "כאן 11",
+        "source_label_he": "כאן 11",
+        "published_at": null,
+        "image_url": "https://www.kan.org.il/media/xbhp3dhu/ap26362644004379.jpg?rxy=0.494,0.539039039039039&width=490&height=272&v=1dd96f6b2e6bc10"
       }
     ]
   },
@@ -76,22 +96,59 @@
     {
       "key": "politics",
       "label_he": "פוליטיקה וממשל",
-      "summary_he": "שר החוץ לפיד הנפיק הנחיה חדשה לנציגויות ישראל בעולם. בנוסף, ישראל משנה את עמדתה כלפי הימין הרדיקלי באירופה אך משמרת קשרים דיפלומטיים.",
+      "summary_he": "בזירה הפוליטית, בנט פותח בתקיפה חריגה נגד שר הביטחון איזנקוט בהאשמות על חוסר יוזמה, בעוד ראש הממשלה עדיין שוהה במעון הרשמי ודורש להשלים עבודות הגנה בביתו הפרטי.",
       "headlines": [
         {
-          "id": "0a35565f80",
-          "title": "בפנייה דחופה לנציגויות ישראל בעולם: ההנחיה החדשה של שר החוץ לפיד",
-          "url": "https://www.mako.co.il/news-world/2026_q4/Article-a5ba896fe6bb2a1033.htm",
-          "source": "mako",
-          "source_label": "N12",
-          "source_label_he": "N12",
-          "published_at": "2026-12-28T06:59:00+00:00",
-          "image_url": "https://img.mako.co.il/2026/12/14/AutoCms_6B16594BB_autoOrient_i.jpg"
+          "id": "3bda01f8db",
+          "title": "בנט במתקפה חריגה נגד איזנקוט: \"טיבי דורש - ואתה נעמד דום\"",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22163511",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
         },
         {
-          "id": "83c39e78b7",
-          "title": "ישראל משנה מדיניות מול הימין הרדיקלי באירופה - אך לא מנתקת קשרים",
-          "url": "https://www.israelhayom.co.il/news/politics/article/22155997",
+          "id": "1c27712343",
+          "title": "נתניהו טרם עזב את מעון רה\"מ, ודורש להישאר עד שיושלמו עבודות מיגון בביתו הפרטי",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bde8-d02c-affb-bfee206b0000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-28T19:00:19+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "המשק הישראלי עובר שינויים משמעותיים: משרד האוצר משנה את מדיניות המיסוי על הכנסות, וברחבי המשק צפויה עלייה בעלויות החשמל מיום שישי הקרוב. טבלת המסים החדשה מדגישה עלייה בעלויות המחיה עבור משקי בית רבים.",
+      "headlines": [
+        {
+          "id": "07a083002d",
+          "title": "המהפכה במס הכנסה: מי על הכוונת וכמה שנים אחורה יחפשו?",
+          "url": "https://www.walla.co.il/finance/finance-news/383968296",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-29T05:07:33+00:00",
+          "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/3/4/6/2/3462674-46.jpg"
+        },
+        {
+          "id": "3a11976ffb",
+          "title": "הדלקתם אור, פתחתם ברז, תדלקתם? מיום שישי תשלמו יותר",
+          "url": "https://www.israelhayom.co.il/business/consumers/article/22161105",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "fc474c6114",
+          "title": "מפת המסים של שרת האוצר: מה עלול להתייקר?",
+          "url": "https://www.israelhayom.co.il/business/article/22161416",
           "source": "israel_hayom",
           "source_label": "ישראל היום",
           "source_label_he": "ישראל היום",
@@ -101,181 +158,124 @@
       ]
     },
     {
-      "key": "cost_of_living",
-      "label_he": "יוקר המחיה וכלכלה",
-      "summary_he": "בתחום המדיניות הכלכלית, הועלתה הצעה להעלאת המע\"מ. בשווקים בעולם, בורסות אירופה רשמו עליות בעוד הערך של היורו נחלש. כמו כן, חלו שינויים בדירוגי אשראי של ערים שונות בישראל.",
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "פרטים חדשים נחשפו בדבר ביקור משפיע של מנכ״ל OpenAI, סם אלטמן, בישראל, מה שמצביע על עניין מתמשך של מובילי טכנולוגיה גלובליים בהייטק הישראלי.",
       "headlines": [
         {
-          "id": "11d79b7e5f",
-          "title": "השר לשעבר כחלון: \"שמעתי שרוצים להעלות את המע\"מ, זו טעות גדולה\"",
-          "url": "https://www.themarker.com/news/themedia/2026-12-28/ty-article/.premium/000001a2-bbf9-dba8-a5f6-bffb1b460000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-28T09:43:58+00:00",
-          "image_url": "https://img.haarets.co.il/bs/000001a2-bc07-dcd0-adbf-bc17e8900001/d2/cc/4c6d2066456a83f2b58b15d7033a/kahlon.jpeg?width=108&height=81"
-        },
-        {
-          "id": "691f09609e",
-          "title": "עליות בבורסות אירופה; היורו נחלש ב-0.5% מול הדולר",
-          "url": "https://www.themarker.com/wallstreet/2026-12-28/ty-article-live/000001a2-bb0b-dcd0-adbf-bf1f3ad90000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-28T08:37:00+00:00",
-          "image_url": "https://img.haarets.co.il/bs/000001a2-bb0e-dba8-a5f6-bfdee5200000/b2/52/a71fb14644a380c252b045d60e33/858198.jpg?width=108&height=81"
-        },
-        {
-          "id": "59b5261c51",
-          "title": "מדד דירוג האשראי המפתיע: מי העיר בפסגה? ומי עקפה את תל אביב?",
-          "url": "https://www.walla.co.il/finance/finance-news/383968131",
-          "source": "walla",
-          "source_label": "וואלה",
-          "source_label_he": "וואלה",
-          "published_at": "2026-12-28T08:10:59+00:00",
-          "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/2/2/4/1/2241814-46.jpg"
+          "id": "5b4e52b28b",
+          "title": "פרטים חדשים על ביקור סם אלטמן בישראל",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569291",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-28T15:48:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798463610/AP26320680890927_bpuivi.jpg"
         }
       ]
     },
     {
       "key": "health",
       "label_he": "בריאות ורפואה",
-      "summary_he": "רכבת ההרים הבעייתית שגרמה למקרי מוות ופגיעות מוחיות צפויה להיהרס בקרוב.",
+      "summary_he": "מערכת הבריאות בישראל סובלת מלחץ הולך וגדל בשל עומס רב ותקציב מוגבל, בעוד התקדמות בטיפול חדש לסרטן הלבלב מביאה תקווה לחולים.",
       "headlines": [
         {
-          "id": "1ec6d3da2d",
-          "title": "מקרי מוות, פגיעות מוחיות ואשפוזים: רכבת ההרים הבעייתית תיהרס בקרוב",
-          "url": "https://www.mako.co.il/news-world/2026_q4/Article-f90b1d51b88b2a1033.htm",
-          "source": "mako",
-          "source_label": "N12",
-          "source_label_he": "N12",
-          "published_at": "2026-12-27T17:32:00+00:00",
-          "image_url": "https://img.mako.co.il/2026/12/27/dsfasdfsaf2352345_autoOrient_i.jpg"
+          "id": "133fad7b82",
+          "title": "העומס על המערכת עולה לציבור בבריאות | הנתונים המדאיגים",
+          "url": "https://www.israelhayom.co.il/health/article/22159936",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "9768dd5444",
+          "title": "אלפא תאו קיבלה אישור שיווק בישראל לטיפול בסרטן לבלב מתקדם; המניה זינקה ב-12%",
+          "url": "https://www.themarker.com/markets/2026-12-28/ty-article/.premium/000001a2-bd90-dcd0-adbf-bd95e8fc0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-28T17:37:34+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-bda2-da91-afeb-fdbf3e2b0000/55/71/943616fb4633844aa5ff6f221477/605799.jpg?width=108&height=81"
         }
       ]
     },
     {
-      "key": "tech",
-      "label_he": "טכנולוגיה והייטק",
-      "summary_he": "בתחום ההייטק, מגה אור משקיעה בטכנולוגיית מחשוב קוונטי לאחר עלייה משמעותית. כמו כן, תורפז נכנסת לשוק הבריאות דרך רכישת יצרנית תוספים תזונתיים ישראלית.",
+      "key": "education",
+      "label_he": "חינוך",
+      "summary_he": "כיתות בישראל עמוסות בתלמידים מעבר לתקנים הבינלאומיים של ה-OECD, מה שמעיד על אתגר משמעותי במערכת החינוך.",
       "headlines": [
         {
-          "id": "97320c79c0",
-          "title": "אחרי שזינקה פי חמישה בזכות ה-AI: מגה אור מהמרת על מחשוב קוונטי",
-          "url": "https://www.themarker.com/markets/2026-12-28/ty-article/.premium/000001a2-a85c-da8c-a9e3-fafed2b90000",
-          "source": "themarker",
-          "source_label": "TheMarker",
-          "source_label_he": "TheMarker",
-          "published_at": "2026-12-28T04:05:42+00:00",
-          "image_url": "https://img.haarets.co.il/bs/00000181-38d8-dc60-a7cb-7df8c34e0001/30/1b/7b43d7ea4bc19c874e91b8b53b53/699611-3.jpg?width=108&height=81"
-        },
-        {
-          "id": "a4ccbd05f4",
-          "title": "תורפז נכנסת לתחום הבריאות: רוכשת יצרנית תוספי תזונה ישראלית ב-65 מיליון שקל",
-          "url": "https://www.globes.co.il/news/article.aspx?did=1001569199",
-          "source": "globes",
-          "source_label": "גלובס",
-          "source_label_he": "גלובס",
-          "published_at": "2026-12-28T07:07:00+00:00",
-          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1752159808/direct/KAREN_COHEN_KHAZON_no_credit_iprb0u.jpg"
+          "id": "58413ebc11",
+          "title": "מחוץ לסטנדרט של ה-OECD, בפער גדול מאירופה: \"כיתות הסרדינים\" של ישראל",
+          "url": "https://www.ynet.co.il/news/article/yokra15004779",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-29T05:07:46+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/18/r1gMo4MGwzx/r1gMo4MGwzx_0_0_1280_721_0_medium.jpg"
         }
       ]
     },
     {
       "key": "culture_entertainment",
       "label_he": "תרבות ובידור",
-      "summary_he": "בתל אביב, שף ידוע הציע סושי במחיר חסכוני במיוחד. בעולם הקולנוע, שחקן ותיק שכיכב בסדרה הפופולרית \"ילוסטון\" נפטר בגיל 80.",
+      "summary_he": "בתחום התרבות, סדרה ישראלית אהובה חוזרת לאחר שנים, בעוד כוכבת ריאליטי מודיעה על הריון ללא בן זוג.",
       "headlines": [
         {
-          "id": "5315b54714",
-          "title": "תל אביב בטירוף: ככה תאכלו סושי של חיים כהן ב-35 שקלים",
-          "url": "https://food.walla.co.il/item/3880777",
-          "source": "walla",
-          "source_label": "וואלה",
-          "source_label_he": "וואלה",
-          "published_at": "2026-12-28T07:02:52+00:00",
-          "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/4/1/2/9/4129260-46.gif"
+          "id": "708decc3a1",
+          "title": "כמעט ארבע שנים אחרי: הדרמה הישראלית האהובה חוזרת",
+          "url": "https://www.israelhayom.co.il/culture/tv/article/22159014",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
         },
         {
-          "id": "f40a8e2e47",
-          "title": "השחקן הותיק שכיכב בילוסטון הלך לעולמו בגיל 80",
-          "url": "https://www.walla.co.il/entertainment/ontheagenda/383968129",
-          "source": "walla",
-          "source_label": "וואלה",
-          "source_label_he": "וואלה",
-          "published_at": "2026-12-28T07:48:52+00:00",
-          "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1798444021323_walla-media-picture_640x356.webp?width=500"
+          "id": "a52d25b98b",
+          "title": "דיירת \"האח הגדול\" 2026 בהיריון, ללא זוגיות: \"יש בזה קושי\"",
+          "url": "https://www.israelhayom.co.il/forreal/15_minutes/article/22160233",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
         }
       ]
     },
     {
       "key": "environment",
       "label_he": "סביבה ואקלים",
-      "summary_he": "אלקטרה משקיעה מעל מיליארד שקל בבניית מתקן לאגירת אנרגיה.",
+      "summary_he": "השקעות בתחום הרכבים החשמליים מואצות ברחבי העולם, מה שמשקף תזוזה משמעותית בעמדות ההשקעה לטובת שמירה על האקלים.",
       "headlines": [
         {
-          "id": "5f195d9604",
-          "title": "במעל מיליארד שקל: אלקטרה תקים אגירת אנרגיה עבור OPC",
-          "url": "https://www.globes.co.il/news/article.aspx?did=1001569203",
-          "source": "globes",
-          "source_label": "גלובס",
-          "source_label_he": "גלובס",
-          "published_at": "2026-12-28T07:50:00+00:00",
-          "image_url": "https://res.cloudinary.com/globes/image/upload/t_for%20web%20with%20AI/t_800X392/v1787133068/2cad878d-b183-4df2-b86b-74ac73b3cc0d.png"
-        }
-      ]
-    },
-    {
-      "key": "religion_society",
-      "label_he": "דת וחברה",
-      "summary_he": "התפרעויות מחדדות מחלוקות בתוך החברה. יהודים דתיים יצאו להפגנות שהתנהלו בחוסר שליטה. כמו כן, תחקיר חשף הסתה גזענית בתקשורת הימין.",
-      "headlines": [
-        {
-          "id": "6afc796aa9",
-          "title": "\"הבעירו את השכונה. ההפגנות הן לא רק נגד הממשלה, אלא גם נגד האזרחים\"",
-          "url": "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article-magazine/.premium/000001a2-b7d2-df37-aff6-bff2e1ad0000",
-          "source": "haaretz",
-          "source_label": "הארץ",
-          "source_label_he": "הארץ",
-          "published_at": "2026-12-27T17:55:51+00:00",
-          "image_url": null
-        },
-        {
-          "id": "ccdf6fd5bf",
-          "title": "Aggrieved and fearful, Religious Zionists embrace protests — and fuel a violent fringe",
-          "url": "https://www.timesofisrael.com/aggrieved-and-fearful-religious-zionists-embrace-protests-and-fuel-a-violent-fringe/",
-          "source": "times_of_israel",
-          "source_label": "Times of Israel",
-          "source_label_he": "Times of Israel",
-          "published_at": "2026-12-28T07:02:08+00:00",
-          "image_url": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261224CG362-1024x640.jpg"
-        },
-        {
-          "id": "6a8a298f8d",
-          "title": "תחקיר \"הארץ\": כך נראים שבועיים של הסתה גזענית פרועה בתקשורת הימין",
-          "url": "https://www.haaretz.co.il/news/security/2026-12-28/ty-article-magazine/.premium/eca/000001a2-a74c-dba8-a5f6-afdebd2d0000",
-          "source": "haaretz",
-          "source_label": "הארץ",
-          "source_label_he": "הארץ",
-          "published_at": "2026-12-28T04:01:40+00:00",
-          "image_url": null
+          "id": "adebc94f04",
+          "title": "מהפכת הרכב החשמלי מאיצה והמשקיעים נוהרים לירוק: בשורות האקלים של 2026",
+          "url": "https://www.themarker.com/wallstreet/2026-12-29/ty-article/.highlight/000001a2-b75f-da8c-a9e3-fffff3010000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-29T04:11:02+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-bd42-da8c-a9e3-fffe2d1b0000/45/be/f4779f3f4d35a6c7f9f8a771a6c1/409441.jpg?width=108&height=81"
         }
       ]
     },
     {
       "key": "real_estate",
       "label_he": "נדל\"ן ודיור",
-      "summary_he": "חברת ההיי-טק אינוויז עברה למשרדים חדשים במגדל בכפר סבא.",
+      "summary_he": "מיליארדרים חדשים נוהרים לעיירות בעלות הנכסים היקרים ביותר בארצות הברית, מה שמעיד על הצטברות עושר בקבוצות קטנות.",
       "headlines": [
         {
-          "id": "9f3149cf16",
-          "title": "מיליון שקל בחודש: אינוויז עוברת למגדל של מבנה בכפר סבא",
-          "url": "https://www.globes.co.il/news/article.aspx?did=1001569213",
-          "source": "globes",
-          "source_label": "גלובס",
-          "source_label_he": "גלובס",
-          "published_at": "2026-12-28T09:36:00+00:00",
-          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1691054351/direct/thumbnail_Omer_Keilaf_CEO_1_pxbqg9.jpg"
+          "id": "7308568a1e",
+          "title": "המיליארדרים החדשים נוהרים לעיירה עם הבתים הכי יקרים בארה\"ב",
+          "url": "https://www.themarker.com/wallstreet/2026-12-29/ty-article-magazine/.highlight/000001a2-5106-dee8-a5be-f5ae20340000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-29T04:02:31+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-5106-dee8-a5be-f5ae156b0000/62/ff/f9a0045640a99553d5598bf701ca/67489279.JPG?width=108&height=81"
         }
       ]
     }
@@ -299,47 +299,27 @@
   ],
   "world": {
     "israel_jewish": {
-      "summary_en": "An Israeli court has upheld the detention of a Palestinian peace activist without trial, raising civil liberties concerns. Despite a ceasefire agreement, Gaza residents report that daily life remains precarious and uncertain. Israeli military operations continue, with reports of four deaths in Gaza, including an eleven-year-old girl, while Israeli authorities manage escalating government protests.",
+      "summary_en": "Jewish Democratic lawmakers have criticized the U.S. military strike on Cuba, reflecting ongoing debate within American Jewish political circles regarding foreign policy decisions.",
       "headlines": [
         {
-          "id": "6e018c628c",
-          "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-          "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-12-28T13:02:52+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=08e96ac7032fac8990032b5259420763"
-        },
-        {
-          "id": "621fe59684",
-          "title": "Monday briefing: 'It doesn't feel like a ceasefire' – the reality of daily life in Gaza",
-          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-          "source": "guardian_world",
-          "source_label": "The Guardian",
-          "source_label_en": "The Guardian",
-          "published_at": "2026-12-28T06:40:12+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=700&quality=85&auto=format&fit=max&s=35fad5a742435e8cb0dec432b50da94c"
-        },
-        {
-          "id": "911c4bf236",
-          "title": "Israeli premier intervenes following riots at government protests; four killed in Israeli attacks in Gaza, including an eleven-year-old girl",
-          "url": "https://www.demorgen.be/snelnieuws/live-israelische-premier-grijpt-in-na-rellen-bij-regeringsprotesten-vier-doden-bij-israelische-aanvallen-in-gaza-meisje-van-elf-doodgeschoten~ba7f8873/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2026-12-28T05:54:00+00:00",
-          "image_url": "https://image.demorgen.be/281656570/feature-crop/320/320/afbeelding"
+          "id": "aaaa9dbd12",
+          "title": "U.S. strike on Cuba draws criticism from Jewish Democratic lawmakers",
+          "url": "https://www.jta.org/2026/12/28/united-states/u-s-strike-on-cuba-draws-criticism-from-jewish-lawmakers",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-28T15:18:29+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Cuba-atx.jpg"
         }
       ]
     },
     "belgium": {
-      "summary_en": "Two Brussels police officers have been arrested in connection with actions taken while on duty. KU Leuven's Blackboard platform has resumed operations after a reported cyberattack that did not directly affect the university. Belgian prison staff have announced another two-day strike over workplace concerns, while Antwerp prepares for New Year's Eve celebrations with fireworks over the Scheldt River.",
+      "summary_en": "The Belgian government faces political challenges as Premier De Wever proposes an adjusted budget in an effort to restore coalition negotiations with Vooruit. Simultaneously, major Belgian financial institutions, including Degroof Petercam and Beobank, are implementing security measures in response to escalating cyber threats, with some banking services temporarily disrupted.",
       "headlines": [
         {
-          "id": "d5d7232f76",
-          "title": "Justice: 2 Brussels police officers arrested for acts during performance of their duties",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/2-brusselse-agenten-aangehouden-voor-feiten-tijdens-uitoefening/",
+          "id": "5bb920355f",
+          "title": "Politics LIVEBLOG: Premier De Wever presents adjusted budget proposal to bring Vooruit back to negotiations",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/premier-de-wever-doet-aangepast-begrotingsvoorstel-in-poging-om-~1796023339820/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -347,44 +327,44 @@
           "image_url": null
         },
         {
-          "id": "5f5c2c14fb",
-          "title": "KU Leuven Association can use Blackboard again after cyberattack; university was not directly involved in the security incident",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/associatie-ku-leuven-kan-blackboard-weer-gebruiken-was-niet-bet~1797748508936/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "86066ca465",
+          "title": "Premier De Wever attempts to save government with new budget framework",
+          "url": "https://www.demorgen.be/nieuws/premier-de-wever-probeert-regering-te-redden-met-nieuwe-begrotingstabel~b8c85ad1/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-28T19:41:00+00:00",
+          "image_url": "https://image.demorgen.be/281471543/feature-crop/320/320/afbeelding"
         },
         {
-          "id": "9183b22d15",
-          "title": "Prison staff announce another two-day strike over workplace conditions",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/27/socialistische-en-liberale-vakbonden-gaan-2-dagen-staken-in-de-g/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "dc5bb71059",
-          "title": "Antwerp rings in 2027 with fireworks over the Schelde: best viewing spots and access information",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/vuurwerk-oudejaarsavond-oudejaar-antwerpen-scheldekaaien-bereikb/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
+          "id": "b15ffa52fd",
+          "title": "More banks taking action over cyber threats: Degroof Petercam offline, Beobank pauses instant payments",
+          "url": "https://www.hln.be/binnenland/steeds-meer-banken-grijpen-in-door-cyberdreiging-degroof-petercam-offline-beobank-pauzeert-instantbetalingen~a2c440ea/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-29T05:27:00+00:00",
+          "image_url": "https://images.hln.be/YWEwMzhjMDJjYWViNDEyNWRlNTQvZGlvLzI3MTE4ODU0OS9maXQtd2lkdGgvNDAw/mechelen-belgium-march-14-illustratiefotos-banken-march-14-2026-in-mechelen-belgium-14-03-2026-photo-by-an-rogier-photonews-beobank"
         }
       ]
     },
     "europe": {
-      "summary_en": "A residential building in Leverkusen, Germany, collapsed, leaving at least one person dead, four wounded, and more than 11 people feared trapped in the rubble. The Ukraine-Russia conflict continues to escalate, with Finland confirming that a recently downed object was a Russian rocket. Ukrainian civilians are adapting to the ongoing threat of military strikes, using anti-drone netting to protect recreational spaces amid persistent danger.",
+      "summary_en": "European geopolitics are increasingly affected by U.S.-Cuba tensions, with EU leaders calling for de-escalation and analysts warning that the conflict threatens critical LNG routes supplying Europe's gas market. In Germany, rescue operations continue at a collapsed apartment building where six people remain missing amid efforts to reach those trapped under the rubble.",
       "headlines": [
         {
-          "id": "b7d4a62bef",
-          "title": "Apartment building in Leverkusen, Germany collapses: 1 dead, 4 wounded, and at least 11 more people feared under rubble",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/woonblok-in-leverkusen-stort-in-11-mensen-vermist/",
+          "id": "a96de719fb",
+          "title": "German rescue services continue search for last six missing persons in rubble of collapsed apartment building",
+          "url": "https://www.hln.be/buitenland/duitse-hulpdiensten-nog-op-zoek-naar-laatste-zes-vermisten-onder-het-puin-van-ingestort-appartementsgebouw~a1a7aa9f/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-29T05:36:00+00:00",
+          "image_url": "https://images.hln.be/YTMyZWFkY2U1ODdmNGI3MmNlNGEvZGlvLzI4MTY3Mzg3NS9maXQtd2lkdGgvNDAw/rescue-teams-work-at-the-accident-site-after-the-collapse-of-a-building-on-december-28-2026-in-leverkusen-western-germany-at-least-one-person-died-and-about-10-people-were-missing-after-a-building-collapsed-overnight-the-residential-building-collapsed-at-around-3-30-am-0230-gmt-and-the-emergency-services-managed-to-rescue-one-person-from-the-rubble-photo-by-ina-fassbender-afp"
+        },
+        {
+          "id": "9554b72dd9",
+          "title": "Analysis: U.S. attack puts European gas market on alert as crucial LNG routes lie near Cuban coast",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/amerikaanse-aanval-op-cuba-zet-europese-gasmarkt-op-scherp-cruc/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -392,29 +372,9 @@
           "image_url": null
         },
         {
-          "id": "0b21702966",
-          "title": "Finland confirms that downed object was a Russian rocket in Ukraine-Russia war",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/finland-bevestigt-dat-neergehaald-object-een-russische-raket-was~1793644191149/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "ba8127435b",
-          "title": "Ukrainians skating under anti-drone nets: 'Waiting at home for possible attack is no life either'",
-          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/27/video-schaatsen-anti-drone-netten-oekraine-journaal/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "bcf97b9a49",
-          "title": "French foie gras lovers face uncertainty ahead of Swiss referendum on import ban",
-          "url": "https://www.politico.eu/article/french-foie-gras-swiss-referendum-import-ban/",
+          "id": "a3c8d47754",
+          "title": "EU leaders call for de-escalation in Cuba after US strikes",
+          "url": "https://www.politico.com/news/2026/12/28/eu-leaders-call-for-de-escalation-in-cuba-but-stress-decades-of-repression",
           "source": "politico_eu",
           "source_label": "Politico Europe",
           "source_label_en": "Politico Europe",
@@ -424,32 +384,42 @@
       ]
     },
     "world_top": {
-      "summary_en": "US-Cuba tensions have intensified following American military strikes on the island. Cuban officials have dismissed the prospect of a Cuban attack on the US as unrealistic and claim the US is seeking a pretext for action, while American officials state that Cuba is prepared for diplomatic talks. European politicians have criticized the US military action.",
+      "summary_en": "The United States launched military strikes against Cuba, prompting the UN Security Council to convene and raising international scrutiny over the credibility of the stated drone threat. Globally, Sudan faces escalating cross-border conflict, with the UN warning of alarming developments, while a mass shooting at a Sikh temple in California resulted in one death and multiple injuries.",
       "headlines": [
         {
-          "id": "c276e82ccf",
-          "title": "European politicians slam Trump's attack on Cuba",
-          "url": "https://www.politico.com/news/2026/12/28/europe-slams-trumps-attack-on-cuba-as-state-terrorism",
-          "source": "politico_eu",
-          "source_label": "Politico Europe",
-          "source_label_en": "Politico Europe",
+          "id": "53804d4a7e",
+          "title": "U.S. attacks Cuba LIVEBLOG: NYT reports 'Drones posed no threat to US,' UN Security Council to meet",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/nyt-drones-vormden-geen-gevaar-voor-vs-vnveiligheidsraad-ko~1798441911728/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
           "published_at": null,
           "image_url": null
         },
         {
-          "id": "839c98b5ca",
-          "title": "Trump says Cuba is 'ready to talk' following US military strikes",
-          "url": "https://www.politico.com/news/2026/12/28/trump-says-cuba-is-ready-to-talk-following-u-s-military-strikes-01228210",
-          "source": "politico_eu",
-          "source_label": "Politico Europe",
-          "source_label_en": "Politico Europe",
-          "published_at": null,
+          "id": "2ed07183df",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2026-12-29T05:11:42+00:00",
           "image_url": null
         },
         {
-          "id": "6a9ec05990",
-          "title": "Cuban attack on US 'totally unrealistic': Trump is mainly looking for a pretext",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/verenigde-staten-cuba-aanval-militaire-basis-havana/",
+          "id": "95e76b9436",
+          "title": "One person killed and others injured in California Sikh temple shooting",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2026-12-29T00:34:30+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/778f7afcec00ad0acbe981eba98c12ba790ea141/522_0_6096_4877/master/6096.jpg?width=700&quality=85&auto=format&fit=max&s=ec23322e9c12a74ecfe1265ed329698b"
+        },
+        {
+          "id": "e3d8562804",
+          "title": "Trump and the world in 2026: How the American president turned the world upside down this year",
+          "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/28/video-trump-en-de-wereld-in-2026/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
