@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-30T09:50:29.581080+00:00",
+  "date": "2026-12-30",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "fb644b9fcd",
+        "title": "הנשק שנבזז ואנשי המשטר שגויסו: כך ניצל חיזבאללה את נפילת אסד כדי להשתקם | דיווח",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-b75ff015070c2a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-29T07:00:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/09/23/hezbollah12111_autoOrient_i.jpg"
+      },
+      {
+        "id": "f9832c4fb4",
+        "title": "אחרי התקיפה האמריקנית: קובה מגבירה את הדיכוי - והחשש מהסלמה בבית הלבן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-29b934382b0c2a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-29T08:41:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/28/n20-2812-trump-gdalim-4-3_autoOrient_i.jpg"
+      },
+      {
+        "id": "9a6e861848",
+        "title": "\"פצצת ציקלון\" מכה בארה\"ב: לפחות 4 הרוגים, מאות אלפים ללא חשמל",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-2d896cb39c0c2a1033.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-29T08:44:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/29/25T200400Z_1971212174_RC20VOA91JK2_RTRMADP_3_USA_autoOrient_i.jpg"
+      },
+      {
+        "id": "d113f55cdf",
+        "title": "השף שמאכיל את עזה יותר משלוש שנים: \"המטרה שלי היא שבתוך עשר שנים ייסגרו כל ארגוני הסיוע ברצועה\"",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article-magazine/.premium/000001a2-b91a-dba8-a5f6-bdda998f0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-29T12:18:31+00:00",
+        "image_url": null
+      },
+      {
+        "id": "b7fdd1a4dd",
+        "title": "טראמפ עדיין שוקל לתקוף בקרוב באיראן. סגנו ואנס ייפגש היום עם ראש המל\"ל ניצן אלון | פרסום ראשון",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-48617774622c2a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-29T15:37:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/29/nitzannn2912i_re_autoOrient_i.jpg"
+      },
+      {
+        "id": "15e08875c8",
+        "title": "הפיצוץ המסתורי בביירות, והדיווחים בלבנון שטוענים: \"ייתכן שזו פעולה של המוסד\"",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-cf5c7f5f342c2a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-29T16:24:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/29/GettyImages-2310940246_autoOrient_i.jpg"
+      },
+      {
+        "id": "4c1451d181",
+        "title": "מזכ\"ל האו\"ם אנטוניו גוטרש גינה את התקיפה בקובה: \"הפרת החוק הבין-לאומי\"",
+        "url": "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c242-de37-a5b6-c7de4b300000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-29T16:26:00+00:00",
+        "image_url": null
+      },
+      {
+        "id": "eef02474aa",
+        "title": "ראש המל\"ל ניצן אלון נפגש עם סגן נשיא ארה\"ב ודן עימו על איראן",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2a8-da91-afeb-eabfaf480000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-29T17:07:59+00:00",
+        "image_url": null
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "maariv"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": [
+        {
+          "id": "d49646b162",
+          "title": "Midden-Oosten Voormalig Israëlisch premier Netanyahu weigert ambtswoning te verlaten voor opvolger Eisenkot di 29 dec.",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/netanyahu-weigert-residentie-eerste-minister-te-verlaten/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b177f956af",
+          "title": "De inwoners van Zaporizja zijn na bijna vijf jaar wel wat oorlogsgeweld gewend. Maar de splitsing van hun stad hadden ze nog niet meegemaakt",
+          "url": "https://www.demorgen.be/oorlog-in-oekraine/de-inwoners-van-zaporizja-zijn-na-bijna-vijf-jaar-wel-wat-oorlogsgeweld-gewend-maar-de-splitsing-van-hun-stad-hadden-ze-nog-niet-meegemaakt~b3d26dac/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2026-12-30T08:00:00+00:00",
+          "image_url": "https://image.demorgen.be/281695498/roi/320/320/2688/1337/afbeelding"
+        },
+        {
+          "id": "6e134fd987",
+          "title": "“Israëlische inlichtingendiensten waarschuwden Trump voor mogelijke aanval met Iraanse drones vanuit Cuba op Mar-a-lago”",
+          "url": "https://www.hln.be/buitenland/israelische-inlichtingendiensten-waarschuwden-trump-voor-mogelijke-aanval-met-iraanse-drones-vanuit-cuba-op-mar-a-lago~a2f9eb6e/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2026-12-30T07:12:00+00:00",
+          "image_url": "https://images.hln.be/YTI5Nzk4YTA4NjI2Yjc5NTY4NTgvZGlvLzI4MTY4MjgzMC9maXQtd2lkdGgvNDAw/palm-beach-florida-december-28-u-s-president-donald-trump-speaks-at-a-press-conference-at-mar-a-lago-on-december-28-2026-in-palm-beach-florida-the-united-states-conducted-a-military-strike-on-a-naval-shipyard-in-cuba-targeting-a-drone-and-missile-program-tasos-katopodis-getty-images-afp-photo-by-tasos-katopodis-getty-images-north-america-getty-images-via-afp"
+        },
+        {
+          "id": "d9eeabbb9c",
+          "title": "Defensie Francken versnelt aankoop van munitie om NAVO-norm te halen na val van regering 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/defensie-versnelt-munitieaankopen-om-navo-engagement-van-2-veil/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "20a11592ff",
+          "title": "Binnenland Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027 42 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "0946e75f4a",
+          "title": "Economie Woningmarkt koelt fors af, maar huis kost voor het eerst meer dan 400.000 euro 4 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/vastgoedbarometer-afkoeling/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "europe": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "world_top": {
+      "summary_en": "Automatic summary unavailable — raw headlines shown below.",
+      "headlines": []
+    },
+    "degraded": true
+  }
+}
