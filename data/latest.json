@@ -1,97 +1,334 @@
 {
-  "generated_at": "2026-12-30T09:50:29.581080+00:00",
-  "date": "2026-12-30",
-  "degraded": true,
+  "generated_at": "2027-01-01T02:11:41.561220+00:00",
+  "date": "2026-12-31",
+  "degraded": false,
   "top_general": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "summary_he": "בכירים בממשל טראמפ דנים באפשרות לחדש תקיפות נרחבות באיראן בימים הקרובים, וישראל נמצאת בכוננות גבוהה. בלבנון דווח על אור ירוק אמריקני לתמרון קרקעי, ובטורקיה נהרגו 23 תיירים לאחר שאוטובוס החליק בשלג. בישראל נמשכת מחאת הימין נגד איזנקוט לצד עימותים סביב גיוס חרדים.",
     "headlines": [
       {
-        "id": "fb644b9fcd",
-        "title": "הנשק שנבזז ואנשי המשטר שגויסו: כך ניצל חיזבאללה את נפילת אסד כדי להשתקם | דיווח",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-b75ff015070c2a1033.htm",
+        "id": "dd51cd88dd",
+        "title": "טראמפ שוקל לחדש את פעולות הלחימה הנרחבות באיראן בימים הקרובים | מאחורי הדיון החריג",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-8f2745ed8c8c2a1034.htm",
         "source": "mako",
         "source_label": "N12",
         "source_label_he": "N12",
-        "published_at": "2026-12-29T07:00:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/09/23/hezbollah12111_autoOrient_i.jpg"
+        "published_at": "2026-12-30T21:29:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/12/15/AP26348024380470_autoOrient_i.jpg"
       },
       {
-        "id": "f9832c4fb4",
-        "title": "אחרי התקיפה האמריקנית: קובה מגבירה את הדיכוי - והחשש מהסלמה בבית הלבן",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-29b934382b0c2a1033.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-29T08:41:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/12/28/n20-2812-trump-gdalim-4-3_autoOrient_i.jpg"
-      },
-      {
-        "id": "9a6e861848",
-        "title": "\"פצצת ציקלון\" מכה בארה\"ב: לפחות 4 הרוגים, מאות אלפים ללא חשמל",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-2d896cb39c0c2a1033.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-29T08:44:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/12/29/25T200400Z_1971212174_RC20VOA91JK2_RTRMADP_3_USA_autoOrient_i.jpg"
-      },
-      {
-        "id": "d113f55cdf",
-        "title": "השף שמאכיל את עזה יותר משלוש שנים: \"המטרה שלי היא שבתוך עשר שנים ייסגרו כל ארגוני הסיוע ברצועה\"",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article-magazine/.premium/000001a2-b91a-dba8-a5f6-bdda998f0000",
+        "id": "8d0fc40c60",
+        "title": "בכירי ממשל טראמפ נפגשו לדיון על איראן, שוקלים תקיפה בימים הקרובים",
+        "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
         "source": "haaretz",
         "source_label": "הארץ",
         "source_label_he": "הארץ",
-        "published_at": "2026-12-29T12:18:31+00:00",
+        "published_at": "2026-12-30T20:16:49+00:00",
         "image_url": null
       },
       {
-        "id": "b7fdd1a4dd",
-        "title": "טראמפ עדיין שוקל לתקוף בקרוב באיראן. סגנו ואנס ייפגש היום עם ראש המל\"ל ניצן אלון | פרסום ראשון",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-48617774622c2a1034.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-29T15:37:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/12/29/nitzannn2912i_re_autoOrient_i.jpg"
+        "id": "919c9cee4a",
+        "title": "דיווח בלבנון: טראמפ נתן אור ירוק לתמרון קרקעי נרחב",
+        "url": "https://www.walla.co.il/news/military/383968755",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-31T06:25:39+00:00",
+        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/3/images/1797433470012_walla-media-picture_4000x2667.webp?width=500"
       },
       {
-        "id": "15e08875c8",
-        "title": "הפיצוץ המסתורי בביירות, והדיווחים בלבנון שטוענים: \"ייתכן שזו פעולה של המוסד\"",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-cf5c7f5f342c2a1034.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-29T16:24:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/12/29/GettyImages-2310940246_autoOrient_i.jpg"
+        "id": "66931556d9",
+        "title": "אוטובוס התיירים הידרדר 50 מטר בשלג: 23 הרוגים באסון בטורקיה",
+        "url": "https://www.ynet.co.il/news/article/s1ccldmgml",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-31T06:53:32+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/31/rk11100umf7x/rk11100umf7x_242_148_682_384_0_medium.jpg"
       },
       {
-        "id": "4c1451d181",
-        "title": "מזכ\"ל האו\"ם אנטוניו גוטרש גינה את התקיפה בקובה: \"הפרת החוק הבין-לאומי\"",
-        "url": "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c242-de37-a5b6-c7de4b300000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-29T16:26:00+00:00",
-        "image_url": null
-      },
-      {
-        "id": "eef02474aa",
-        "title": "ראש המל\"ל ניצן אלון נפגש עם סגן נשיא ארה\"ב ודן עימו על איראן",
-        "url": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2a8-da91-afeb-eabfaf480000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2026-12-29T17:07:59+00:00",
-        "image_url": null
+        "id": "e6ec882172",
+        "title": "הערב בעשרות מוקדים: מחאת הימין נגד איזנקוט מתרחבת",
+        "url": "https://www.walla.co.il/news/israel/383968735",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-31T04:00:00+00:00",
+        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1798361681703_walla-media-picture_4000x2716.webp?width=500"
       }
     ]
   },
   "security_war": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
-    "headlines": []
+    "summary_he": "שלושה מג\"דים נחקרו בחשד לשימוש בפלסטינים כמגנים אנושיים בעזה במסגרת \"נוהל יתוש\". איראן חושדת ביועץ הקרוב לחמינאי בקשר לחיסול מדען הגרעין, וישראל מדווחת על חיסול כמאה אנשי מערך הסייבר הצבאי האיראני. בצפון נמשכת פעילות מול חיזבאללה, ובסוריה נורה אש לעבר כוח צה\"ל.",
+    "headlines": [
+      {
+        "id": "ad46af1612",
+        "title": "שלושה מג\"דים בסדיר נחקרו בחשד לשימוש בפלסטינים כמגנים אנושיים בעזה",
+        "url": "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cabb-d304-a5e7-fbffa9180000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2026-12-31T06:17:30+00:00",
+        "image_url": null
+      },
+      {
+        "id": "654edab4a9",
+        "title": "3 קצינים ששירתו כמג\"דים בעזה נחקרו באזהרה בחשד למעורבות ב\"נוהל יתוש\"",
+        "url": "https://www.ynet.co.il/news/article/ski7rp7fml",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-31T05:34:17+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/10/27/B1ZegInK2Cxl/B1ZegInK2Cxl_1_166_1601_901_0_medium.jpg"
+      },
+      {
+        "id": "e89a04d81b",
+        "title": "\"הוא הזמין את כולם\": 10 חודשים לאחר החיסול, איראן חושדת ביועץ הכי קרוב לחמינאי",
+        "url": "https://www.ynet.co.il/news/article/skt5kpqzqx",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-31T06:18:49+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/09/rklbujVTXMx/rklbujVTXMx_0_182_3000_1689_0_medium.jpg"
+      },
+      {
+        "id": "60bc9be942",
+        "title": "כך ישראל חיסלה כמאה אנשי מערך הסייבר הצבאי של איראן בשתי תקיפות בטהראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-111ada772eac2a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-31T06:59:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/03/23/5911372259715124908_autoOrient_i.jpg"
+      },
+      {
+        "id": "56f80d4eb8",
+        "title": "אש נפתחה לעבר כוח צה\"ל בסוריה; כלי טיס של חיל האוויר הוזנקו",
+        "url": "https://13tv.co.il/item/news/politics/security/ycjwu-905552205/",
+        "source": "reshet13",
+        "source_label": "חדשות 13",
+        "source_label_he": "חדשות 13",
+        "published_at": null,
+        "image_url": null
+      },
+      {
+        "id": "85b29d8a73",
+        "title": "צה\"ל השמיד פיר טרור של חיזבאללה שנבנה בסמוך למסגד בדרום לבנון",
+        "url": "https://www.makorrishon.co.il/news/defence/article/411216",
+        "source": "makor_rishon",
+        "source_label": "מקור ראשון",
+        "source_label_he": "מקור ראשון",
+        "published_at": null,
+        "image_url": null
+      }
+    ]
   },
-  "subjects": [],
+  "subjects": [
+    {
+      "key": "politics",
+      "label_he": "פוליטיקה וממשל",
+      "summary_he": "ישראל עצרה אישורי בנייה בעזה מחשש לביקורת מימין לקראת הבחירות. בג\"ץ קבע כי העת לנקוט סמכויות מנהליות נגד טרוריסטים יהודים, והמשטרה ביקשה לפתוח 132 חקירות על הסתה בעקבות ההפגנות. בתוך כך מוקם קבינט ממשלתי למאבק בפשיעה בראשות איזנקוט.",
+      "headlines": [
+        {
+          "id": "f43636a103",
+          "title": "מחשש לביקורת מימין, ישראל עצרה אישורי הכנסת יחידות מגורים לעזה לקראת הבחירות",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c754-dc56-a5ef-d775d2be0000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-30T16:37:06+00:00",
+          "image_url": null
+        },
+        {
+          "id": "343b29ce3f",
+          "title": "בג\"ץ בשתי החלטות: טרוריסטים יהודים לא בוחלים במתקפות, זו העת לסמכויות מנהליות",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c81c-de77-a7e7-fabd9ae10000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-30T18:50:31+00:00",
+          "image_url": null
+        },
+        {
+          "id": "5d01001a97",
+          "title": "המשטרה ביקשה לפתוח 132 חקירות על הסתה לאלימות או לגזענות מתחילת ההפגנות",
+          "url": "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c78c-de77-a7e7-f7bd8af40000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2026-12-30T15:41:30+00:00",
+          "image_url": null
+        },
+        {
+          "id": "38aae035cc",
+          "title": "הממשלה תקים קבינט למאבק בפשיעה: \"נרדוף אחרי הכסף והנשק שלהם\"",
+          "url": "https://www.walla.co.il/news/law/383968754",
+          "source": "walla",
+          "source_label": "וואלה",
+          "source_label_he": "וואלה",
+          "published_at": "2026-12-31T06:25:20+00:00",
+          "image_url": "https://image-resizer-walla.walla.cloud/image/2026/12/5/images/1798698293508_walla-media-picture_2048x1206.webp?width=500"
+        },
+        {
+          "id": "d55a1af201",
+          "title": "עם עקיצה לבן גביר: קבינט הפשיעה יקום ביום ראשון בראשות איזנקוט",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22180611",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "cost_of_living",
+      "label_he": "יוקר המחיה וכלכלה",
+      "summary_he": "מנהלי קרנות הנאמנות מעלים את דמי הניהול בשיעור של עד 300% לקראת סוף השנה. בשוק הדיור נרשמת נסיקה במחירי השכירות, ומשכירי דירות מכניסים סעיפים חדשים לחוזים לקראת ביטול הפטור ממס.",
+      "headlines": [
+        {
+          "id": "9ea49ff54b",
+          "title": "רגע לפני סוף השנה: מנהלי קרנות הנאמנות מקפיצים את דמי הניהול — בעד 300%",
+          "url": "https://www.themarker.com/markets/2026-12-30/ty-article/.premium/000001a2-c7f0-de77-a7e7-f7f17c980000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-30T18:18:33+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-c7fa-dc56-a5ef-d7fb1c810000/59/34/6b683be74808ae933a6951eed066/273844.jpg?width=108&height=81"
+        },
+        {
+          "id": "a4b7c7d6ef",
+          "title": "הביקוש קפץ ב-13% וההיצע התכווץ ב-3%: המספרים מאחורי נסיקת מחירי השכירות ב-2026",
+          "url": "https://www.themarker.com/realestate/2026-12-31/ty-article/.highlight/000001a2-c754-dc56-a5ef-d775535b0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-31T04:08:45+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-c798-de77-a7e7-f7b999150000/3a/b4/0a3b3d7d42cdb39c5f3ab3c32fb1/472694.jpg?width=108&height=81"
+        },
+        {
+          "id": "88d945d701",
+          "title": "נערכים לביטול הפטור ממס: משכירי דירות מכניסים סעיפים חדשים לחוזה",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569676",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-31T03:25:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1744899439/one%20time%20use%20only/680166_l4bkgr.jpg"
+        },
+        {
+          "id": "bb93a65d46",
+          "title": "התחזית שהחמיצה: הקבלנים צפו שמחירי הדירות יזנקו, בשטח הם נשחקו בכ-10%",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569706",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-31T03:34:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/c_auto,g_north,h_392,w_800/l_26to27_dzbp7e/c_scale,fl_relative,w_0.25/fl_layer_apply,fl_no_overflow,g_north_east/v1790759414/%D7%99%D7%A2%D7%A7%D7%91_%D7%90%D7%98%D7%A8%D7%A7%D7%A6%D7%99_%D7%91%D7%A2%D7%9C%D7%99%D7%9D_%D7%95%D7%9E%D7%A0%D7%9B%D7%9C_%D7%97%D7%91%D7%A8%D7%AA_%D7%90%D7%90%D7%95%D7%A8%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%A7%D7%A8%D7%93%D7%99%D7%98_%D7%A6%D7%99%D7%9C%D7%95%D7%9D_-_%D7%AA%D7%9E%D7%99%D7%A8_%D7%9C%D7%95%D7%99_a8jffd.jpg"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "label_he": "טכנולוגיה והייטק",
+      "summary_he": "נחשף חשד כי קרטל פשע בין-לאומי חדר לשרשרת האספקה של אנבידיה. בתחום הבינה המלאכותית מדווח על יכולות חדשות לקריאת שפתיים והאזנה להקלדה, מה שמעורר שאלות על עתיד הפרטיות.",
+      "headlines": [
+        {
+          "id": "b5d6084f5d",
+          "title": "הסקנדל החדש באנבידיה: חשד שקרטל פשע בין-לאומי חדר לשרשרת האספקה של ענקית השבבים",
+          "url": "https://www.mako.co.il/news-world/2026_q4/Article-1e287506426c2a1034.htm",
+          "source": "mako",
+          "source_label": "N12",
+          "source_label_he": "N12",
+          "published_at": "2026-12-30T08:50:00+00:00",
+          "image_url": "https://img.mako.co.il/2026/12/05/huang_re_autoOrient_i.jpg"
+        },
+        {
+          "id": "c8f2ec5a27",
+          "title": "הבינה המלאכותית קוראת שפתיים ומאזינה להקלדה. האם מה שנשאר מהפרטיות שלנו בסכנה?",
+          "url": "https://www.themarker.com/captain-internet/2026-12-31/ty-article/.premium/000001a2-9d6d-d8db-a7f3-9ded48710000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-31T04:01:03+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-9dee-dcd0-adbf-9dff3add0000/b3/5c/96fe06974707b05a5f71ff874b68/567805.jpg?width=108&height=81"
+        },
+        {
+          "id": "2aaa6024bb",
+          "title": "כשגרוק נתפס מעתיק מקלוד: משחק החתול והעכבר בין ספייס־אקס לאנתרופיק",
+          "url": "https://www.themarker.com/wallstreet/2026-12-30/ty-article/.premium/000001a2-c842-d9fc-adba-e85fd9d70000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-30T20:13:52+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-c873-def8-a1aa-ff73ff370000/18/e3/917d63b94203992a639ee35fd675/358654.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "עימותים פרצו בתל השומר במחאה נגד גיוס חרדים, עם חסימות חיילים ושוטרים. בנוסף דווח כי נערכים לתקציב המדינה הכולל מינוי סגן שר נוסף מטעם חסידות ויז'ניץ.",
+      "headlines": [
+        {
+          "id": "c2d13af4b6",
+          "title": "במחאה נגד גיוס חרדים: עימותים עם שוטרים בתל השומר, מפגינים חסמו חיילים",
+          "url": "https://www.ynet.co.il/news/article/bjmwf007zql",
+          "source": "ynet",
+          "source_label": "Ynet",
+          "source_label_he": "Ynet",
+          "published_at": "2026-12-31T06:27:38+00:00",
+          "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/31/HJKhEu7fme/HJKhEu7fme_0_0_685_386_0_medium.jpg"
+        },
+        {
+          "id": "de1f4b7d27",
+          "title": "נערכים לתקציב: גם חסידות ויז'ניץ תקבל סגן שר — השמיני בממשלה",
+          "url": "https://www.themarker.com/news/politics/2026-12-31/ty-article/000001a2-cab4-d295-a7ef-defd06770000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-31T06:24:04+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-cab9-d304-a5e7-fbff85850000/13/0f/f37723db46d2874ffd4e5570e5a3/438544.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "התחזיות לפיהן מחירי הדירות יזנקו לא התממשו, ובפועל נרשמה שחיקה של כ-10% במחירים. במקביל, דמי השכירות ממשיכים לעלות על רקע ביקוש גובר והיצע מצטמצם.",
+      "headlines": [
+        {
+          "id": "bb93a65d46",
+          "title": "התחזית שהחמיצה: הקבלנים צפו שמחירי הדירות יזנקו, בשטח הם נשחקו בכ-10%",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569706",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-31T03:34:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/c_auto,g_north,h_392,w_800/l_26to27_dzbp7e/c_scale,fl_relative,w_0.25/fl_layer_apply,fl_no_overflow,g_north_east/v1790759414/%D7%99%D7%A2%D7%A7%D7%91_%D7%90%D7%98%D7%A8%D7%A7%D7%A6%D7%99_%D7%91%D7%A2%D7%9C%D7%99%D7%9D_%D7%95%D7%9E%D7%A0%D7%9B%D7%9C_%D7%97%D7%91%D7%A8%D7%AA_%D7%90%D7%90%D7%95%D7%A8%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%A7%D7%A8%D7%93%D7%99%D7%98_%D7%A6%D7%99%D7%9C%D7%95%D7%9D_-_%D7%AA%D7%9E%D7%99%D7%A8_%D7%9C%D7%95%D7%99_a8jffd.jpg"
+        },
+        {
+          "id": "a4b7c7d6ef",
+          "title": "הביקוש קפץ ב-13% וההיצע התכווץ ב-3%: המספרים מאחורי נסיקת מחירי השכירות ב-2026",
+          "url": "https://www.themarker.com/realestate/2026-12-31/ty-article/.highlight/000001a2-c754-dc56-a5ef-d775535b0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2026-12-31T04:08:45+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-c798-de77-a7e7-f7b999150000/3a/b4/0a3b3d7d42cdb39c5f3ab3c32fb1/472694.jpg?width=108&height=81"
+        },
+        {
+          "id": "88d945d701",
+          "title": "נערכים לביטול הפטור ממס: משכירי דירות מכניסים סעיפים חדשים לחוזה",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569676",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2026-12-31T03:25:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1744899439/one%20time%20use%20only/680166_l4bkgr.jpg"
+        }
+      ]
+    }
+  ],
   "sources_fetched": [
     "haaretz",
     "ynet",
@@ -101,22 +338,22 @@
     "walla",
     "globes",
     "themarker",
-    "times_of_israel",
     "makor_rishon",
-    "reshet13",
-    "i24"
+    "reshet13"
   ],
   "sources_failed": [
-    "maariv"
+    "times_of_israel",
+    "maariv",
+    "i24"
   ],
   "world": {
     "israel_jewish": {
       "summary_en": "Automatic summary unavailable — raw headlines shown below.",
       "headlines": [
         {
-          "id": "d49646b162",
-          "title": "Midden-Oosten Voormalig Israëlisch premier Netanyahu weigert ambtswoning te verlaten voor opvolger Eisenkot di 29 dec.",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/netanyahu-weigert-residentie-eerste-minister-te-verlaten/",
+          "id": "794dcca9d1",
+          "title": "VS valt Cuba aan LIVEBLOG \"Israëlische inlichtingendiensten waarschuwden dat Cubaanse drones Mar-a-Lago konden raken\", zegt Trump 36 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/israelische-inlichtingendiensten-waarschuwden-dat-cubaanse-dron~1798441911728/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -124,29 +361,9 @@
           "image_url": null
         },
         {
-          "id": "b177f956af",
-          "title": "De inwoners van Zaporizja zijn na bijna vijf jaar wel wat oorlogsgeweld gewend. Maar de splitsing van hun stad hadden ze nog niet meegemaakt",
-          "url": "https://www.demorgen.be/oorlog-in-oekraine/de-inwoners-van-zaporizja-zijn-na-bijna-vijf-jaar-wel-wat-oorlogsgeweld-gewend-maar-de-splitsing-van-hun-stad-hadden-ze-nog-niet-meegemaakt~b3d26dac/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2026-12-30T08:00:00+00:00",
-          "image_url": "https://image.demorgen.be/281695498/roi/320/320/2688/1337/afbeelding"
-        },
-        {
-          "id": "6e134fd987",
-          "title": "“Israëlische inlichtingendiensten waarschuwden Trump voor mogelijke aanval met Iraanse drones vanuit Cuba op Mar-a-lago”",
-          "url": "https://www.hln.be/buitenland/israelische-inlichtingendiensten-waarschuwden-trump-voor-mogelijke-aanval-met-iraanse-drones-vanuit-cuba-op-mar-a-lago~a2f9eb6e/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2026-12-30T07:12:00+00:00",
-          "image_url": "https://images.hln.be/YTI5Nzk4YTA4NjI2Yjc5NTY4NTgvZGlvLzI4MTY4MjgzMC9maXQtd2lkdGgvNDAw/palm-beach-florida-december-28-u-s-president-donald-trump-speaks-at-a-press-conference-at-mar-a-lago-on-december-28-2026-in-palm-beach-florida-the-united-states-conducted-a-military-strike-on-a-naval-shipyard-in-cuba-targeting-a-drone-and-missile-program-tasos-katopodis-getty-images-afp-photo-by-tasos-katopodis-getty-images-north-america-getty-images-via-afp"
-        },
-        {
-          "id": "d9eeabbb9c",
-          "title": "Defensie Francken versnelt aankoop van munitie om NAVO-norm te halen na val van regering 2 uur geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/defensie-versnelt-munitieaankopen-om-navo-engagement-van-2-veil/",
+          "id": "c4c619bbd9",
+          "title": "Van oud naar nieuw LIVEBLOG 1.500 agenten in Brussel maken zich op voor drukke nacht: \"Rellen gaan we nooit kunnen uitsluiten\" 24 minuten geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/1500-agenten-in-brussel-maken-zich-op-voor-drukke-nacht-relle~1797932475745/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -154,9 +371,9 @@
           "image_url": null
         },
         {
-          "id": "20a11592ff",
-          "title": "Binnenland Van hogere facturen tot extra steun voor renovaties: dit verandert er voor wonen en (ver)bouwen in 2027 42 minuten geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/dit-verandert-er-voor-wonen-en-ver-bouwen-in-2027/",
+          "id": "8c633fe1bc",
+          "title": "Muziek Pearl Jam voor 10e (!) keer op nummer 1 in Tijdloze 100, Dolly Parton is hoogste nieuwkomer 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/tijdloze-100-2026/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -164,9 +381,29 @@
           "image_url": null
         },
         {
-          "id": "0946e75f4a",
-          "title": "Economie Woningmarkt koelt fors af, maar huis kost voor het eerst meer dan 400.000 euro 4 uur geleden",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/12/29/vastgoedbarometer-afkoeling/",
+          "id": "165a379047",
+          "title": "Politiek LIVEBLOG Steekspel op sociale media: Rousseau reageert op N-VA-kritiek op Bali-reis met foto uit Belsele 7 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/steekspel-op-sociale-media-rousseau-reageert-op-nvakritiek-op~1796023339820/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "23fa8325b0",
+          "title": "Frankrijk Sneeuwstorm in Franse Alpen: wintersporters in Savoie krijgen advies om terugreis aan te passen 2 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/savoie-franse-alpen-sneeuwval-en-lawinegevaar/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "4e6d289a1f",
+          "title": "Van oud naar nieuw Aftellen naar het nieuwe jaar? Dat doen we nog niet zo lang als je zou denken 4 uur geleden",
+          "url": "https://www.vrt.be/vrtnws/nl/2025/12/16/10-9-8-hoe-aftellen-met-nieuwjaar-een-traditie-werd/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
