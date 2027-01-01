@@ -1,0 +1,275 @@
+{
+  "generated_at": "2027-01-01T13:29:40.799626+00:00",
+  "date": "2027-01-01",
+  "degraded": true,
+  "top_general": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": [
+      {
+        "id": "60bc9be942",
+        "title": "כך ישראל חיסלה כמאה אנשי מערך הסייבר הצבאי של איראן בשתי תקיפות בטהראן",
+        "url": "https://www.mako.co.il/news-world/2026_q4/Article-111ada772eac2a1034.htm",
+        "source": "mako",
+        "source_label": "N12",
+        "source_label_he": "N12",
+        "published_at": "2026-12-31T06:59:00+00:00",
+        "image_url": "https://img.mako.co.il/2026/03/23/5911372259715124908_autoOrient_i.jpg"
+      },
+      {
+        "id": "9bf1beef10",
+        "title": "בצל המתיחות מול איראן: המסר הלא שגרתי של איזנקוט לטראמפ",
+        "url": "https://www.walla.co.il/news/politics/383968921",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2026-12-31T21:56:00+00:00",
+        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/11/5/images/1796044024064_walla-media-picture_1280x854.webp?width=500"
+      },
+      {
+        "id": "92479b1357",
+        "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
+        "url": "https://www.ynet.co.il/news/article/hj2f3gez7e",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2026-12-31T22:57:06+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/31/By4hi4VfXx/By4hi4VfXx_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "id": "964d21c784",
+        "title": "טראמפ על תקיפה באיראן: אין שום דבר מיידי, אבל הם \"לא מתנהגים יפה\"",
+        "url": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2027-01-01T02:17:36+00:00",
+        "image_url": null
+      },
+      {
+        "id": "62d1f95b2f",
+        "title": "\"זה יהיה סבב שיעדו העיקרי לספק לטראמפ כרטיס יציאה מהמלחמה\"",
+        "url": "https://www.themarker.com/news/security/2027-01-01/ty-article/.premium/000001a2-cdc9-d607-a7ff-ffdd9b140000",
+        "source": "themarker",
+        "source_label": "TheMarker",
+        "source_label_he": "TheMarker",
+        "published_at": "2027-01-01T04:04:03+00:00",
+        "image_url": "https://img.haarets.co.il/bs/000001a2-cde6-dc56-a5ef-dff733580000/91/cb/fbb99e334e418dc7ded75966afe6/342490.jpg?width=108&height=81"
+      },
+      {
+        "id": "d2f07b69fe",
+        "title": "טראמפ על איראן: \"אין שום דבר שעומד לקרות בקרוב, אבל הם לא מתנהגים יפה\"",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569957",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2027-01-01T05:00:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797504091/AP26349828397229_zh5fak.jpg"
+      },
+      {
+        "id": "c926f55263",
+        "title": "טראמפ על תקיפה באיראן: \"לא מתוכנן שום דבר מידי\"",
+        "url": "https://www.kan.org.il/content/kan-news/defense/live-1136052/",
+        "source": "kan",
+        "source_label": "כאן 11",
+        "source_label_he": "כאן 11",
+        "published_at": null,
+        "image_url": "https://www.kan.org.il/media/wwsnuhwi/דונלד-טראמפ.jpg?width=490&height=272&v=1db936e2040e0d0"
+      },
+      {
+        "id": "11a48e026c",
+        "title": "כוננות גבוהה בישראל: טראמפ קרוב להחליט על חידוש הלחימה באיראן",
+        "url": "https://13tv.co.il/item/news/politics/security/iran-905553768/",
+        "source": "reshet13",
+        "source_label": "חדשות 13",
+        "source_label_he": "חדשות 13",
+        "published_at": null,
+        "image_url": null
+      }
+    ]
+  },
+  "security_war": {
+    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "headlines": []
+  },
+  "subjects": [],
+  "sources_fetched": [
+    "haaretz",
+    "ynet",
+    "israel_hayom",
+    "kan",
+    "mako",
+    "walla",
+    "globes",
+    "themarker",
+    "times_of_israel",
+    "makor_rishon",
+    "reshet13",
+    "i24"
+  ],
+  "sources_failed": [
+    "maariv"
+  ],
+  "world": {
+    "israel_jewish": {
+      "summary_en": "Evangelical Christian leaders have reaffirmed their support for Israel regardless of which political leadership is in power. Israeli military operations in Gaza continue, with airstrikes killing 13 Palestinians according to rescue workers. In the United States, a New York City judge has ordered the mayor to submit documents related to recent antisemitism executive orders.",
+      "headlines": [
+        {
+          "id": "36170fe0a7",
+          "title": "Evangelical leaders support Israel, with or without Netanyahu as PM",
+          "url": "https://www.jta.org/2027/01/01/israel/evangelical-leaders-support-israel-with-or-without-netanyahu-as-pm",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2027-01-01T11:07:24+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Evangelical.jpg"
+        },
+        {
+          "id": "b03f61a693",
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2027-01-01T11:03:29+00:00",
+          "image_url": null
+        },
+        {
+          "id": "6fbf968b1d",
+          "title": "NYC judge gives mayor 30 days to submit documents behind antisemitism executive orders",
+          "url": "https://www.jta.org/2026/12/31/ny/nyc-judge-gives-mayor-30-days-to-submit-documents-behind-antisemitism-executive-orders",
+          "source": "jta",
+          "source_label": "JTA",
+          "source_label_en": "JTA",
+          "published_at": "2026-12-31T21:59:44+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Mamdani2.jpg"
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium entered 2027 with major pension reforms officially taking effect amid ongoing discussion about fiscal challenges posed by aging populations. New Year's Eve celebrations in Antwerp resulted in 378 arrests but were characterized by authorities as the most peaceful on record. A serious traffic accident in Veurne on New Year's Day left three people wounded, with police indicating the driver was under the influence of alcohol and drugs.",
+      "headlines": [
+        {
+          "id": "69371c3f6d",
+          "title": "Pension reform officially begins: what specifically changes for you",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/03/09/pensioenhervorming-2026-overzicht-maatregelen/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b24b564b14",
+          "title": "Antwerp records 378 arrests during 'most peaceful New Year's Eve ever,' says mayor",
+          "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/nieuwjaar-stad-antwerpen-zas-politie/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "df46153ff9",
+          "title": "Three wounded in serious crash on New Year's Day in Veurne: driver was under influence of alcohol and drugs",
+          "url": "https://www.hln.be/veurne/drie-gewonden-bij-zware-crash-op-nieuwjaarsdag-in-veurne-bestuurder-was-onder-invloed-van-alcohol-en-drugs~a21e40f6/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2027-01-01T11:58:00+00:00",
+          "image_url": "https://images.hln.be/YTU2NDhkN2JjNzE1MzkxNGQ5ODIvZGlvLzI4MTc0ODk1NS9maXQtd2lkdGgvNDAw/ongeval-moeresteenweg-houtem-veurne"
+        },
+        {
+          "id": "3979828836",
+          "title": "Economist Erik Schokkaert: 'Boomers simply live too long, that is the problem'",
+          "url": "https://www.demorgen.be/politiek/econoom-erik-schokkaert-boomers-leven-gewoon-te-lang-dat-is-het-probleem~b630d4d0/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2027-01-01T09:00:00+00:00",
+          "image_url": "https://image.demorgen.be/281701129/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Ukrainian forces achieved significant territorial gains in 2026 that nearly offset Russian advances, with President Zelensky characterizing Ukraine as a \"wounded lioness\" in his New Year's address. European leaders face mounting concerns from allies such as Kosovo that far-right political movements could curtail EU expansion plans. Europe's stock markets outperformed American exchanges, while EU policymakers continue debating whether to impose restrictions on Chinese vehicle imports similar to those enacted by the United States.",
+      "headlines": [
+        {
+          "id": "a4bc88835d",
+          "title": "Live - ISW: Ukrainian territorial gains nearly offset Russian advances in 2026; Zelensky calls Ukraine 'wounded lioness' in New Year's address",
+          "url": "https://www.demorgen.be/oorlog-in-oekraine/live-isw-oekraiense-terreinwinst-wist-russische-opmars-in-2026-bijna-uit-zelensky-noemt-oekraine-in-nieuwjaarstoespraak-gewonde-leeuwin~b38bed0a/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2027-01-01T12:12:00+00:00",
+          "image_url": "https://image.demorgen.be/281566379/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "5d13a540df",
+          "title": "Specter of Europe's far right curtailing EU expansion, Kosovo leader warns",
+          "url": "https://www.politico.eu/article/europe-far-right-is-already-winning-on-eu-enlargement-kosovo-pm-warns/",
+          "source": "politico_eu",
+          "source_label": "Politico Europe",
+          "source_label_en": "Politico Europe",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "4f03ab6fa7",
+          "title": "Europe's AI lag became an advantage: European markets outperform U.S. again",
+          "url": "https://www.demorgen.be/ons-geld/onze-ai-achterstand-bleek-plots-een-troef-te-zijn-europa-klopt-de-amerikaanse-beurs-opnieuw~b5504bae/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2027-01-01T09:30:24+00:00",
+          "image_url": "https://image.demorgen.be/281716063/feature-crop/320/320/afbeelding"
+        },
+        {
+          "id": "05e6d7b9bf",
+          "title": "Should Europe follow America's lead and ban Chinese vehicles? 'Then you become a relic of the past'",
+          "url": "https://www.demorgen.be/nieuws/moet-europa-het-amerikaanse-voorbeeld-volgen-en-chinese-auto-s-verbieden-dan-word-je-een-fossiel-van-het-verleden~b59b83fa/",
+          "source": "de_morgen",
+          "source_label": "De Morgen",
+          "source_label_en": "De Morgen",
+          "published_at": "2027-01-01T06:30:00+00:00",
+          "image_url": "https://image.demorgen.be/268566994/feature-crop/320/320/afbeelding"
+        }
+      ]
+    },
+    "world_top": {
+      "summary_en": "Cuba's political situation remains uncertain as Raúl Castro vows the country will overcome obstacles while U.S. President Trump suggests the Castro family could depart. Global economic analysts offer mixed forecasts for 2027, with predictions ranging from steady growth to concerns about economic challenges. Trade tensions escalate between the United States and Canada, with the Trump administration considering import tariffs on Canadian vehicles reaching 35 percent.",
+      "headlines": [
+        {
+          "id": "3ccf670547",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc_world",
+          "source_label": "BBC World",
+          "source_label_en": "BBC World",
+          "published_at": "2027-01-01T10:41:37+00:00",
+          "image_url": null
+        },
+        {
+          "id": "04bb3262a0",
+          "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "source": "guardian_world",
+          "source_label": "The Guardian",
+          "source_label_en": "The Guardian",
+          "published_at": "2027-01-01T05:00:10+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=700&quality=85&auto=format&fit=max&s=013254fceb4ab2f9c85cf7a0c6640cfe"
+        },
+        {
+          "id": "8eba0ed484",
+          "title": "U.S. trade war live blog: Trump wants to raise import tariffs on cars from Canada to 35 percent",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/trump-wil-importheffing-op-autos-uit-canada-tot-35-procent-verh~1784863676942/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        }
+      ]
+    },
+    "degraded": false
+  }
+}
