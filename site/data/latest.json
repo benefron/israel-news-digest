@@ -1,97 +1,160 @@
 {
-  "generated_at": "2027-01-01T13:29:40.799626+00:00",
-  "date": "2027-01-01",
-  "degraded": true,
+  "generated_at": "2027-01-02T06:08:54.817667+00:00",
+  "date": "2027-01-02",
+  "degraded": false,
   "top_general": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
+    "summary_he": "בתאריך השני בינואר התעצם הקונפליקט בין ישראל וארצות הברית לבין איראן. צה\"ל וכוחות אמריקניים פתחו בהתקפות נרחבות כנגד מטרות בשטח האויב, ואיראן השיבה בשיגור עשרות טילים לעבר שטח ישראל. אזעקות הופעלו באופן בלתי פוסק בשטחי הצפון בעקבות הפעילות הצבאית.",
     "headlines": [
       {
-        "id": "60bc9be942",
-        "title": "כך ישראל חיסלה כמאה אנשי מערך הסייבר הצבאי של איראן בשתי תקיפות בטהראן",
-        "url": "https://www.mako.co.il/news-world/2026_q4/Article-111ada772eac2a1034.htm",
-        "source": "mako",
-        "source_label": "N12",
-        "source_label_he": "N12",
-        "published_at": "2026-12-31T06:59:00+00:00",
-        "image_url": "https://img.mako.co.il/2026/03/23/5911372259715124908_autoOrient_i.jpg"
-      },
-      {
-        "id": "9bf1beef10",
-        "title": "בצל המתיחות מול איראן: המסר הלא שגרתי של איזנקוט לטראמפ",
-        "url": "https://www.walla.co.il/news/politics/383968921",
-        "source": "walla",
-        "source_label": "וואלה",
-        "source_label_he": "וואלה",
-        "published_at": "2026-12-31T21:56:00+00:00",
-        "image_url": "https://image-resizer-walla.walla.cloud/image/2026/11/5/images/1796044024064_walla-media-picture_1280x854.webp?width=500"
-      },
-      {
-        "id": "92479b1357",
-        "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
-        "url": "https://www.ynet.co.il/news/article/hj2f3gez7e",
-        "source": "ynet",
-        "source_label": "Ynet",
-        "source_label_he": "Ynet",
-        "published_at": "2026-12-31T22:57:06+00:00",
-        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/31/By4hi4VfXx/By4hi4VfXx_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "id": "964d21c784",
-        "title": "טראמפ על תקיפה באיראן: אין שום דבר מיידי, אבל הם \"לא מתנהגים יפה\"",
-        "url": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
-        "source": "haaretz",
-        "source_label": "הארץ",
-        "source_label_he": "הארץ",
-        "published_at": "2027-01-01T02:17:36+00:00",
+        "id": "1109801560",
+        "title": "מלחמה מול איראן: עשרות שיגורים לישראל, הבונקר של חמינאי הותקף",
+        "url": "https://13tv.co.il/item/news/politics/security/qy4y2-905555148/",
+        "source": "reshet13",
+        "source_label": "חדשות 13",
+        "source_label_he": "חדשות 13",
+        "published_at": null,
         "image_url": null
       },
       {
-        "id": "62d1f95b2f",
-        "title": "\"זה יהיה סבב שיעדו העיקרי לספק לטראמפ כרטיס יציאה מהמלחמה\"",
-        "url": "https://www.themarker.com/news/security/2027-01-01/ty-article/.premium/000001a2-cdc9-d607-a7ff-ffdd9b140000",
-        "source": "themarker",
-        "source_label": "TheMarker",
-        "source_label_he": "TheMarker",
-        "published_at": "2027-01-01T04:04:03+00:00",
-        "image_url": "https://img.haarets.co.il/bs/000001a2-cde6-dc56-a5ef-dff733580000/91/cb/fbb99e334e418dc7ded75966afe6/342490.jpg?width=108&height=81"
-      },
-      {
-        "id": "d2f07b69fe",
-        "title": "טראמפ על איראן: \"אין שום דבר שעומד לקרות בקרוב, אבל הם לא מתנהגים יפה\"",
-        "url": "https://www.globes.co.il/news/article.aspx?did=1001569957",
-        "source": "globes",
-        "source_label": "גלובס",
-        "source_label_he": "גלובס",
-        "published_at": "2027-01-01T05:00:00+00:00",
-        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797504091/AP26349828397229_zh5fak.jpg"
-      },
-      {
-        "id": "c926f55263",
-        "title": "טראמפ על תקיפה באיראן: \"לא מתוכנן שום דבר מידי\"",
-        "url": "https://www.kan.org.il/content/kan-news/defense/live-1136052/",
+        "id": "4fa5efb390",
+        "title": "ישראל וארה״ב תקפו באיראן - שהגיבה בירי בלתי פוסק",
+        "url": "https://www.kan.org.il/content/kan-news/defense/live-1136344/",
         "source": "kan",
         "source_label": "כאן 11",
         "source_label_he": "כאן 11",
         "published_at": null,
-        "image_url": "https://www.kan.org.il/media/wwsnuhwi/דונלד-טראמפ.jpg?width=490&height=272&v=1db936e2040e0d0"
+        "image_url": null
       },
       {
-        "id": "11a48e026c",
-        "title": "כוננות גבוהה בישראל: טראמפ קרוב להחליט על חידוש הלחימה באיראן",
-        "url": "https://13tv.co.il/item/news/politics/security/iran-905553768/",
-        "source": "reshet13",
-        "source_label": "חדשות 13",
-        "source_label_he": "חדשות 13",
+        "id": "76ab12b5b0",
+        "title": "אזעקות בלתי פוסקות בישראל, צה\"ל בגל תקיפות באיראן",
+        "url": "https://www.israelhayom.co.il/news/defense/article/22190764",
+        "source": "israel_hayom",
+        "source_label": "ישראל היום",
+        "source_label_he": "ישראל היום",
         "published_at": null,
         "image_url": null
       }
     ]
   },
   "security_war": {
-    "summary_he": "לא הצלחנו להפיק סיכום אוטומטי הפעם — הנה הכותרות הגולמיות.",
-    "headlines": []
+    "summary_he": "מתוך ההתקפות דיווחו על חיסול בכיר אויב איראני בדרגה גבוהה. צה\"ל הודיע כי 113 חיילים נהרגו בשנת 2026 וההתאבדויות בקרב ממשיכות בעלייה. גורמים ביטחוניים ישראלים הצהירו כי אין בידם שיקול דעת לגבי החלטות צבאיות עיקריות. בהתקפות נעשה שימוש בנשקים בעוצמה רבה, כולל מטוסים בלתי מאוישים ופצצות עוצמתיות.",
+    "headlines": [
+      {
+        "id": "d6906cd4c4",
+        "title": "נציגו של חמינאי האב: באיראן מאשרים - הבכיר האיראני חוסל",
+        "url": "https://www.walla.co.il/news/world/383969040",
+        "source": "walla",
+        "source_label": "וואלה",
+        "source_label_he": "וואלה",
+        "published_at": "2027-01-02T00:29:56+00:00",
+        "image_url": "https://img.wcdn.co.il/f_auto,q_auto,w_500/1/5/0/2/1502188-46.jpg"
+      },
+      {
+        "id": "e39cb775e9",
+        "title": "נתוני צה\"ל: 113 חיילים נהרגו ב־2026, מגמת העלייה במספר המתאבדים נמשכת",
+        "url": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd6e-de77-a7e7-ffff136a0000",
+        "source": "haaretz",
+        "source_label": "הארץ",
+        "source_label_he": "הארץ",
+        "published_at": "2027-01-01T04:00:20+00:00",
+        "image_url": null
+      },
+      {
+        "id": "6c5395bdd6",
+        "title": "בכיר ביטחוני: אין לנו שום שיקול דעת לגבי יציאה למלחמה; דיפלומטים בריטים פונו מאיראן",
+        "url": "https://www.ynet.co.il/news/article/ry3gmdbzxe",
+        "source": "ynet",
+        "source_label": "Ynet",
+        "source_label_he": "Ynet",
+        "published_at": "2027-01-01T17:36:00+00:00",
+        "image_url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2027/01/01/B1QK8VBf7e/B1QK8VBf7e_0_82_1200_676_0_medium.jpg"
+      },
+      {
+        "id": "092d156edf",
+        "title": "עם כמות אדירה של חומר נפץ: ארה\"ב הטילה את אם כל הפצצות",
+        "url": "https://www.globes.co.il/news/article.aspx?did=1001569993",
+        "source": "globes",
+        "source_label": "גלובס",
+        "source_label_he": "גלובס",
+        "published_at": "2027-01-02T01:41:00+00:00",
+        "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798853352/AP160264153579_uconiw.jpg"
+      }
+    ]
   },
-  "subjects": [],
+  "subjects": [
+    {
+      "key": "education",
+      "label_he": "חינוך",
+      "summary_he": "כתוצאה מהמצב הביטחוני, הלימודים בישראל מושבתים והבגרויות נמצאות בסכנה. משרד האוצר קורא לפירוק משרד החינוך ולביטול ההעסקה הישירה של מורים על ידי המדינה.",
+      "headlines": [
+        {
+          "id": "dc1fa3211f",
+          "title": "הלימודים מושבתים, הבגרויות בסכנה: מה צפוי לתלמידים בימים הקרובים?",
+          "url": "https://www.israelhayom.co.il/news/education/article/22193012",
+          "source": "israel_hayom",
+          "source_label": "ישראל היום",
+          "source_label_he": "ישראל היום",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "e6d2c41ebc",
+          "title": "האוצר דורש לפרק את משרד החינוך ולבטל את העסקת המורים על ידי המדינה",
+          "url": "https://www.themarker.com/news/education/2027-01-01/ty-article/.premium/000001a2-d0ef-de77-a7e7-f2ff4a2f0000",
+          "source": "themarker",
+          "source_label": "TheMarker",
+          "source_label_he": "TheMarker",
+          "published_at": "2027-01-01T11:17:15+00:00",
+          "image_url": "https://img.haarets.co.il/bs/000001a2-d0f1-de77-a7e7-f2f14d090000/02/9a/5642b6484f6bac505b792c4b6f3e/494137-4.jpg?width=108&height=81"
+        }
+      ]
+    },
+    {
+      "key": "religion_society",
+      "label_he": "דת וחברה",
+      "summary_he": "הרב ברוך אבוחצירא, המכונה 'הבאבא ברוך', ממשיך דרכו של הבאבא סאלי, נפטר בגיל 85.",
+      "headlines": [
+        {
+          "id": "7399d78ba4",
+          "title": "הרב ברוך אבוחצירא, \"הבאבא ברוך\", בנו וממשיך דרכו של הבאבא סאלי, מת בגיל 85",
+          "url": "https://www.haaretz.co.il/news/education/2027-01-01/ty-article/000001a2-d172-d607-a7ff-fb7f10400000",
+          "source": "haaretz",
+          "source_label": "הארץ",
+          "source_label_he": "הארץ",
+          "published_at": "2027-01-01T13:38:41+00:00",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "key": "real_estate",
+      "label_he": "נדל\"ן ודיור",
+      "summary_he": "חוקים חדשים דורשים מבעלי דירות להשכרה לדווח לרשות המסים ללא התחמקויות. בנוסף, יורשי דירות יחויבו במכירת הנכסים או בתשלום מס שבח על עליית ערך.",
+      "headlines": [
+        {
+          "id": "e974986692",
+          "title": "בלי החרגות: כל בעלי הדירות להשכרה יידרשו לדווח לרשות המסים",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569969",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2027-01-01T11:41:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1732539489/direct/%D7%91%D7%90%D7%A8_%D7%A9%D7%91%D7%A2_shutterstock_1289000305_c0mrk9.jpg"
+        },
+        {
+          "id": "0f87b1c262",
+          "title": "יורשי דירות יחוייבו במכירתן או בתשלום מס שבח",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569982",
+          "source": "globes",
+          "source_label": "גלובס",
+          "source_label_he": "גלובס",
+          "published_at": "2027-01-01T15:06:00+00:00",
+          "image_url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1797758176/WhatsApp_Image_2026-12-20_at_09.58.04_2_sfmndb.jpg"
+        }
+      ]
+    }
+  ],
   "sources_fetched": [
     "haaretz",
     "ynet",
@@ -111,47 +174,42 @@
   ],
   "world": {
     "israel_jewish": {
-      "summary_en": "Evangelical Christian leaders have reaffirmed their support for Israel regardless of which political leadership is in power. Israeli military operations in Gaza continue, with airstrikes killing 13 Palestinians according to rescue workers. In the United States, a New York City judge has ordered the mayor to submit documents related to recent antisemitism executive orders.",
+      "summary_en": "Israeli military operations in Gaza continued, with at least 18–20 Palestinians killed according to medical personnel and witnesses in early January 2027. Simultaneously, the United States and Israel launched coordinated military strikes against Iran, including an operation described as the \"mother of all bombs,\" with US officials claiming a 50 percent probability of killing Iran's Supreme Leader Khamenei. These escalations mark a major intensification of regional tensions, expected to continue over the coming days.",
       "headlines": [
         {
-          "id": "36170fe0a7",
-          "title": "Evangelical leaders support Israel, with or without Netanyahu as PM",
-          "url": "https://www.jta.org/2027/01/01/israel/evangelical-leaders-support-israel-with-or-without-netanyahu-as-pm",
+          "id": "86a2f7d2f4",
+          "title": "Israeli-Palestinian conflict LIVEBLOG: Death toll from Israeli attacks on Gaza Strip rises to at least 18, tens of thousands protest in Istanbul Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/dodentol-na-israelische-aanvallen-op-gazastrook-loopt-op-tot-min~1787143375321/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "5912893152",
+          "title": "US and Israel target Iran's supreme leader, renewing war",
+          "url": "https://www.jta.org/2027/01/01/israel/us-israel-launch-joint-attack-on-iran",
           "source": "jta",
           "source_label": "JTA",
           "source_label_en": "JTA",
-          "published_at": "2027-01-01T11:07:24+00:00",
-          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Evangelical.jpg"
+          "published_at": "2027-01-02T01:38:05+00:00",
+          "image_url": "https://www.jta.org/wp-content/uploads/2027/01/01-01-2027-Iran-strike-scaled.jpg"
         },
         {
           "id": "b03f61a693",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "source": "bbc_world",
           "source_label": "BBC World",
           "source_label_en": "BBC World",
-          "published_at": "2027-01-01T11:03:29+00:00",
+          "published_at": "2027-01-01T22:20:53+00:00",
           "image_url": null
         },
         {
-          "id": "6fbf968b1d",
-          "title": "NYC judge gives mayor 30 days to submit documents behind antisemitism executive orders",
-          "url": "https://www.jta.org/2026/12/31/ny/nyc-judge-gives-mayor-30-days-to-submit-documents-behind-antisemitism-executive-orders",
-          "source": "jta",
-          "source_label": "JTA",
-          "source_label_en": "JTA",
-          "published_at": "2026-12-31T21:59:44+00:00",
-          "image_url": "https://www.jta.org/wp-content/uploads/2026/12/Mamdani2.jpg"
-        }
-      ]
-    },
-    "belgium": {
-      "summary_en": "Belgium entered 2027 with major pension reforms officially taking effect amid ongoing discussion about fiscal challenges posed by aging populations. New Year's Eve celebrations in Antwerp resulted in 378 arrests but were characterized by authorities as the most peaceful on record. A serious traffic accident in Veurne on New Year's Day left three people wounded, with police indicating the driver was under the influence of alcohol and drugs.",
-      "headlines": [
-        {
-          "id": "69371c3f6d",
-          "title": "Pension reform officially begins: what specifically changes for you",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/03/09/pensioenhervorming-2026-overzicht-maatregelen/",
+          "id": "b03f591975",
+          "title": "Middle East War LIVEBLOG: US and Israel attack Iran with 'mother of all bombs', Trump: '50 percent chance Khamenei was killed'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/vs-en-israel-vallen-iran-aan-met-moeder-aller-bommen-trump-~1798846105276/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
@@ -159,109 +217,154 @@
           "image_url": null
         },
         {
-          "id": "b24b564b14",
-          "title": "Antwerp records 378 arrests during 'most peaceful New Year's Eve ever,' says mayor",
-          "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/nieuwjaar-stad-antwerpen-zas-politie/",
-          "source": "vrt",
-          "source_label": "VRT NWS",
-          "source_label_en": "VRT NWS",
-          "published_at": null,
-          "image_url": null
-        },
-        {
-          "id": "df46153ff9",
-          "title": "Three wounded in serious crash on New Year's Day in Veurne: driver was under influence of alcohol and drugs",
-          "url": "https://www.hln.be/veurne/drie-gewonden-bij-zware-crash-op-nieuwjaarsdag-in-veurne-bestuurder-was-onder-invloed-van-alcohol-en-drugs~a21e40f6/",
-          "source": "hln",
-          "source_label": "HLN",
-          "source_label_en": "HLN",
-          "published_at": "2027-01-01T11:58:00+00:00",
-          "image_url": "https://images.hln.be/YTU2NDhkN2JjNzE1MzkxNGQ5ODIvZGlvLzI4MTc0ODk1NS9maXQtd2lkdGgvNDAw/ongeval-moeresteenweg-houtem-veurne"
-        },
-        {
-          "id": "3979828836",
-          "title": "Economist Erik Schokkaert: 'Boomers simply live too long, that is the problem'",
-          "url": "https://www.demorgen.be/politiek/econoom-erik-schokkaert-boomers-leven-gewoon-te-lang-dat-is-het-probleem~b630d4d0/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2027-01-01T09:00:00+00:00",
-          "image_url": "https://image.demorgen.be/281701129/feature-crop/320/320/afbeelding"
-        }
-      ]
-    },
-    "europe": {
-      "summary_en": "Ukrainian forces achieved significant territorial gains in 2026 that nearly offset Russian advances, with President Zelensky characterizing Ukraine as a \"wounded lioness\" in his New Year's address. European leaders face mounting concerns from allies such as Kosovo that far-right political movements could curtail EU expansion plans. Europe's stock markets outperformed American exchanges, while EU policymakers continue debating whether to impose restrictions on Chinese vehicle imports similar to those enacted by the United States.",
-      "headlines": [
-        {
-          "id": "a4bc88835d",
-          "title": "Live - ISW: Ukrainian territorial gains nearly offset Russian advances in 2026; Zelensky calls Ukraine 'wounded lioness' in New Year's address",
-          "url": "https://www.demorgen.be/oorlog-in-oekraine/live-isw-oekraiense-terreinwinst-wist-russische-opmars-in-2026-bijna-uit-zelensky-noemt-oekraine-in-nieuwjaarstoespraak-gewonde-leeuwin~b38bed0a/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2027-01-01T12:12:00+00:00",
-          "image_url": "https://image.demorgen.be/281566379/feature-crop/320/320/afbeelding"
-        },
-        {
-          "id": "5d13a540df",
-          "title": "Specter of Europe's far right curtailing EU expansion, Kosovo leader warns",
-          "url": "https://www.politico.eu/article/europe-far-right-is-already-winning-on-eu-enlargement-kosovo-pm-warns/",
+          "id": "a11f940628",
+          "title": "US and Israel strike Iran — with days of attacks expected",
+          "url": "https://www.politico.com/news/2027/01/01/trump-launches-new-iran-attack-01232374",
           "source": "politico_eu",
           "source_label": "Politico Europe",
           "source_label_en": "Politico Europe",
           "published_at": null,
           "image_url": null
+        }
+      ]
+    },
+    "belgium": {
+      "summary_en": "Belgium experienced multiple significant incidents during New Year's celebrations and the start of 2027. Authorities in Antwerp enforced strict fireworks controls, including a case involving a 10-year-old boy carrying eight kilograms of explosives. In Brussels, emergency responders were endangered when a fire brigade vehicle was ambushed. Belgium also dealt with fire incidents, including a hotel lobby fire in Kortrijk, amid ongoing commemoration of the victims of the Linkeroever fire. In addition, Belgian supermarkets were targeted by cyberattacks from an international hacker group now under investigation by German authorities.",
+      "headlines": [
+        {
+          "id": "9d524122cf",
+          "title": "A 10-year-old boy had eight kilos of fireworks with him: Mayor Van Doesburg defends strict approach on New Year's Eve in Antwerp",
+          "url": "https://www.hln.be/nieuws/jongen-van-amper-10-jaar-had-acht-kilo-vuurwerk-bij-zich-burgemeester-van-doesburg-verdedigt-strenge-aanpak-op-oudjaar-in-antwerpen~a520b337/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2027-01-01T18:13:00+00:00",
+          "image_url": "https://images.hln.be/NTVhMTE2ZmY0ZDZkYmYzOTg3ZTMvZGlvLzI4MTc1NDk3OC9maXQtd2lkdGgvNDAw/els-van-doesburg-in-vtm-nieuws"
         },
         {
-          "id": "4f03ab6fa7",
-          "title": "Europe's AI lag became an advantage: European markets outperform U.S. again",
-          "url": "https://www.demorgen.be/ons-geld/onze-ai-achterstand-bleek-plots-een-troef-te-zijn-europa-klopt-de-amerikaanse-beurs-opnieuw~b5504bae/",
+          "id": "31ddb1d6f0",
+          "title": "New Year's LIVEBLOG: Fire brigade vehicle in Brussels lured into ambush and attacked: 'Aggression against emergency responders is unacceptable'",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/voertuig-van-brusselse-brandweer-in-hinderlaag-gelokt-en-bekogel~1797932475745/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "b9c9c42a70",
+          "title": "'Mommy called that I should run. I did': six months ago Luz (13) lost her mother and grandmother after the fire on Linkeroever",
+          "url": "https://www.demorgen.be/nieuws/mammie-riep-dat-ik-moest-rennen-dat-heb-ik-gedaan-zes-maanden-geleden-verloor-luz-13-haar-moeder-en-oma-na-de-brand-op-linkeroever~b81a1f88/",
           "source": "de_morgen",
           "source_label": "De Morgen",
           "source_label_en": "De Morgen",
-          "published_at": "2027-01-01T09:30:24+00:00",
-          "image_url": "https://image.demorgen.be/281716063/feature-crop/320/320/afbeelding"
+          "published_at": "2027-01-02T02:00:18+00:00",
+          "image_url": "https://image.demorgen.be/281701132/feature-crop/320/320/afbeelding"
         },
         {
-          "id": "05e6d7b9bf",
-          "title": "Should Europe follow America's lead and ban Chinese vehicles? 'Then you become a relic of the past'",
-          "url": "https://www.demorgen.be/nieuws/moet-europa-het-amerikaanse-voorbeeld-volgen-en-chinese-auto-s-verbieden-dan-word-je-een-fossiel-van-het-verleden~b59b83fa/",
-          "source": "de_morgen",
-          "source_label": "De Morgen",
-          "source_label_en": "De Morgen",
-          "published_at": "2027-01-01T06:30:00+00:00",
-          "image_url": "https://image.demorgen.be/268566994/feature-crop/320/320/afbeelding"
+          "id": "98ed7f96f1",
+          "title": "Digital info screen catches fire in lobby of Hotel Messeyne in Kortrijk: about 15 guests evacuated",
+          "url": "https://www.hln.be/kortrijk/digitaal-infoscherm-vat-vuur-in-lobby-hotel-messeyne-in-kortrijk-15-tal-gasten-geevacueerd~af497d6a/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2027-01-02T00:46:00+00:00",
+          "image_url": "https://images.hln.be/ZWQwMTBmNTE1NmI2ODM2ZGNlMWQvZGlvLzI4MTc1Nzk5Mi9maXQtd2lkdGgvNDAw/de-brandweer-rukte-uit-voor-een-brand-in-de-lobby-van-hotel-messeyne-in-kortrijk"
+        },
+        {
+          "id": "1a74df063e",
+          "title": "German police search for Russian Olga (23) for links with hacker group that also claimed attacks on Belgian supermarket cooling systems",
+          "url": "https://www.hln.be/nieuws/duitse-politie-zoekt-russische-olga-23-voor-banden-met-hackersgroep-die-ook-aanvallen-op-belgische-supermarktkoelingen-opeiste~a148cab3/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2027-01-01T21:41:00+00:00",
+          "image_url": "https://images.hln.be/ZjdmMmZjNTczODM5ZTBkMDNkNGYvZGlvLzI4MTc1NjM3MC9maXQtd2lkdGgvNDAw/noname057-weerman-david-dehenauw-waarschuwt-voor-gladde-wegen-inzet-olga-evstratova"
+        }
+      ]
+    },
+    "europe": {
+      "summary_en": "Europe faced several significant events in early January 2027. Switzerland marked the first anniversary of the Crans-Montana fire with commemorative ceremonies. France experienced severe disruptions from Storm Eric, which left 550,000 households without power, caused injuries, and prompted red-alert warnings for two departments. The Russia-Ukraine conflict resumed active hostilities after a brief New Year's ceasefire, with air alerts returning to Kyiv. Cultural highlights included a Belgian performer's participation in the Vienna New Year's Concert, watched by millions.",
+      "headlines": [
+        {
+          "id": "6b0e33ff49",
+          "title": "New Year's fire Switzerland: 'You have the right to the truth': Switzerland commemorates victims of fire in Crans-Montana 1 year ago Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/toespraak-bondspresident-zwitserland-herdenking-brand-crans-mont/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "32fecf0821",
+          "title": "New Year's: A Belgian touch on world-famous New Year's concert in Vienna: Arne from Hoeilaart dances for millions of viewers Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/arne-vandervelde-ballet/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "8b7263c69a",
+          "title": "France: 550,000 families without power, 3 wounded and code red in 2 departments: Storm Eric makes itself strongly felt in France Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/frankrijk-storm-eric/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "4079e9ee74",
+          "title": "Ukraine-Russia War LIVEBLOG: New Year's ceasefire Russia-Ukraine over: air alerts again in Kyiv Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/nieuwjaarsbestand-ruslandoekraine-afgelopen-opnieuw-luchtalarm~1793644191149/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
         }
       ]
     },
     "world_top": {
-      "summary_en": "Cuba's political situation remains uncertain as Raúl Castro vows the country will overcome obstacles while U.S. President Trump suggests the Castro family could depart. Global economic analysts offer mixed forecasts for 2027, with predictions ranging from steady growth to concerns about economic challenges. Trade tensions escalate between the United States and Canada, with the Trump administration considering import tariffs on Canadian vehicles reaching 35 percent.",
+      "summary_en": "Global headlines in early January 2027 reflected significant geopolitical tensions. Trump announced escalated military action against Iran and reportedly met with advisers to discuss additional strike options. Reports also indicated US military action against Cuba, with preparations for possible further attacks. Meanwhile, El Niño continued to dominate climate patterns worldwide, causing severe flooding or drought conditions across numerous countries and underscoring the ongoing impacts of climate change globally.",
       "headlines": [
         {
-          "id": "3ccf670547",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc_world",
-          "source_label": "BBC World",
-          "source_label_en": "BBC World",
-          "published_at": "2027-01-01T10:41:37+00:00",
-          "image_url": null
+          "id": "690790456b",
+          "title": "'The long wait is over': how Trump announced the new attacks on Iran",
+          "url": "https://www.hln.be/buitenland/het-lange-wachten-is-voorbij-zo-kondigde-trump-de-nieuwe-aanvallen-op-iran-aan~a962c8e5/",
+          "source": "hln",
+          "source_label": "HLN",
+          "source_label_en": "HLN",
+          "published_at": "2027-01-01T23:45:00+00:00",
+          "image_url": "https://images.hln.be/NTA5Y2M1NGM5ZjgxZTc0ZDcxNmYvZGlvLzI4MTc1NzYwNC9maXQtd2lkdGgvNDAw/14-december-2026-united-states-miami-u-s-president-donald-trump-speaks-during-the-first-working-session-of-the-g20-summit-at-the-trump-national-doral-golf-resort-in-miami-the-heads-of-state-and-government-of-the-group-of-leading-economic-powers-are-gathering-for-their-summit-in-florida-this-time-the-u-s-president-is-hosting-the-event-photo-kay-nietfeld-dpa-photo-by-kay-nietfeld-picture-alliance-via-getty-images"
         },
         {
-          "id": "04bb3262a0",
-          "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-          "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+          "id": "79730323f9",
+          "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
           "source": "guardian_world",
           "source_label": "The Guardian",
           "source_label_en": "The Guardian",
-          "published_at": "2027-01-01T05:00:10+00:00",
-          "image_url": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=700&quality=85&auto=format&fit=max&s=013254fceb4ab2f9c85cf7a0c6640cfe"
+          "published_at": "2027-01-01T22:48:52+00:00",
+          "image_url": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc"
         },
         {
-          "id": "8eba0ed484",
-          "title": "U.S. trade war live blog: Trump wants to raise import tariffs on cars from Canada to 35 percent",
-          "url": "https://www.vrt.be/vrtnws/nl/liveblog/trump-wil-importheffing-op-autos-uit-canada-tot-35-procent-verh~1784863676942/",
+          "id": "71527cacd5",
+          "title": "Climate & Environment IN MAP: Flooding or bone dry, how El Niño grips many countries",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/welke-landen-zijn-getroffen-door-el-nino-en-de-klimaatveranderin/",
+          "source": "vrt",
+          "source_label": "VRT NWS",
+          "source_label_en": "VRT NWS",
+          "published_at": null,
+          "image_url": null
+        },
+        {
+          "id": "49e1048a0f",
+          "title": "US attacks Cuba LIVEBLOG: 'American military prepares possible second attack on Cuba' Fri 1 Jan",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/amerikaans-leger-bereidt-mogelijke-tweede-aanval-op-cuba-voor-~1798441911728/",
           "source": "vrt",
           "source_label": "VRT NWS",
           "source_label_en": "VRT NWS",
